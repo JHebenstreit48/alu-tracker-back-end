@@ -1,11 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 32 complete · 🟡 17 format only · ❌ 44 missing data
-Generated: 12/27/2026, 8:43:55 PM
+MAIN STATS — CLASS S (93) · ✅ 33 complete · 🟡 16 format only · ❌ 44 missing data
+Generated: 12/28/2026, 11:33:36 AM
 
-INCOMPLETE (61)
-
-Ajlani Drakuma [ajlani_drakuma]
-  Path: A-F\A\Ajlani\S\Drakuma
-  - stock format: topSpeed 419, acceleration 77.5
+INCOMPLETE (60)
 
 Aspark Owl [aspark_owl]
   Path: A-F\A\Aspark\S\Owl
@@ -368,7 +364,8 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (32)
+COMPLETE (33)
+  Ajlani Drakuma
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
   Audi R18 e-tron quattro 2012  (newer)
@@ -406,4 +403,4 @@ BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        23        16           7            0             7
 New update cars            1         0           1            0             1
-Older cars                69        16          53           17            36
+Older cars                69        17          52           16            36
