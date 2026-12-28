@@ -1,7 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 22 complete · 🟡 8 format only · ❌ 53 missing data
-Generated: 12/28/2026, 2:53:22 PM
+MAIN STATS — CLASS B (83) · ✅ 23 complete · 🟡 8 format only · ❌ 52 missing data
+Generated: 12/28/2026, 4:12:05 PM
 
-INCOMPLETE (61)
+INCOMPLETE (60)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -15,10 +15,6 @@ Aston Martin One-77 [aston_martin_one_77]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 363.5, handling 68.7
-
-Aston Martin Valiant [aston_martin_valiant]  (new update)
-  Path: A-F\A\AstonMartin\B\Valiant
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
 Aston Martin Valour [aston_martin_valour]
   Path: A-F\A\AstonMartin\B\Valour
@@ -371,7 +367,7 @@ Zenvo TSR-S [zenvo_tsr_s]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 342.4
 
-COMPLETE (22)
+COMPLETE (23)
   Apex AP-0
   Apollo Evo
   Apollo IE
@@ -381,6 +377,7 @@ COMPLETE (22)
   Ares Panther  (newer)
   Aston Martin DB11
   Aston Martin DBS Superleggera
+  Aston Martin Valiant  (new update)
   Aston Martin Vantage GT12
   BMW M Hybrid V8  (newer)
   Chevrolet Corvette Grand Sport
@@ -398,5 +395,5 @@ COMPLETE (22)
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        14         8           6            0             6
-New update cars            2         0           2            0             2
+New update cars            2         1           1            0             1
 Older cars                67        14          53            8            45

@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 35 complete · 🟡 14 format only · ❌ 44 missing data
-Generated: 12/28/2026, 3:16:06 PM
+MAIN STATS — CLASS S (93) · ✅ 36 complete · 🟡 14 format only · ❌ 43 missing data
+Generated: 12/28/2026, 4:21:13 PM
 
-INCOMPLETE (58)
+INCOMPLETE (57)
 
 Aspark Owl [aspark_owl]
   Path: A-F\A\Aspark\S\Owl
@@ -167,10 +167,6 @@ Koenigsegg Regera [koenigsegg_regera]
   Path: G-L\K\Koenigsegg\S\Regera
   - stock format: topSpeed 440
   - maxStar format: oneStar topSpeed 442.1, twoStar topSpeed 444.6, threeStar topSpeed 447.4, fourStar topSpeed 450.2, fiveStar topSpeed 453.4, sixStar topSpeed 453.9
-
-Koenigsegg Sadair's Spear [koenigsegg_sadairs_spear]  (new update)
-  Path: G-L\K\Koenigsegg\S\SadairsSpear
-  - maxStar unfinished: fiveStar, sixStar
 
 Lamborghini Autentica [lamborghini_autentica]
   Path: G-L\L\Lamborghini\S\Autentica
@@ -354,7 +350,7 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (35)
+COMPLETE (36)
   Ajlani Drakuma
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
@@ -377,6 +373,7 @@ COMPLETE (35)
   Jaguar XJ220S TWR
   Koenigsegg Chimera  (newer)
   Koenigsegg One:1  (newer)
+  Koenigsegg Sadair's Spear  (new update)
   LEGO Technic Bugatti Chiron Pur Sport  (newer)
   Nilu27 Nilu  (newer)
   Raesr Tartarus
@@ -394,5 +391,5 @@ COMPLETE (35)
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        23        16           7            0             7
-New update cars            1         0           1            0             1
+New update cars            1         1           0            0             0
 Older cars                69        19          50           14            36
