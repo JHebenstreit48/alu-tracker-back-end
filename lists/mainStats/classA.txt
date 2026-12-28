@@ -1,7 +1,7 @@
-MAIN STATS — CLASS A (75) · ✅ 18 complete · 🟡 7 format only · ❌ 50 missing data
-Generated: 12/20/2026, 7:16:19 PM
+MAIN STATS — CLASS A (75) · ✅ 19 complete · 🟡 6 format only · ❌ 50 missing data
+Generated: 12/27/2026, 8:36:21 PM
 
-INCOMPLETE (57)
+INCOMPLETE (56)
 
 Aston Martin DBS GT Zagato [aston_martin_dbs_gt_zagato]
   Path: A-F\A\AstonMartin\A\DBSGTZagato
@@ -318,12 +318,6 @@ Porsche 935 (2019) [porsche_935_2019]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 352
 
-Porsche 935 Dragonforce Edition [porsche_935_dragonforce_edition]  (newer)
-  Path: M-S\P\Porsche\A\935DragonforceEdition
-  - stock format: topSpeed 355
-  - maxStar format: oneStar topSpeed 356.8, twoStar topSpeed 358.8, threeStar topSpeed 360.5, fourStar topSpeed 362.3, fiveStar topSpeed 364.4, sixStar topSpeed 364.8
-  - gold format: topSpeed 366.8
-
 Techrules AT96 Track Version [techrules_at96_track_version]
   Path: T-Z\T\Techrules\A\AT96TrackVersion
   - stock unfinished: stock
@@ -342,7 +336,7 @@ VLF Force 1 V10 [vlf_force_1_v10]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 368.8
 
-COMPLETE (18)
+COMPLETE (19)
   Aston Martin Valhalla Concept Car
   Automobili Pininfarina B95  (newer)
   Bentley Batur  (newer)
@@ -358,12 +352,13 @@ COMPLETE (18)
   Pagani Huayra BC
   Pagani Zonda R
   Porsche 911 GT2 RS Clubsport
+  Porsche 935 Dragonforce Edition  (newer)
   Rimac Concept_One
   Toyota GT-One Road Version (TS020)  (newer)
   Zenvo Aurora Agil  (newer)
 
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
-Newer (not on MEI)        17         9           8            1             7
+Newer (not on MEI)        17        10           7            0             7
 New update cars            2         0           2            0             2
 Older cars                56         9          47            6            41
