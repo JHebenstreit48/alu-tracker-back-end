@@ -1,17 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 19 complete · 🟡 11 format only · ❌ 53 missing data
-Generated: 12/28/2026, 11:43:26 AM
+MAIN STATS — CLASS B (83) · ✅ 22 complete · 🟡 8 format only · ❌ 53 missing data
+Generated: 12/28/2026, 2:53:22 PM
 
-INCOMPLETE (64)
-
-Apollo IE [apollo_ie]
-  Path: A-F\A\Apollo\B\IE
-  - gold format: topSpeed 348.3
-
-Aston Martin DB11 [aston_martin_db11]
-  Path: A-F\A\AstonMartin\B\DB11
-  - stock format: topSpeed 322, acceleration 66.7
-  - maxStar format: oneStar topSpeed 328.2, oneStar acceleration 69.2, twoStar topSpeed 335, threeStar topSpeed 339.8
-  - gold format: topSpeed 340.6, acceleration 74.2, nitro 55.4
+INCOMPLETE (61)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -35,12 +25,6 @@ Aston Martin Valour [aston_martin_valour]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 331
-
-Aston Martin Vantage GT12 [aston_martin_vantage_gt12]
-  Path: A-F\A\AstonMartin\B\VantageGT12
-  - stock format: topSpeed 322, acceleration 68.5
-  - maxStar format: oneStar topSpeed 324.4, twoStar topSpeed 327.5, twoStar acceleration 71.7, threeStar topSpeed 330.1, fourStar topSpeed 334, fiveStar topSpeed 336.4, fiveStar acceleration 77.4
-  - gold format: topSpeed 337.8
 
 BMW M4 GT3 [bmw_m4_gt3]
   Path: A-F\B\BMW\B\M4GT3
@@ -387,14 +371,17 @@ Zenvo TSR-S [zenvo_tsr_s]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 342.4
 
-COMPLETE (19)
+COMPLETE (22)
   Apex AP-0
   Apollo Evo
+  Apollo IE
   Apollo N
   Arash AF10
   Arash AF8 Falcon Edition
   Ares Panther  (newer)
+  Aston Martin DB11
   Aston Martin DBS Superleggera
+  Aston Martin Vantage GT12
   BMW M Hybrid V8  (newer)
   Chevrolet Corvette Grand Sport
   Ferrari 12 Cilindri  (newer)
@@ -412,4 +399,4 @@ BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        14         8           6            0             6
 New update cars            2         0           2            0             2
-Older cars                67        11          56           11            45
+Older cars                67        14          53            8            45
