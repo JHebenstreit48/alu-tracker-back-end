@@ -1,0 +1,14 @@
+{
+  "episode": 4,
+  "completionRewards": [
+    {
+      "type": "blueprint",
+      "brand": "Ferrari",
+      "model": "Amalfi",
+      "normalizedKey": "ferrari_amalfi",
+      "image": "/images/cars/F/Ferrari/amalfi.webp",
+      "amount": 1
+    }
+  ],
+  "missions": []
+}

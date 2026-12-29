@@ -1,0 +1,31 @@
+{
+  "name": "Ultimate Legend Pass",
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 39.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "instantThroughTier": 15,
+  "guaranteedCars": [
+    "ferrari_amalfi",
+    "automobili_pininfarina_battista_edizione_nino_farina"
+  ],
+  "benefits": [
+    "All Legend Pass benefits and tier rewards",
+    "Up to 15 tiers instantly",
+    "VIP Points",
+    "Reputation Boost, Trade Points Boost and Extra Gas Slots",
+    "No gas consumption in Career mode",
+    "3 extra gas capacity in all cars",
+    "Daily free Tickets refill",
+    "2 extra Classic Packs daily",
+    "+10% Legend Points",
+    "+100% Trade Coins",
+    "+70% Reputation Points",
+    "Discount for next season's Bundle Pass"
+  ]
+}

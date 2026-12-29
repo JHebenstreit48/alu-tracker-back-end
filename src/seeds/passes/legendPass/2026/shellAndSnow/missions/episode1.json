@@ -1,0 +1,21 @@
+{
+  "episode": 1,
+  "name": "Winter Ignition",
+  "completionRewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 1 }
+  ],
+  "missions": [
+    { "objective": "Perform 10 stunts in Multiplayer", "points": 110 },
+    { "objective": "Buy 14 items in the Legend Store", "points": 66 },
+    { "objective": "Drift 10,000 meters in Car Hunt events", "points": 66 },
+    { "objective": "Finish first in Daily Events 15 times" },
+    { "objective": "Finish 10 races in any Special Event" },
+    { "objective": "Star up any car 1 time" },
+    { "objective": "Perform 5 jumps in a single race" },
+    { "objective": "Perform 30 knockdowns in Classic" },
+    { "objective": "Perform 30 seconds of nitro time in a single race" },
+    { "objective": "Perform no stunts in a single race" },
+    { "objective": "Finish 5 races" },
+    { "objective": "Perform 3 Perfect Runs in a single race" }
+  ]
+}
