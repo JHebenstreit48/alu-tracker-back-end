@@ -1,31 +1,55 @@
 {
   "obtainableVia": [
     {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
+        }
+      ]
+    },
+    {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "debut": true,
-          "name": "Ferrari Spotlight - stages and reward track (featured car: 35 blueprints free - 25 from stages 2 - 10, 10 from the reward track; Epic Import Parts: 8 from stages 7 - 10, 2 from stage 11, up to 3 from stage 12 ranked, 3 from the reward track)",
+          "name": "Ferrari F80 Spotlight - stages and progression rewards (36 blueprints free - 26 from stages 2 - 10, 10 from progression rewards; Epic Import Parts: 8 from stages 7 - 10, 2 from stage 11, up to 3 from stage 12 ranked, 3 from progression rewards)",
           "start": "2026-11-11",
-          "end": "2026-12-10"
+          "end": "2026-12-10",
+          "debut": true
         },
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "debut": true,
-          "name": "Ferrari Spotlight - Spotlight shop (random blueprints each refresh)",
+          "name": "Ferrari F80 Market (Prestige Tokens - items change daily, up to 2 refreshes per day)",
           "start": "2026-11-11",
-          "end": "2026-12-10"
+          "end": "2026-12-10",
+          "debut": true
         },
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "debut": true,
-          "name": "Ferrari F80 Spotlight Pass (paid - Level 1: 35 blueprints, Level 8: 2 Epic Import Parts, Level 12: 60 blueprints)",
+          "name": "Ferrari Pass (paid premium track - Tier 1: 35 blueprints, Tier 8: 2 Epic Import Parts, Tier 11: 3 Epic Import Parts, Tier 12: 40 blueprints)",
           "start": "2026-11-11",
-          "end": "2026-12-10"
+          "end": "2026-12-10",
+          "debut": true
         }
       ]
     }

@@ -28,17 +28,17 @@
     "nitro": 32.87
   },
   "fiveStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 5083,
+    "topSpeed": 513.30,
+    "acceleration": 85.16,
+    "handling": 51.84,
+    "nitro": 35.13
   },
   "sixStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 5085,
+    "topSpeed": 513.70,
+    "acceleration": 85.09,
+    "handling": 51.74,
+    "nitro": 35.51
   }
 }

@@ -1,12 +1,24 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Tour",
-          "name": "Formula E GEN4 Tour (Shell & Snow Update - main car; added to the garage in the Brawl of the Deep Update but first obtainable here; blueprint count to confirm)",
+          "name": "Formula E GEN4 Tour (Shell and Snow Season - 21 blueprints from Tour Prix I and II, 1 Epic Import Part from Tour Prix II; Tour Prix III ranked: 1-3 Epic Import Parts for top 30%, 3-8 blueprints for top 50-100%)",
           "start": "2026-12-10",
           "end": "2026-12-27",
           "debut": true

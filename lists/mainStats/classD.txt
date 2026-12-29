@@ -1,17 +1,13 @@
-MAIN STATS — CLASS D (48) · ✅ 8 complete · 🟡 5 format only · ❌ 35 missing data
-Generated: 12/20/2026, 7:16:19 PM
+MAIN STATS — CLASS D (48) · ✅ 9 complete · 🟡 5 format only · ❌ 34 missing data
+Generated: 12/28/2026, 4:55:58 PM
 
-INCOMPLETE (40)
+INCOMPLETE (39)
 
 Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
   Path: A-F\A\AstonMartin\D\VantageV122022
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 331.1, nitro 42.5
-
-Bertone Runabout [bertone_runabout]  (new update)
-  Path: A-F\B\Bertone\D\Runabout
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
 BMW i8 Roadster [bmw_i8_roadster]
   Path: A-F\B\BMW\D\i8Roadster
@@ -243,9 +239,10 @@ Volkswagen XL Sport Concept [volkswagen_xl_sport_concept]
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 291.2
 
-COMPLETE (8)
+COMPLETE (9)
   Alfa Romeo Giulia GTAm
   Bentley Continental GT3
+  Bertone Runabout  (new update)
   BMW M4 GT4 Evo  (newer)
   Ford Mustang Mach-E1400
   Kimera Evo 37
@@ -256,5 +253,5 @@ COMPLETE (8)
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)         5         4           1            0             1
-New update cars            2         0           2            0             2
+New update cars            2         1           1            0             1
 Older cars                41         4          37            5            32

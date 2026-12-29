@@ -1,23 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 18 complete · 🟡 12 format only · ❌ 53 missing data
-Generated: 12/20/2026, 7:16:19 PM
+MAIN STATS — CLASS B (83) · ✅ 24 complete · 🟡 8 format only · ❌ 51 missing data
+Generated: 12/28/2026, 9:05:40 PM
 
-INCOMPLETE (65)
-
-Apollo Evo [apollo_evo]
-  Path: A-F\A\Apollo\B\Evo
-  - stock format: topSpeed 335, acceleration 75.7
-  - maxStar format: oneStar topSpeed 337.5, twoStar topSpeed 340.7, threeStar topSpeed 343.6, fourStar topSpeed 347.9, fourStar handling 58.7, fiveStar topSpeed 352.1, fiveStar nitro 62.8, sixStar topSpeed 352.3
-  - gold format: topSpeed 355
-
-Apollo IE [apollo_ie]
-  Path: A-F\A\Apollo\B\IE
-  - gold format: topSpeed 348.3
-
-Aston Martin DB11 [aston_martin_db11]
-  Path: A-F\A\AstonMartin\B\DB11
-  - stock format: topSpeed 322, acceleration 66.7
-  - maxStar format: oneStar topSpeed 328.2, oneStar acceleration 69.2, twoStar topSpeed 335, threeStar topSpeed 339.8
-  - gold format: topSpeed 340.6, acceleration 74.2, nitro 55.4
+INCOMPLETE (59)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -32,21 +16,11 @@ Aston Martin One-77 [aston_martin_one_77]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 363.5, handling 68.7
 
-Aston Martin Valiant [aston_martin_valiant]  (new update)
-  Path: A-F\A\AstonMartin\B\Valiant
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-
 Aston Martin Valour [aston_martin_valour]
   Path: A-F\A\AstonMartin\B\Valour
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 331
-
-Aston Martin Vantage GT12 [aston_martin_vantage_gt12]
-  Path: A-F\A\AstonMartin\B\VantageGT12
-  - stock format: topSpeed 322, acceleration 68.5
-  - maxStar format: oneStar topSpeed 324.4, twoStar topSpeed 327.5, twoStar acceleration 71.7, threeStar topSpeed 330.1, fourStar topSpeed 334, fiveStar topSpeed 336.4, fiveStar acceleration 77.4
-  - gold format: topSpeed 337.8
 
 BMW M4 GT3 [bmw_m4_gt3]
   Path: A-F\B\BMW\B\M4GT3
@@ -387,19 +361,18 @@ Volkswagen W12 Coupé [volkswagen_w12_coupe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 370.5
 
-Zenvo TSR-S [zenvo_tsr_s]
-  Path: T-Z\Z\Zenvo\B\TSRS
-  - stock format: topSpeed 325, acceleration 74.8
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 342.4
-
-COMPLETE (18)
+COMPLETE (24)
   Apex AP-0
+  Apollo Evo
+  Apollo IE
   Apollo N
   Arash AF10
   Arash AF8 Falcon Edition
   Ares Panther  (newer)
+  Aston Martin DB11
   Aston Martin DBS Superleggera
+  Aston Martin Valiant  (new update)
+  Aston Martin Vantage GT12
   BMW M Hybrid V8  (newer)
   Chevrolet Corvette Grand Sport
   Ferrari 12 Cilindri  (newer)
@@ -412,9 +385,10 @@ COMPLETE (18)
   Porsche 911 GT3 RS (2023)  (newer)
   Porsche 917 Living Legend  (newer)
   Toyota Supra RZ Mark IV  (newer)
+  Zenvo TSR-S
 
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        14         8           6            0             6
-New update cars            2         0           2            0             2
-Older cars                67        10          57           12            45
+New update cars            2         1           1            0             1
+Older cars                67        15          52            8            44
