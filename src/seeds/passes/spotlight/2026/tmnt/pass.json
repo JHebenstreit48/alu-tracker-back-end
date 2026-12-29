@@ -1,0 +1,12 @@
+{
+  "id": "tmnt",
+  "passType": "spotlight",
+  "name": "TMNT Pass",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-10",
+  "end": "2027-01-07",
+  "mainCar": "ford_gt_mk_iv_tmnt_edition",
+  "tierPoints": "SP",
+  "missionPoints": "SP",
+  "tierCount": 12
+}

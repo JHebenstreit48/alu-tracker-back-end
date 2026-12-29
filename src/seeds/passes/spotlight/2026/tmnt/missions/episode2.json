@@ -1,0 +1,18 @@
+{
+  "episode": 2,
+  "completionRewards": [
+    { "type": "currency", "name": "Turtle Tokens", "amount": 2500 }
+  ],
+  "missions": [
+    { "objective": "Drive 15,000 meters", "car": "ford_gt_mk_iv_tmnt_edition", "points": 50 },
+    { "objective": "Perform 20 Perfect Nitros", "car": "ford_gt_mk_iv_tmnt_edition", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "vanda_electrics_dendrobium" },
+    { "objective": "Perform 10 360s", "car": "vanda_electrics_dendrobium", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ginetta_akula", "points": 50 },
+    { "objective": "Perform 15 stunts", "car": "ginetta_akula", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "rimac_concept_one", "points": 50 },
+    { "objective": "Perform 50 seconds of nitro time", "car": "rimac_concept_one" },
+    { "objective": "Drive 15,000 meters", "car": "automobili_pininfarina_battista" },
+    { "objective": "Perform 20 jumps", "car": "automobili_pininfarina_battista" }
+  ]
+}
