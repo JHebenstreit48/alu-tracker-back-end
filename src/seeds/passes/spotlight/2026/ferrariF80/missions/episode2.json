@@ -1,0 +1,18 @@
+{
+  "episode": 2,
+  "completionRewards": [
+    { "type": "currency", "name": "Prestige Tokens", "amount": 2500 }
+  ],
+  "missions": [
+    { "objective": "Drive 15,000 meters", "car": "ferrari_f80", "points": 50 },
+    { "objective": "Perform 20 Perfect Nitros", "car": "ferrari_f80", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ferrari_296_gtb", "points": 50 },
+    { "objective": "Perform 10 360s", "car": "ferrari_296_gtb", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ferrari_f12_berlinetta", "points": 50 },
+    { "objective": "Perform 15 stunts", "car": "ferrari_f12_berlinetta", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ferrari_laferrari_aperta", "points": 50 },
+    { "objective": "Perform 50 seconds of nitro time", "car": "ferrari_laferrari_aperta", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ferrari_sf90_stradale", "points": 100 },
+    { "objective": "Perform 20 jumps", "car": "ferrari_sf90_stradale", "points": 50 }
+  ]
+}
