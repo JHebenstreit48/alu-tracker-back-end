@@ -1,7 +1,7 @@
-MAIN STATS — CLASS C (65) · ✅ 16 complete · 🟡 3 format only · ❌ 46 missing data
-Generated: 12/28/2026, 2:28:25 PM
+MAIN STATS — CLASS C (65) · ✅ 17 complete · 🟡 3 format only · ❌ 45 missing data
+Generated: 12/28/2026, 8:33:44 PM
 
-INCOMPLETE (49)
+INCOMPLETE (48)
 
 Aston Martin V12 Speedster [aston_martin_v12_speedster]
   Path: A-F\A\AstonMartin\C\V12Speedster
@@ -85,10 +85,6 @@ Ferrari 599XX Evo [ferrari_599xx_evo]
   - stock format: topSpeed 305
   - maxStar format: oneStar topSpeed 307.3, twoStar topSpeed 310.6, fourStar topSpeed 316, fiveStar topSpeed 320.4
   - gold format: topSpeed 322
-
-Ferrari Amalfi [ferrari_amalfi]  (new update)
-  Path: A-F\F\Ferrari\C\Amalfi
-  - maxStar unfinished: threeStar, fourStar, fiveStar
 
 Ferrari Daytona SP3 [ferrari_daytona_sp3]
   Path: A-F\F\Ferrari\C\DaytonaSP3
@@ -296,7 +292,7 @@ Vencer Sarthe [vencer_sarthe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5
 
-COMPLETE (16)
+COMPLETE (17)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
@@ -309,6 +305,7 @@ COMPLETE (16)
   Brabham BT62
   Citroën DS Survolt  (newer)
   Dodge Charger SRT® Hellcat Redeye Widebody  (newer)
+  Ferrari Amalfi  (new update)
   Lucid Air Sapphire  (newer)
   Mercedes-Benz AMG GT Black Series
   Mercedes-Benz CLK-GTR
@@ -317,5 +314,5 @@ COMPLETE (16)
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        11         6           5            0             5
-New update cars            1         0           1            0             1
+New update cars            1         1           0            0             0
 Older cars                53        10          43            3            40
