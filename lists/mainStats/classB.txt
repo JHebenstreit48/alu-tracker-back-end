@@ -1,7 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 23 complete · 🟡 8 format only · ❌ 52 missing data
-Generated: 12/28/2026, 4:12:05 PM
+MAIN STATS — CLASS B (83) · ✅ 24 complete · 🟡 8 format only · ❌ 51 missing data
+Generated: 12/28/2026, 9:05:40 PM
 
-INCOMPLETE (60)
+INCOMPLETE (59)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -361,13 +361,7 @@ Volkswagen W12 Coupé [volkswagen_w12_coupe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 370.5
 
-Zenvo TSR-S [zenvo_tsr_s]
-  Path: T-Z\Z\Zenvo\B\TSRS
-  - stock format: topSpeed 325, acceleration 74.8
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 342.4
-
-COMPLETE (23)
+COMPLETE (24)
   Apex AP-0
   Apollo Evo
   Apollo IE
@@ -391,9 +385,10 @@ COMPLETE (23)
   Porsche 911 GT3 RS (2023)  (newer)
   Porsche 917 Living Legend  (newer)
   Toyota Supra RZ Mark IV  (newer)
+  Zenvo TSR-S
 
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        14         8           6            0             6
 New update cars            2         1           1            0             1
-Older cars                67        14          53            8            45
+Older cars                67        15          52            8            44
