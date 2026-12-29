@@ -1,0 +1,1 @@
+export * from '@/types/scripts/events/eventTypes';

@@ -1,0 +1,13 @@
+{
+  "id": "jingleAllTheWay",
+  "eventType": "spotlight",
+  "name": "Jingle All the Way",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-23",
+  "end": "2027-01-21",
+  "mainCar": "peugeot_inception",
+  "supportCars": ["lamborghini_gallardo_lp_560_4", "porsche_911_gt3_rs", "ferrari_499p_modificata", "bugatti_chiron"],
+  "currency": "Holiday Tokens",
+  "passId": "jingleAllTheWay",
+  "shopId": "jingleAllTheWay"
+}

@@ -22,6 +22,9 @@
     "seed:passes": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importPasses/importPasses.ts",
     "seed:passes:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importPasses/importPasses.ts --dry",
 
+    "seed:events": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts",
+    "seed:events:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts --dry",
+
     "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts",
     "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts --apply",
 
