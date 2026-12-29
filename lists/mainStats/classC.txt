@@ -1,13 +1,7 @@
-MAIN STATS — CLASS C (65) · ✅ 17 complete · 🟡 3 format only · ❌ 45 missing data
-Generated: 12/28/2026, 8:33:44 PM
+MAIN STATS — CLASS C (65) · ✅ 19 complete · 🟡 2 format only · ❌ 44 missing data
+Generated: 12/28/2026, 8:55:28 PM
 
-INCOMPLETE (48)
-
-Aston Martin V12 Speedster [aston_martin_v12_speedster]
-  Path: A-F\A\AstonMartin\C\V12Speedster
-  - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 300.3
+INCOMPLETE (46)
 
 ATS Automobili Corsa RRTurbo [ats_automobili_corsa_rrturbo]
   Path: A-F\A\ATSAutomobili\C\CorsaRRTurbo
@@ -67,12 +61,6 @@ Dodge Viper ACR [dodge_viper_acr]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 303.9, handling 86.2
-
-Donkervoort D8 GTO Individual Series [donkervoort_d8_gto_individual_series]
-  Path: A-F\D\Donkervoort\C\D8GTOIndividualSeries
-  - stock format: topSpeed 286, acceleration 76.6
-  - maxStar format: oneStar topSpeed 289.2, twoStar topSpeed 293.9, twoStar handling 68.1, twoStar nitro 54, threeStar topSpeed 297, fourStar topSpeed 299.7
-  - gold format: topSpeed 313
 
 Ferrari 296 GTB [ferrari_296_gtb]
   Path: A-F\F\Ferrari\C\296GTB
@@ -292,7 +280,7 @@ Vencer Sarthe [vencer_sarthe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5
 
-COMPLETE (17)
+COMPLETE (19)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
@@ -300,11 +288,13 @@ COMPLETE (17)
   Art Machines by Jannarelly Aella-60  (newer)
   Artega Scalo Superelletra
   Aston Martin DBS 770 Ultimate  (newer)
+  Aston Martin V12 Speedster
   Audi R8 Coupé V10 Performance Quattro  (newer)
   Bentley Mulliner Bacalar
   Brabham BT62
   Citroën DS Survolt  (newer)
   Dodge Charger SRT® Hellcat Redeye Widebody  (newer)
+  Donkervoort D8 GTO Individual Series
   Ferrari Amalfi  (new update)
   Lucid Air Sapphire  (newer)
   Mercedes-Benz AMG GT Black Series
@@ -315,4 +305,4 @@ BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        11         6           5            0             5
 New update cars            1         1           0            0             0
-Older cars                53        10          43            3            40
+Older cars                53        12          41            2            39
