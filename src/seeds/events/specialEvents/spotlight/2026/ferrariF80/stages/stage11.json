@@ -1,0 +1,26 @@
+{
+  "stage": 11,
+  "opens": "2026-11-21",
+  "conditionsRequired": 130,
+  "car": "ferrari_f80",
+  "carAccess": "required",
+  "track": "Tuscany - Over the Hills",
+  "mode": "Classic",
+  "tickets": 3,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Meters drifted: 750"], "repeats": 5, "reward": { "type": "pack", "name": "Class A Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Race 2,300 meters"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Collect 3 Stars", "Race 2,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 15000 } },
+    { "goals": ["Race 2,750 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 20 }, "stars": 2 },
+    { "goals": ["Collect 4 Stars", "Race 3,000 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 750 }, "stars": 2 },
+    { "goals": ["Race 3,250 meters", "Nitro time: 12 seconds"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 30000 }, "stars": 3 },
+    { "goals": ["Collect 5 Stars", "Race 3,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1000 }, "stars": 3 },
+    { "goals": ["Race 3,750 meters", "Perfect Runs: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 60000 }, "stars": 4 },
+    { "goals": ["Collect 6 Stars", "Race 4,000 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1500 }, "stars": 4 },
+    { "goals": ["360s in one go: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 75000 }, "stars": 5 },
+    { "goals": ["Race 3,800 meters", "Perfect Nitros: 7"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 45 }, "stars": 5 },
+    { "goals": ["Collect 7 Stars", "Race 4,300 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 2000 }, "stars": 5 },
+    { "goals": ["Collect 8 Stars", "Race 5,000 meters"], "repeats": 2, "reward": { "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 6 }
+  ]
+}

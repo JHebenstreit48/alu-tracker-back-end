@@ -1,0 +1,22 @@
+{
+  "stage": 5,
+  "opens": "2026-11-15",
+  "conditionsRequired": 40,
+  "car": "ferrari_sf90_stradale",
+  "carAccess": "free try, upgradable",
+  "track": "Nevada - Dam Buster",
+  "mode": "Slipstream",
+  "tickets": 2,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Class B Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Stunts: 4"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Race 2,600 meters", "Jumps: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 10000 } },
+    { "goals": ["Collect 5 Stars", "Race 3,000 meters"], "repeats": 5, "reward": { "type": "blueprint", "name": "Ferrari SF90 Stradale", "normalizedKey": "ferrari_sf90_stradale", "amount": 1 } },
+    { "goals": ["Race 3,500 meters", "Meters drifted: 400"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 30000 }, "stars": 2 },
+    { "goals": ["Collect 6 Stars", "Nitro time: 18 seconds"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 500 }, "stars": 2 },
+    { "goals": ["Collect 7 Stars", "Race 4,000 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 },
+    { "goals": ["Race 4,300 meters", "Perfect Runs: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 15 }, "stars": 3 },
+    { "goals": ["Collect 8 Stars", "Shockwaves: 4"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 800 }, "stars": 3 },
+    { "goals": ["Collect 9 Stars", "Race 5,000 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 }
+  ]
+}

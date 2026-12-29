@@ -1,0 +1,17 @@
+{
+  "stage": 1,
+  "opens": "2026-11-11",
+  "conditionsRequired": 0,
+  "car": "ferrari_f80",
+  "carAccess": "free try, max-out",
+  "track": "Tuscany - Over the Hills",
+  "mode": "Classic",
+  "tickets": 1,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Class S Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Perfect Nitros: 5"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["360s: 5", "Air time: 4 seconds"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 35000 } },
+    { "goals": ["Collect 4 Stars", "Race 2,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 30 } },
+    { "goals": ["Collect 7 Stars", "Race 4,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 750 } }
+  ]
+}

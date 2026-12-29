@@ -1,0 +1,19 @@
+{
+  "stage": 12,
+  "opens": "2026-11-21",
+  "conditionsRequired": 130,
+  "car": "ferrari_f80",
+  "carAccess": "required",
+  "track": "Rome - Saint Peter's Kickoff",
+  "mode": "Classic",
+  "tickets": 3,
+  "ranked": true,
+  "leaderboard": [
+    { "position": "Top 1%", "rewards": [{ "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 3 }, { "type": "currency", "name": "Credits", "amount": 5000000 }, { "type": "currency", "name": "Tokens", "amount": 1000 }] },
+    { "position": "Top 10%", "rewards": [{ "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 2 }, { "type": "currency", "name": "Credits", "amount": 1000000 }, { "type": "currency", "name": "Tokens", "amount": 500 }] },
+    { "position": "Top 25%", "rewards": [{ "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, { "type": "currency", "name": "Credits", "amount": 500000 }, { "type": "currency", "name": "Tokens", "amount": 300 }] },
+    { "position": "Top 50%", "rewards": [{ "type": "pack", "name": "Class S Rare Parts Pack", "amount": 3 }, { "type": "currency", "name": "Credits", "amount": 150000 }, { "type": "currency", "name": "Tokens", "amount": 150 }] },
+    { "position": "Top 75%", "rewards": [{ "type": "pack", "name": "Class A Rare Parts Pack", "amount": 3 }, { "type": "currency", "name": "Credits", "amount": 100000 }, { "type": "currency", "name": "Tokens", "amount": 100 }] },
+    { "position": "Top 100%", "rewards": [{ "type": "pack", "name": "Class B Rare Parts Pack", "amount": 3 }, { "type": "currency", "name": "Credits", "amount": 50000 }, { "type": "currency", "name": "Tokens", "amount": 50 }] }
+  ]
+}

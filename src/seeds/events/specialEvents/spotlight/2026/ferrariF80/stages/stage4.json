@@ -1,0 +1,22 @@
+{
+  "stage": 4,
+  "opens": "2026-11-14",
+  "conditionsRequired": 30,
+  "car": "ferrari_laferrari_aperta",
+  "carAccess": "free try, upgradable",
+  "track": "Himalayas - Frozen Route",
+  "mode": "Classic",
+  "tickets": 2,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Class B Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Stunts: 3"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Race 2,000 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 10000 } },
+    { "goals": ["Collect 6 Stars"], "repeats": 5, "reward": { "type": "blueprint", "name": "Ferrari LaFerrari Aperta", "normalizedKey": "ferrari_laferrari_aperta", "amount": 1 } },
+    { "goals": ["Race 2,500 meters", "Nitro time: 15 seconds"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 25000 }, "stars": 2 },
+    { "goals": ["Collect 7 Stars"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 500 }, "stars": 2 },
+    { "goals": ["Collect 8 Stars", "Race 3,200 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 },
+    { "goals": ["Race 3,700 meters", "Shockwaves: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 15 }, "stars": 3 },
+    { "goals": ["Collect 9 Stars", "Perfect Nitros: 7"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 800 }, "stars": 3 },
+    { "goals": ["Collect 10 Stars", "Race 4,200 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "stage": 2,
+  "opens": "2026-11-12",
+  "conditionsRequired": 10,
+  "car": "ferrari_296_gtb",
+  "carAccess": "free try, upgradable",
+  "track": "U.S. Midwest - Canyon Launch",
+  "mode": "Classic",
+  "tickets": 2,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Class C Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Perfect Runs: 2"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Race 1,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 10000 } },
+    { "goals": ["Collect 2 Stars"], "repeats": 5, "reward": { "type": "blueprint", "name": "Ferrari 296 GTB", "normalizedKey": "ferrari_296_gtb", "amount": 1 } },
+    { "goals": ["Race 2,200 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 15000 }, "stars": 2 },
+    { "goals": ["Collect 3 Stars"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 500 }, "stars": 2 },
+    { "goals": ["Collect 4 Stars", "Race 2,500 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 },
+    { "goals": ["Race 2,700 meters", "Meters drifted: 300"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 15 }, "stars": 3 },
+    { "goals": ["Collect 5 Stars", "360s: 5"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 800 }, "stars": 3 },
+    { "goals": ["Collect 6 Stars", "Race 3,000 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 3 }
+  ]
+}
