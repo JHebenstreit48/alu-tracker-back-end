@@ -5,17 +5,17 @@
     { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 1 }
   ],
   "missions": [
-    { "objective": "Drift 15,000 meters in Multiplayer", "points": 121 },
-    { "objective": "Perform 40 seconds of nitro time in Multiplayer", "points": 73 },
-    { "objective": "Finish 3 races in Multiplayer", "points": 73 },
-    { "objective": "Open 50 card packs" },
-    { "objective": "Destroy 25 objects" },
-    { "objective": "Perform no barrel rolls in a single Car Hunt event race" },
-    { "objective": "Perform 5 shockwave knockdowns" },
-    { "objective": "Get 2,000 Reputation Points for your club" },
-    { "objective": "Collect 4 or fewer nitro bottles in a single race" },
-    { "objective": "Perform 10 stunts in a single race" },
-    { "objective": "Perform 60 seconds of nitro time" },
-    { "objective": "Drift 750 meters in a single race" }
+    { "objective": "Open 50 card packs", "points": 221 },
+    { "objective": "Destroy 25 objects with a Class A car", "points": 110 },
+    { "objective": "Drift 15,000 meters in Multiplayer", "points": 110 },
+    { "objective": "Perform no barrel rolls in a single Car Hunt event race", "points": 110 },
+    { "objective": "Perform 5 shockwave knockdowns", "points": 110 },
+    { "objective": "Get 2,000 Reputation Points for your club", "points": 66 },
+    { "objective": "Collect 4 or fewer nitro bottles in a single race with a 2-star car", "points": 66 },
+    { "objective": "Perform 40 seconds of nitro time in Multiplayer", "points": 66 },
+    { "objective": "Perform 10 stunts in a single race with a Class B or D car", "points": 66 },
+    { "objective": "Finish 3 races in Multiplayer", "points": 66 },
+    { "objective": "Perform 60 seconds of nitro time", "rank": 1300, "points": 66 },
+    { "objective": "Drift 750 meters in a single race", "points": 66 }
   ]
 }

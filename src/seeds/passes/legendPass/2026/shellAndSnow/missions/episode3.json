@@ -5,17 +5,17 @@
     { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 1 }
   ],
   "missions": [
-    { "objective": "Drive 25,000 meters in Multiplayer", "points": 266 },
-    { "objective": "Finish 15 races in Car Hunt events", "rank": 1600, "points": 132 },
-    { "objective": "Buy 14 items in the Legend Store", "points": 80 },
-    { "objective": "Perform 45 stunts in Car Hunt events", "points": 80 },
-    { "objective": "Perform no jumps in a single Special Event race", "points": 80 },
-    { "objective": "Drift 5,000 meters in Multiplayer", "points": 80 },
-    { "objective": "Star up any car 2 times" },
-    { "objective": "Perform 4 360s in a single race" },
-    { "objective": "Destroy 75 objects" },
-    { "objective": "Apply 4 import parts" },
-    { "objective": "Destroy 15 or fewer objects in a single race" },
-    { "objective": "Perform 6 Perfect Runs in a single race" }
+    { "objective": "Star up any car 2 times", "points": 241 },
+    { "objective": "Drive 25,000 meters in Multiplayer", "points": 241 },
+    { "objective": "Perform 4 360s in a single race with a Class S car", "points": 120 },
+    { "objective": "Destroy 75 objects", "points": 120 },
+    { "objective": "Finish 15 races in Car Hunt events", "rank": 1600, "points": 120 },
+    { "objective": "Buy 14 items in the Legend Store", "points": 72 },
+    { "objective": "Apply 4 import parts", "points": 72 },
+    { "objective": "Destroy 15 or fewer objects in a single race in the Himalayas, Norway or U.S. Midwest with a 2-star car", "points": 72 },
+    { "objective": "Perform 45 stunts in Car Hunt events", "points": 72 },
+    { "objective": "Perform no jumps in a single Special Event race", "points": 72 },
+    { "objective": "Drift 5,000 meters in Multiplayer", "points": 72 },
+    { "objective": "Perform 6 Perfect Runs in a single race", "points": 72 }
   ]
 }
