@@ -1,12 +1,12 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "current",
       "methods": [
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "name": "XMAS Spotlight (Shell & Snow Season - featured car, blueprints to confirm)",
+          "name": "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)",
           "start": "2026-12-23",
           "end": "2027-01-21",
           "objective": "Main car: Peugeot Inception. Other cars: Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS and Bugatti Chiron"
