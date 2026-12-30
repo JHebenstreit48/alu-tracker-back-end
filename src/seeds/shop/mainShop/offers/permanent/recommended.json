@@ -1,0 +1,11 @@
+[
+  {
+    "id": "welcomeBundles",
+    "tabId": "recommended",
+    "title": "Welcome Bundles",
+    "offers": [
+      { "name": "Boost Your Wallet", "access": "Free for completing tasks", "rewards": [{ "type": "currency", "name": "Tokens" }] },
+      { "name": "Token Gift", "access": "Free after watching an ad", "rewards": [{ "type": "currency", "name": "Tokens", "amount": 10 }] }
+    ]
+  }
+]

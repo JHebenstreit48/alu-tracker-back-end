@@ -1,4 +1,5 @@
 import type { ShopDoc } from '@/types/scripts/shops';
+import { validateOffers } from '@/utils/scripts/shops/validateOffers';
 
 const SHOP_TYPES = ['main', 'spotlight', 'driveSyndicate'];
 
@@ -32,7 +33,7 @@ function checkShop(shop: ShopDoc): string[] {
   const repeats = findRepeats((shop.tabs ?? []).map((tab) => tab.id));
   repeats.forEach((id) => problems.push(`${label}: tab "${id}" is listed more than once`));
 
-  return problems;
+  return [...problems, ...validateOffers(shop)];
 }
 
 export function validateShops(shops: ShopDoc[]): string[] {

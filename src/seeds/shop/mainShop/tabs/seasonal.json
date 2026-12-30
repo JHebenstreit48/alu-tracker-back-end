@@ -1,4 +1,4 @@
 [
-  { "id": "porschePanameraTurboS", "order": 70, "name": "Porsche Panamera Turbo S", "start": "2026-12-17", "end": "2027-01-01" },
-  { "id": "wMotorsLykanNeon", "order": 80, "name": "W Motors Lykan Neon", "start": "2026-12-22", "end": "2027-01-06" }
+  { "id": "porschePanameraTurboS", "seasonId": "shellAndSnow", "order": 70, "name": "Porsche Panamera Turbo S", "start": "2026-12-17", "end": "2027-01-01" },
+  { "id": "wMotorsLykanNeon", "seasonId": "shellAndSnow", "order": 80, "name": "W Motors Lykan Neon", "start": "2026-12-22", "end": "2027-01-06" }
 ]

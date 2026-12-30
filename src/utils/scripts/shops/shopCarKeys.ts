@@ -2,12 +2,19 @@ import { adminDb } from '@/firebase/firebaseAdmin';
 import type { ShopDoc } from '@/types/scripts/shops';
 
 function collectCarKeys(shop: ShopDoc): string[] {
+  const groups = shop.offerGroups ?? [];
   const keys = [
     ...(shop.items ?? []).map((item) => item.reward.normalizedKey),
     ...(shop.bundles ?? []).flatMap((bundle) =>
       (bundle.rewards ?? []).map((reward) => reward.normalizedKey)
     ),
     ...(shop.carPacks ?? []).map((pack) => pack.car),
+    ...groups.flatMap((group) => (group.cars ?? []).map((car) => car.normalizedKey)),
+    ...groups.flatMap((group) =>
+      (group.offers ?? []).flatMap((offer) =>
+        (offer.rewards ?? []).map((reward) => reward.normalizedKey)
+      )
+    ),
   ];
 
   return keys.filter((key): key is string => Boolean(key));

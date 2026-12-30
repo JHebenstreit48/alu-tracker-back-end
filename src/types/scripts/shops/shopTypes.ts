@@ -1,3 +1,5 @@
+import type { ShopOfferGroup } from '@/types/scripts/shops/offerTypes';
+
 export type ShopPrice = { amount: number; currency: string; region?: string; from?: boolean };
 
 export type ShopReward = {
@@ -28,6 +30,7 @@ export type CurrencyPack = {
 
 export type ShopTab = {
   id: string;
+  seasonId?: string;
   order?: number;
   name: string;
   description?: string;
@@ -50,6 +53,7 @@ export type ShopDoc = {
   leftover?: { creditsPerToken: number; maxCredits: number };
   tips?: string[];
   tabs?: ShopTab[];
+  offerGroups?: ShopOfferGroup[];
   items?: ShopItem[];
   bundles?: ShopBundle[];
   carPacks?: CarPack[];
