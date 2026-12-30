@@ -1,0 +1,12 @@
+{
+  "id": "jingleAllTheWay",
+  "passType": "spotlight",
+  "name": "Jingle All the Way Pass",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-23",
+  "end": "2027-01-21",
+  "mainCar": "peugeot_inception",
+  "tierPoints": "SP",
+  "missionPoints": "SP",
+  "tierCount": 12
+}

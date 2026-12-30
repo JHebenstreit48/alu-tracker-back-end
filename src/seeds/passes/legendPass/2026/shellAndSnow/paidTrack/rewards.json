@@ -1,0 +1,101 @@
+[
+  { "tier": 1, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 20 },
+    { "type": "currency", "name": "Credits", "amount": 1000000 }
+  ] },
+  { "tier": 2, "rewards": [
+    { "type": "currency", "name": "Credits", "amount": 500000 },
+    { "type": "boost", "name": "Reputation Points", "percent": 20 }
+  ] },
+  { "tier": 3, "rewards": [
+    { "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 8 },
+    { "type": "wildCard", "class": "B", "stars": 2, "amount": 3 }
+  ] },
+  { "tier": 4, "rewards": [
+    { "type": "epicImportPart", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 1 },
+    { "type": "boost", "name": "Extra Gas", "amount": 1 }
+  ] },
+  { "tier": 5, "rewards": [
+    { "type": "discount", "name": "Discount on next Bundle Pass" },
+    { "type": "boost", "name": "Trade Coins", "percent": 20 }
+  ] },
+  { "tier": 6, "rewards": [
+    { "type": "boost", "name": "Trade Coins", "percent": 30 },
+    { "type": "pack", "name": "Purple Card Pack", "amount": 4 }
+  ] },
+  { "tier": 7, "rewards": [
+    { "type": "blueprint", "name": "Porsche Panamera Turbo S", "normalizedKey": "porsche_panamera_turbo_s", "amount": 8 },
+    { "type": "currency", "name": "Style Coins", "amount": 100 }
+  ] },
+  { "tier": 8, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 5 },
+    { "type": "wildCard", "class": "C", "stars": 3, "amount": 3 }
+  ] },
+  { "tier": 9, "rewards": [
+    { "type": "currency", "name": "Credits", "amount": 750000 },
+    { "type": "epicImportPart", "name": "Porsche Panamera Turbo S", "normalizedKey": "porsche_panamera_turbo_s", "amount": 1 }
+  ] },
+  { "tier": 10, "rewards": [
+    { "type": "blueprint", "name": "Aston Martin Valiant", "normalizedKey": "aston_martin_valiant", "amount": 8 },
+    { "type": "boost", "name": "Extra Gas", "amount": 2 }
+  ] },
+  { "tier": 11, "rewards": [
+    { "type": "epicImportPart", "name": "Aston Martin Valiant", "normalizedKey": "aston_martin_valiant", "amount": 1 },
+    { "type": "pack", "name": "Shell & Snow Card Pack", "amount": 5 }
+  ] },
+  { "tier": 12, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 5 },
+    { "type": "boost", "name": "Reputation Points", "percent": 40 }
+  ] },
+  { "tier": 13, "rewards": [
+    { "type": "boost", "name": "Trade Coins", "percent": 40 }
+  ] },
+  { "tier": 14, "rewards": [
+    { "type": "currency", "name": "VIP Points", "amount": 2500 },
+    { "type": "wildCard", "class": "A", "stars": 3, "amount": 3 }
+  ] },
+  { "tier": 15, "rewards": [
+    { "type": "blueprint", "name": "Automobili Pininfarina Battista Edizione Nino Farina", "normalizedKey": "automobili_pininfarina_battista_edizione_nino_farina", "amount": 8 },
+    { "type": "boost", "name": "Extra Gas", "amount": 2 }
+  ] },
+  { "tier": 16, "rewards": [
+    { "type": "epicImportPart", "name": "Automobili Pininfarina Battista Edizione Nino Farina", "normalizedKey": "automobili_pininfarina_battista_edizione_nino_farina", "amount": 1 },
+    { "type": "wildCard", "class": "S", "stars": 2, "amount": 3 }
+  ] },
+  { "tier": 17, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 5 },
+    { "type": "emoticon", "name": "Candy Cane", "amount": 1 }
+  ] },
+  { "tier": 18, "rewards": [
+    { "type": "blueprint", "name": "Ford GT MK IV TMNT Edition", "normalizedKey": "ford_gt_mk_iv_tmnt_edition", "amount": 8 },
+    { "type": "wildCard", "class": "B", "stars": 4, "amount": 3 }
+  ] },
+  { "tier": 19, "rewards": [
+    { "type": "boost", "name": "Trade Coins", "percent": 50 },
+    { "type": "epicImportPart", "name": "Ford GT MK IV TMNT Edition", "normalizedKey": "ford_gt_mk_iv_tmnt_edition", "amount": 1 }
+  ] },
+  { "tier": 20, "rewards": [
+    { "type": "blueprint", "name": "W Motors Lykan Neon Edition", "normalizedKey": "w_motors_lykan_neon_edition", "amount": 8 },
+    { "type": "currency", "name": "Tokens", "amount": 1400 }
+  ] },
+  { "tier": 21, "rewards": [
+    { "type": "currency", "name": "Credits", "amount": 1000000 },
+    { "type": "epicImportPart", "name": "W Motors Lykan Neon Edition", "normalizedKey": "w_motors_lykan_neon_edition", "amount": 1 }
+  ] },
+  { "tier": 22, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 5 },
+    { "type": "wildCard", "class": "A", "stars": 4, "amount": 3 }
+  ] },
+  { "tier": 23, "rewards": [
+    { "type": "epicImportPart", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 1 },
+    { "type": "decal", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 1 }
+  ] },
+  { "tier": 24, "rewards": [
+    { "type": "currency", "name": "Credits", "amount": 4500000 },
+    { "type": "currency", "name": "Tokens", "amount": 1500 }
+  ] },
+  { "tier": 25, "rewards": [
+    { "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi", "amount": 10 },
+    { "type": "wildCard", "class": "S", "stars": 4, "amount": 3 }
+  ] }
+]

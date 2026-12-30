@@ -1,0 +1,11 @@
+{
+  "id": "ferrariF80",
+  "shopType": "spotlight",
+  "name": "Ferrari F80 Market",
+  "eventId": "ferrariF80",
+  "start": "2026-11-11",
+  "end": "2026-12-10",
+  "currency": "Prestige Tokens",
+  "refreshes": { "perDay": 2, "costs": [250, 500], "currency": "Tokens" },
+  "leftover": { "creditsPerToken": 20, "maxCredits": 50000 }
+}

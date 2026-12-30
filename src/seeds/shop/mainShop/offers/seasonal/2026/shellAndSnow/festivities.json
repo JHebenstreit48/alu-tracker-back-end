@@ -1,0 +1,15 @@
+[
+  {
+    "id": "festivities",
+    "tabId": "festivities",
+    "title": "Festivities",
+    "seen": "2026-12-29",
+    "end": "2026-12-30",
+    "offers": [
+      { "name": "Holiday Multi Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 1, "rewards": [{ "type": "pack", "name": "Holiday Pack", "amount": 50 }, { "type": "currency", "name": "Tokens" }, { "type": "currency", "name": "Credits" }] },
+      { "name": "DS E-Tense Performance Key Pack", "price": { "region": "US", "amount": 24.99, "currency": "USD" }, "limit": 1, "rewards": [{ "type": "key", "name": "DS Automobiles DS E-Tense Performance", "normalizedKey": "ds_automobiles_ds_e_tense_performance" }, { "type": "currency", "name": "Credits" }] },
+      { "name": "DS E-Tense Performance Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "DS Automobiles DS E-Tense Performance", "normalizedKey": "ds_automobiles_ds_e_tense_performance", "amount": 8 }, { "type": "pack", "name": "DS E-Tense Performance Pack", "amount": 8 }, { "type": "currency", "name": "Credits" }] },
+      { "name": "Pagani Utopia Coupe Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Pagani Utopia Coupe", "normalizedKey": "pagani_utopia_coupe", "amount": 8 }, { "type": "pack", "name": "Pagani Utopia Coupe Pack", "amount": 8 }, { "type": "currency", "name": "Credits" }] }
+    ]
+  }
+]

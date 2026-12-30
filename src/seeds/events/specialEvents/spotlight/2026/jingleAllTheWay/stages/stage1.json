@@ -1,0 +1,12 @@
+{
+  "stage": 1,
+  "opens": "2026-12-23",
+  "conditionsRequired": 0,
+  "car": "peugeot_inception",
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Holiday Tokens Pack", "amount": 5 } },
+    { "goals": ["Collect 5 Gingerbread Men", "360s in one go: 3"], "repeats": 4, "reward": { "type": "currency", "name": "Credits", "amount": 30000 } },
+    { "goals": ["Collect 7 Gingerbread Men", "Race 4,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 35 } },
+    { "goals": ["Collect 8 Gingerbread Men", "Race 5,000 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Holiday Tokens", "amount": 750 } }
+  ]
+}

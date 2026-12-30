@@ -1,0 +1,12 @@
+[
+  { "conditions": 25, "rewards": [{ "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }] },
+  { "conditions": 60, "rewards": [{ "type": "currency", "name": "Credits", "amount": 300000 }] },
+  { "conditions": 90, "rewards": [{ "type": "currency", "name": "Tokens", "amount": 100 }] },
+  { "conditions": 130, "rewards": [{ "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 2 }] },
+  { "conditions": 170, "rewards": [{ "type": "currency", "name": "Prestige Tokens", "amount": 1000 }] },
+  { "conditions": 210, "rewards": [{ "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 3 }] },
+  { "conditions": 250, "rewards": [{ "type": "currency", "name": "Tokens", "amount": 200 }] },
+  { "conditions": 290, "rewards": [{ "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 4 }] },
+  { "conditions": 340, "rewards": [{ "type": "currency", "name": "Prestige Tokens", "amount": 2000 }] },
+  { "conditions": 380, "rewards": [{ "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 3 }] }
+]

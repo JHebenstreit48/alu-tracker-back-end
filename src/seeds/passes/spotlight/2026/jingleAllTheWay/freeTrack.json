@@ -1,0 +1,16 @@
+{
+  "tiers": [
+    { "tier": 1, "rewards": [] },
+    { "tier": 2, "rewards": [{ "type": "blueprint", "name": "Lamborghini Gallardo LP 560-4", "normalizedKey": "lamborghini_gallardo_lp_560_4", "amount": 5 }] },
+    { "tier": 3, "rewards": [{ "type": "blueprint", "name": "Porsche 911 GT3 RS", "normalizedKey": "porsche_911_gt3_rs", "amount": 5 }] },
+    { "tier": 4, "rewards": [{ "type": "blueprint", "name": "Ferrari 499P Modificata", "normalizedKey": "ferrari_499p_modificata", "amount": 5 }] },
+    { "tier": 5, "rewards": [{ "type": "blueprint", "name": "Bugatti Chiron", "normalizedKey": "bugatti_chiron", "amount": 5 }] },
+    { "tier": 6, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 400 }] },
+    { "tier": 7, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 450 }] },
+    { "tier": 8, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 500 }] },
+    { "tier": 9, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 600 }] },
+    { "tier": 10, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 700 }] },
+    { "tier": 11, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 900 }] },
+    { "tier": 12, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 1000 }] }
+  ]
+}

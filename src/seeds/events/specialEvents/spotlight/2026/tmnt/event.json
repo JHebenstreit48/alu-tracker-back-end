@@ -1,0 +1,13 @@
+{
+  "id": "tmnt",
+  "eventType": "spotlight",
+  "name": "Teenage Mutant Ninja Turtles",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-10",
+  "end": "2027-01-07",
+  "mainCar": "ford_gt_mk_iv_tmnt_edition",
+  "supportCars": ["vanda_electrics_dendrobium", "ginetta_akula", "rimac_concept_one", "automobili_pininfarina_battista"],
+  "currency": "Turtle Tokens",
+  "passId": "tmnt",
+  "shopId": "tmnt"
+}

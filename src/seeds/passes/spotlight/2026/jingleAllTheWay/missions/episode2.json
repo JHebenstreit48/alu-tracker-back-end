@@ -1,0 +1,8 @@
+{
+  "episode": 2,
+  "unlocks": "2027-01-06",
+  "completionRewards": [
+    { "type": "currency", "name": "Holiday Tokens", "amount": 2500 }
+  ],
+  "missions": []
+}

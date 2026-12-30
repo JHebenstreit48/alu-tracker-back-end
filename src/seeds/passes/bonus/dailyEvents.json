@@ -1,0 +1,23 @@
+{
+  "id": "dailyEventsPass",
+  "passType": "bonus",
+  "name": "Daily Events Pass",
+  "durationDays": 14,
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 6.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "benefits": [
+    "15 Daily Event Tickets in total",
+    "2 free Ticket refills every day",
+    "Tickets refill 20% faster",
+    "Lower Ticket cost for Car Hunt events",
+    "Double car packs from Car Hunt events",
+    "Bonus event for pass owners"
+  ]
+}

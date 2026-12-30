@@ -1,0 +1,11 @@
+[
+  { "conditions": 20, "rewards": [{ "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 2 }] },
+  { "conditions": 40, "rewards": [{ "type": "currency", "name": "Credits", "amount": 150000 }] },
+  { "conditions": 60, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 1000 }] },
+  { "conditions": 80, "rewards": [{ "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 3 }] },
+  { "conditions": 100, "rewards": [{ "type": "currency", "name": "Tokens", "amount": 200 }] },
+  { "conditions": 125, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 2000 }] },
+  { "conditions": 150, "rewards": [{ "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 5 }] },
+  { "conditions": 170, "rewards": [{ "type": "epicImportPart", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 1 }] },
+  { "conditions": 175, "rewards": [{ "type": "epicImportPart", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 1 }] }
+]

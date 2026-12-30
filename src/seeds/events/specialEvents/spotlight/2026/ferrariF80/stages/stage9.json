@@ -1,0 +1,26 @@
+{
+  "stage": 9,
+  "opens": "2026-11-19",
+  "conditionsRequired": 90,
+  "car": "ferrari_laferrari_aperta",
+  "carAccess": "free try, upgradable",
+  "track": "Greenland - Coastal Ice",
+  "mode": "Slipstream",
+  "tickets": 2,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Stunts: 6"], "repeats": 5, "reward": { "type": "pack", "name": "Class A Rare Parts Pack", "amount": 1 }, "stars": 4 },
+    { "goals": ["Air time: 4.5 seconds"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 }, "stars": 4 },
+    { "goals": ["360s: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 40000 }, "stars": 4 },
+    { "goals": ["Race 2,000 meters", "Meters drifted: 700"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1000 }, "stars": 4 },
+    { "goals": ["Collect 5 Stars", "Nitro time: 25 seconds"], "repeats": 5, "reward": { "type": "blueprint", "name": "Ferrari LaFerrari Aperta", "normalizedKey": "ferrari_laferrari_aperta", "amount": 1 }, "stars": 4 },
+    { "goals": ["Collect 6 Stars", "Race 2,500 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 4 },
+    { "goals": ["Race 2,800 meters", "Nitro Bottles: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 40 }, "stars": 5 },
+    { "goals": ["Collect 8 Stars", "Jumps: 4"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1200 }, "stars": 5 },
+    { "goals": ["Collect 9 Stars", "Race 3,200 meters"], "repeats": 2, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 5 },
+    { "goals": ["Perfect Runs: 4"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 60000 }, "stars": 6 },
+    { "goals": ["Race 3,500 meters", "Perfect Nitros: 8"], "repeats": 3, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 6 },
+    { "goals": ["Collect 10 Stars", "Shockwaves: 4"], "repeats": 2, "reward": { "type": "epicImportPart", "name": "Ferrari LaFerrari Aperta", "normalizedKey": "ferrari_laferrari_aperta", "amount": 1 }, "stars": 6 },
+    { "goals": ["Collect 11 Stars", "Race 3,900 meters"], "repeats": 2, "reward": { "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 6 }
+  ]
+}

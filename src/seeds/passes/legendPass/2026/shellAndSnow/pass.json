@@ -1,0 +1,15 @@
+{
+  "id": "shellAndSnow",
+  "passType": "legend",
+  "name": "Shell and Snow Legend Pass",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-10",
+  "end": "2027-01-07",
+  "mainCar": "ferrari_amalfi",
+  "tierPoints": "LP",
+  "missionPoints": "SP",
+  "tierCount": 25,
+  "tierPrices": [
+    { "tier": 14, "amount": 195, "currency": "Tokens" }
+  ]
+}

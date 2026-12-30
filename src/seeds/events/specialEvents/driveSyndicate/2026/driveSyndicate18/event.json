@@ -1,0 +1,13 @@
+{
+  "id": "driveSyndicate18",
+  "eventType": "driveSyndicate",
+  "name": "Drive Syndicate 18: Spearhead of the Syndicate",
+  "seasonId": "shellAndSnow",
+  "start": "2026-12-17",
+  "end": "2027-01-22",
+  "mainCar": "koenigsegg_sadairs_spear",
+  "supportCars": ["ferrari_amalfi", "lamborghini_diablo_gt", "porsche_917_living_legend", "lamborghini_manifesto", "koenigsegg_chimera"],
+  "currency": "Syndicate Coins",
+  "points": "Syndicate Points",
+  "shopId": "driveSyndicate18"
+}

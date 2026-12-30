@@ -1,0 +1,17 @@
+{
+  "stage": 6,
+  "opens": "2026-11-16",
+  "conditionsRequired": 50,
+  "car": "ferrari_f80",
+  "carAccess": "free try, max-out",
+  "track": "Scotland - The Path of the Wind",
+  "mode": "Classic",
+  "tickets": 1,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Class S Rare Parts Pack", "amount": 1 } },
+    { "goals": ["Meters drifted: 600", "Jumps: 5"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Perfect Nitros: 9", "Nitro Bottles: 8"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 35000 } },
+    { "goals": ["Collect 11 Stars", "Race 5,500 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 30 } },
+    { "goals": ["Collect 12 Stars", "Race 5,900 meters"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 750 } }
+  ]
+}

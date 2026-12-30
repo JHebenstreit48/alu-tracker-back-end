@@ -1,0 +1,22 @@
+{
+  "tiers": [
+    { "tier": 1, "rewards": [] },
+    { "tier": 2, "rewards": [
+      { "type": "blueprint", "name": "Vanda Electrics Dendrobium", "normalizedKey": "vanda_electrics_dendrobium", "amount": 5 },
+      { "type": "emoticon", "name": "TMNT", "amount": 1 }
+    ] },
+    { "tier": 3, "rewards": [{ "type": "blueprint", "name": "Ginetta Akula", "normalizedKey": "ginetta_akula", "amount": 5 }] },
+    { "tier": 4, "rewards": [{ "type": "blueprint", "name": "Rimac Concept One", "normalizedKey": "rimac_concept_one", "amount": 5 }] },
+    { "tier": 5, "rewards": [{ "type": "blueprint", "name": "Automobili Pininfarina Battista", "normalizedKey": "automobili_pininfarina_battista", "amount": 5 }] },
+    { "tier": 6, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 400 }] },
+    { "tier": 7, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 450 }] },
+    { "tier": 8, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 500 }] },
+    { "tier": 9, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 600 }] },
+    { "tier": 10, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 700 }] },
+    { "tier": 11, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 900 }] },
+    { "tier": 12, "rewards": [
+      { "type": "currency", "name": "Turtle Tokens", "amount": 1000 },
+      { "type": "emoticon", "name": "TMNT", "amount": 1 }
+    ] }
+  ]
+}

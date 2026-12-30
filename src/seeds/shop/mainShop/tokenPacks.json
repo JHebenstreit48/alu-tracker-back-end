@@ -1,0 +1,8 @@
+[
+  { "amount": 40, "firstPurchase": 80, "price": { "region": "US", "amount": 1.99, "currency": "USD" } },
+  { "amount": 105, "firstPurchase": 210, "price": { "region": "US", "amount": 4.99, "currency": "USD" } },
+  { "amount": 220, "firstPurchase": 440, "price": { "region": "US", "amount": 9.99, "currency": "USD" } },
+  { "amount": 470, "price": { "region": "US", "amount": 19.99, "currency": "USD" } },
+  { "amount": 1275, "firstPurchase": 2550, "price": { "region": "US", "amount": 49.99, "currency": "USD" } },
+  { "amount": 3000, "firstPurchase": 6000, "price": { "region": "US", "amount": 99.99, "currency": "USD" } }
+]

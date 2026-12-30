@@ -1,0 +1,18 @@
+{
+  "episode": 1,
+  "completionRewards": [
+    { "type": "currency", "name": "Holiday Tokens", "amount": 2500 }
+  ],
+  "missions": [
+    { "objective": "Drive 15,000 meters", "car": "lamborghini_gallardo_lp_560_4", "points": 50 },
+    { "objective": "Perform 10 jumps", "car": "lamborghini_gallardo_lp_560_4", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "porsche_911_gt3_rs", "points": 50 },
+    { "objective": "Perform 15 Perfect Nitros", "car": "porsche_911_gt3_rs", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "ferrari_499p_modificata", "points": 50 },
+    { "objective": "Perform 15 shockwaves", "car": "ferrari_499p_modificata", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "bugatti_chiron", "points": 100 },
+    { "objective": "Perform 10 barrel rolls", "car": "bugatti_chiron", "points": 50 },
+    { "objective": "Drive 15,000 meters", "car": "peugeot_inception" },
+    { "objective": "Perform 50 seconds of nitro time", "car": "peugeot_inception" }
+  ]
+}

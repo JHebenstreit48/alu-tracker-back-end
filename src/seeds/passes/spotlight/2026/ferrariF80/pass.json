@@ -1,0 +1,12 @@
+{
+  "id": "ferrariF80",
+  "passType": "spotlight",
+  "name": "Ferrari F80 Pass",
+  "seasonId": "ferrariSeason",
+  "start": "2026-11-11",
+  "end": "2026-12-10",
+  "mainCar": "ferrari_f80",
+  "tierPoints": "SP",
+  "missionPoints": "SP",
+  "tierCount": 12
+}

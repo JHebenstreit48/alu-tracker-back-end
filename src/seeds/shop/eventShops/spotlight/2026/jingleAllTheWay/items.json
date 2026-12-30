@@ -1,0 +1,10 @@
+[
+  { "reward": { "type": "currency", "name": "Holiday Tokens", "amount": 250 }, "price": { "amount": 2500, "currency": "Trade Coins" } },
+  { "reward": { "type": "currency", "name": "Holiday Tokens", "amount": 200 }, "price": { "amount": 25000, "currency": "Credits" } },
+  { "reward": { "type": "blueprint", "name": "Lamborghini Gallardo LP 560-4", "normalizedKey": "lamborghini_gallardo_lp_560_4", "amount": 2 }, "price": { "amount": 400, "currency": "Holiday Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Porsche 911 GT3 RS", "normalizedKey": "porsche_911_gt3_rs", "amount": 2 }, "price": { "amount": 500, "currency": "Holiday Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Bugatti Chiron", "normalizedKey": "bugatti_chiron", "amount": 2 }, "price": { "amount": 900, "currency": "Holiday Tokens" } },
+  { "reward": { "type": "epicImportPart", "name": "Ferrari 499P Modificata", "normalizedKey": "ferrari_499p_modificata", "amount": 1 }, "price": { "amount": 6000, "currency": "Holiday Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 2 } },
+  { "reward": { "type": "blueprint", "name": "Ferrari 499P Modificata", "normalizedKey": "ferrari_499p_modificata", "amount": 2 } }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "Legend Pass",
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 4.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "benefits": [
+    "All paid track rewards",
+    "VIP Points"
+  ]
+}

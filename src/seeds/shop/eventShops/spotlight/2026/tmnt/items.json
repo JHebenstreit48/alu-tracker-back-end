@@ -1,0 +1,10 @@
+[
+  { "reward": { "type": "currency", "name": "Turtle Tokens", "amount": 250 }, "price": { "amount": 2500, "currency": "Trade Coins" } },
+  { "reward": { "type": "currency", "name": "Turtle Tokens", "amount": 200 }, "price": { "amount": 25000, "currency": "Credits" } },
+  { "reward": { "type": "blueprint", "name": "Ford GT MK IV TMNT Edition", "normalizedKey": "ford_gt_mk_iv_tmnt_edition", "amount": 2 }, "price": { "amount": 1000, "currency": "Turtle Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Ginetta Akula", "normalizedKey": "ginetta_akula", "amount": 2 }, "price": { "amount": 500, "currency": "Turtle Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Vanda Electrics Dendrobium", "normalizedKey": "vanda_electrics_dendrobium", "amount": 2 }, "price": { "amount": 800, "currency": "Turtle Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Rimac Concept One", "normalizedKey": "rimac_concept_one", "amount": 3 }, "price": { "amount": 1200, "currency": "Turtle Tokens" } },
+  { "reward": { "type": "epicImportPart", "name": "Vanda Electrics Dendrobium", "normalizedKey": "vanda_electrics_dendrobium", "amount": 1 }, "price": { "amount": 6000, "currency": "Turtle Tokens" } },
+  { "reward": { "type": "blueprint", "name": "Automobili Pininfarina Battista", "normalizedKey": "automobili_pininfarina_battista", "amount": 2 } }
+]

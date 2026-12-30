@@ -1,0 +1,14 @@
+[
+  { "name": "TMNT Spotlight Relay", "price": { "region": "US", "amount": 0.99, "currency": "USD" }, "rewards": [{ "type": "blueprint", "name": "Vanda Electrics Dendrobium", "normalizedKey": "vanda_electrics_dendrobium", "amount": 3 }, { "type": "currency", "name": "Credits" }] },
+  { "name": "Ford Small Pack", "price": { "region": "US", "amount": 8.99, "currency": "USD", "from": true }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Ford GT MK IV TMNT Edition", "normalizedKey": "ford_gt_mk_iv_tmnt_edition", "amount": 8 }] },
+  { "name": "Akula Small Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD", "from": true }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Ginetta Akula", "normalizedKey": "ginetta_akula", "amount": 9 }] },
+  { "name": "Battista Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Automobili Pininfarina Battista", "normalizedKey": "automobili_pininfarina_battista", "amount": 8 }] },
+  { "name": "Rimac Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Rimac Concept One", "normalizedKey": "rimac_concept_one", "amount": 7 }] },
+  { "name": "TMNT Decal Multi Pack", "price": { "region": "US", "amount": 19.99, "currency": "USD" }, "limit": 1 },
+  { "name": "Akula Decal Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 1 },
+  { "name": "Rimac Decal Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 1 },
+  { "name": "Dendrobium Decal Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 1 },
+  { "name": "Ford EIP Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 4, "rewards": [{ "type": "epicImportPart", "name": "Ford GT MK IV TMNT Edition", "normalizedKey": "ford_gt_mk_iv_tmnt_edition" }] },
+  { "name": "TMNT EIP Pack", "price": { "region": "US", "amount": 2.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Vanda Electrics Dendrobium", "normalizedKey": "vanda_electrics_dendrobium", "amount": 4 }] },
+  { "name": "Spotlight Tokens Small Pack", "price": { "region": "US", "amount": 0.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "currency", "name": "Turtle Tokens", "amount": 1500 }] }
+]

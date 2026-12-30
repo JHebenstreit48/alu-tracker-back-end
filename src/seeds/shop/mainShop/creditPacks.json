@@ -1,0 +1,8 @@
+[
+  { "amount": 50000, "price": { "amount": 75, "currency": "Tokens" } },
+  { "amount": 180000, "price": { "amount": 250, "currency": "Tokens" } },
+  { "amount": 375000, "price": { "amount": 500, "currency": "Tokens" } },
+  { "amount": 700000, "price": { "amount": 800, "currency": "Tokens" } },
+  { "amount": 1750000, "price": { "amount": 1500, "currency": "Tokens" } },
+  { "amount": 5000000, "price": { "amount": 3000, "currency": "Tokens" } }
+]

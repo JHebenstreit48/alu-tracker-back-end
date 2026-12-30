@@ -1,0 +1,25 @@
+[
+  {
+    "id": "unleashed",
+    "tabId": "specialEvents",
+    "title": "Unleashed",
+    "seen": "2026-12-29",
+    "end": "2027-01-11",
+    "offers": [
+      { "name": "LEGO Technic Lamborghini Revuelto Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "LEGO Technic Lamborghini Revuelto", "normalizedKey": "lego_technic_lamborghini_revuelto", "amount": 8 }, { "type": "pack", "name": "LEGO Technic Lamborghini Revuelto Pack", "amount": 8 }, { "type": "currency", "name": "Credits" }] },
+      { "name": "LEGO Technic Lamborghini Revuelto EIP Pack", "price": { "region": "US", "amount": 6.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "LEGO Technic Lamborghini Revuelto", "normalizedKey": "lego_technic_lamborghini_revuelto", "amount": 3 }, { "type": "currency", "name": "Credits" }] }
+    ]
+  },
+  {
+    "id": "grandPrix",
+    "tabId": "specialEvents",
+    "title": "Grand Prix",
+    "seen": "2026-12-29",
+    "end": "2027-01-14",
+    "offers": [
+      { "name": "Grand Prix Relay", "price": { "amount": 500, "currency": "Tokens" }, "note": "Part 1 of 3", "rewards": [{ "type": "blueprint", "name": "Aston Martin Valiant", "normalizedKey": "aston_martin_valiant", "amount": 2 }, { "type": "currency", "name": "Credits" }] },
+      { "name": "Aston Martin Valiant Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Aston Martin Valiant", "normalizedKey": "aston_martin_valiant", "amount": 7 }, { "type": "pack", "name": "Aston Martin Valiant Pack", "amount": 3 }, { "type": "currency", "name": "Credits" }] },
+      { "name": "Aston Martin Valiant EIP Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Aston Martin Valiant", "normalizedKey": "aston_martin_valiant", "amount": 1 }, { "type": "currency", "name": "Credits" }] }
+    ]
+  }
+]

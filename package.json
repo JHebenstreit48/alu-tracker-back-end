@@ -6,14 +6,30 @@
   "scripts": {
     "seed:cars": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCars/importCars.ts",
     "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCars/importCarsSelected.ts",
+
     "seed:images": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCarImages.ts",
+    "seed:icons": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importIcons.ts",
+    "seed:logos": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importLogos.ts",
+
     "seed:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importBrands.ts",
+
     "seed:garage-levels": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importGarageLevels.ts",
+
     "seed:legend-store": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importLegendStore.ts",
     "seed:blueprint-credits": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/LegendStore/importBlueprintCredits.ts",
     "seed:trade-coins": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/LegendStore/importTradeCoins.ts",
-    "seed:icons": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importIcons.ts",
-    "seed:logos": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importLogos.ts",
+
+    "seed:passes": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importPasses/importPasses.ts",
+    "seed:passes:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importPasses/importPasses.ts --dry",
+
+    "seed:events": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts",
+    "seed:events:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts --dry",
+
+    "seed:seasons": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importSeasons/importSeasons.ts",
+    "seed:seasons:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importSeasons/importSeasons.ts --dry",
+
+    "seed:shops": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importShops/importShops.ts",
+    "seed:shops:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importShops/importShops.ts --dry",
 
     "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts",
     "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts --apply",

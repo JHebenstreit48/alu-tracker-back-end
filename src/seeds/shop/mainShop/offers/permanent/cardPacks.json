@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cardPacks",
+    "tabId": "cardPacks",
+    "title": "Card Packs",
+    "offers": [
+      { "name": "Premium Pack", "price": { "amount": 65, "currency": "Tokens" }, "note": "Up to 6 cards" },
+      { "name": "Ads Pack", "access": "Free after watching an ad", "note": "Up to 3 cards" },
+      { "name": "Classic Pack", "access": "Free on a timer", "note": "Up to 3 cards" },
+      { "name": "Collector Pack", "price": { "amount": 95, "currency": "Tokens" }, "note": "Example: Collector I, up to 4 cards. Your stage depends on your Garage Level." }
+    ]
+  }
+]

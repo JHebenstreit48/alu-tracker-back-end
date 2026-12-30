@@ -1,0 +1,16 @@
+{
+  "id": "overclockPass",
+  "passType": "bonus",
+  "name": "Overclock Pass",
+  "durationDays": 28,
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 7.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "benefits": ["Overclocks all cars that have an Overclock Boost available"]
+}

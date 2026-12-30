@@ -1,0 +1,13 @@
+{
+  "id": "ferrariF80",
+  "eventType": "spotlight",
+  "name": "Ferrari F80",
+  "seasonId": "ferrariSeason",
+  "start": "2026-11-11",
+  "end": "2026-12-10",
+  "mainCar": "ferrari_f80",
+  "supportCars": ["ferrari_296_gtb", "ferrari_f12_berlinetta", "ferrari_laferrari_aperta", "ferrari_sf90_stradale"],
+  "currency": "Prestige Tokens",
+  "passId": "ferrariF80",
+  "shopId": "ferrariF80"
+}

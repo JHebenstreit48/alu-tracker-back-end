@@ -1,0 +1,26 @@
+{
+  "stage": 10,
+  "opens": "2026-11-20",
+  "conditionsRequired": 110,
+  "car": "ferrari_sf90_stradale",
+  "carAccess": "free try, upgradable",
+  "track": "India - Tea Rush",
+  "mode": "Classic",
+  "tickets": 2,
+  "conditions": [
+    { "goals": ["Finish the race"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 } },
+    { "goals": ["Stunts: 7"], "repeats": 5, "reward": { "type": "pack", "name": "Class S Rare Parts Pack", "amount": 1 }, "stars": 4 },
+    { "goals": ["Air time: 7 seconds"], "repeats": 5, "reward": { "type": "pack", "name": "Prestige Tokens Pack", "amount": 5 }, "stars": 4 },
+    { "goals": ["Nitro time: 20 seconds"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 50000 }, "stars": 4 },
+    { "goals": ["Race 3,500 meters", "360s: 5"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1000 }, "stars": 4 },
+    { "goals": ["Collect 6 Stars", "Jumps: 6"], "repeats": 5, "reward": { "type": "blueprint", "name": "Ferrari SF90 Stradale", "normalizedKey": "ferrari_sf90_stradale", "amount": 1 }, "stars": 4 },
+    { "goals": ["Collect 7 Stars", "Race 4,000 meters"], "repeats": 1, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 4 },
+    { "goals": ["Race 4,300 meters", "Meters drifted: 600"], "repeats": 3, "reward": { "type": "currency", "name": "Tokens", "amount": 40 }, "stars": 5 },
+    { "goals": ["Collect 8 Stars", "Shockwaves: 4"], "repeats": 3, "reward": { "type": "currency", "name": "Prestige Tokens", "amount": 1200 }, "stars": 5 },
+    { "goals": ["Collect 9 Stars", "Race 4,000 meters"], "repeats": 2, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 5 },
+    { "goals": ["360s in one go: 3"], "repeats": 3, "reward": { "type": "currency", "name": "Credits", "amount": 70000 }, "stars": 6 },
+    { "goals": ["Race 5,200 meters", "Barrel Rolls in one go: 2"], "repeats": 3, "reward": { "type": "blueprint", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 6 },
+    { "goals": ["Collect 10 Stars", "Barrel Rolls: 6"], "repeats": 2, "reward": { "type": "epicImportPart", "name": "Ferrari SF90 Stradale", "normalizedKey": "ferrari_sf90_stradale", "amount": 1 }, "stars": 6 },
+    { "goals": ["Collect 11 Stars", "Race 5,600 meters"], "repeats": 2, "reward": { "type": "epicImportPart", "name": "Ferrari F80", "normalizedKey": "ferrari_f80", "amount": 1 }, "stars": 6 }
+  ]
+}

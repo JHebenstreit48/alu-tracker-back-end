@@ -1,0 +1,10 @@
+{
+  "id": "tmnt",
+  "shopType": "spotlight",
+  "name": "TMNT Market",
+  "eventId": "tmnt",
+  "start": "2026-12-10",
+  "end": "2027-01-07",
+  "currency": "Turtle Tokens",
+  "refreshes": { "perDay": 2, "costs": [250], "currency": "Tokens" }
+}

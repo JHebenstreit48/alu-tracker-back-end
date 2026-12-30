@@ -1,0 +1,7 @@
+[
+  { "name": "Inception Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception", "amount": 4 }] },
+  { "name": "499P Small Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Ferrari 499P Modificata", "normalizedKey": "ferrari_499p_modificata", "amount": 7 }] },
+  { "name": "Inception EIP Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Peugeot Inception", "normalizedKey": "peugeot_inception" }] },
+  { "name": "Spotlight EIP Multi Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Lamborghini Gallardo LP 560-4", "normalizedKey": "lamborghini_gallardo_lp_560_4", "amount": 2 }] },
+  { "name": "Spotlight Tokens Small Pack", "price": { "region": "US", "amount": 0.99, "currency": "USD", "from": true }, "limit": 2, "rewards": [{ "type": "currency", "name": "Holiday Tokens", "amount": 1500 }] }
+]
