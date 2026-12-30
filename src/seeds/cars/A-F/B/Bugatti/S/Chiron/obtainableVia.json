@@ -1,21 +1,16 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "current",
       "methods": [
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "name": "XMAS Spotlight (Shell & Snow Season - featured car)",
+          "name": "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)",
           "start": "2026-12-23",
           "end": "2027-01-21",
-          "objective": "Blueprints to confirm. Other cars: Peugeot Inception (main car), Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS and Ferrari 499P Modificata"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+          "objective": "Main car: Peugeot Inception. Other cars: Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS and Ferrari 499P Modificata"
+        },
         {
           "area": "Shop",
           "section": "Limited Time Packs",
