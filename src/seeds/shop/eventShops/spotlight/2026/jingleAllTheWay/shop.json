@@ -1,0 +1,10 @@
+{
+  "id": "jingleAllTheWay",
+  "shopType": "spotlight",
+  "name": "Holiday Market",
+  "eventId": "jingleAllTheWay",
+  "start": "2026-12-23",
+  "end": "2027-01-21",
+  "currency": "Holiday Tokens",
+  "refreshes": { "perDay": 4, "costs": [250], "currency": "Tokens" }
+}

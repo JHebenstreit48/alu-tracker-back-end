@@ -1,0 +1,8 @@
+[
+  { "car": "ferrari_amalfi", "price": { "amount": 500, "currency": "Syndicate Coins" } },
+  { "car": "lamborghini_diablo_gt", "price": { "amount": 1600, "currency": "Syndicate Coins" } },
+  { "car": "porsche_917_living_legend", "unlocksAt": 250000 },
+  { "car": "lamborghini_manifesto", "unlocksAt": 450000 },
+  { "car": "koenigsegg_sadairs_spear", "unlocksAt": 670000 },
+  { "car": "koenigsegg_chimera", "unlocksAt": 675000 }
+]

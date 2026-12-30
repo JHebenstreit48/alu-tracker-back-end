@@ -1,0 +1,8 @@
+[
+  { "amount": 1400, "price": { "region": "US", "amount": 1.99, "currency": "USD" } },
+  { "amount": 3850, "price": { "region": "US", "amount": 4.99, "currency": "USD" }, "bonusPercent": 10 },
+  { "amount": 8500, "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "bonusPercent": 21 },
+  { "amount": 18500, "price": { "region": "US", "amount": 19.99, "currency": "USD" }, "bonusPercent": 32 },
+  { "amount": 50000, "price": { "region": "US", "amount": 49.99, "currency": "USD" }, "bonusPercent": 42 },
+  { "amount": 120000, "price": { "region": "US", "amount": 99.99, "currency": "USD" }, "bonusPercent": 71 }
+]

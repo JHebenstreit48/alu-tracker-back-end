@@ -1,0 +1,17 @@
+[
+  { "id": "premiumPasses", "order": 10, "name": "Premium Passes", "description": "Legend Pass, Ultimate Legend Pass and Bonus Passes.", "link": "/passes", "linkLabel": "View all passes" },
+  { "id": "searchByCar", "order": 20, "name": "Search By Car", "description": "Find shop offers for a specific car." },
+  { "id": "recommended", "order": 30, "name": "Recommended" },
+  { "id": "festivities", "order": 40, "name": "Festivities" },
+  { "id": "cardPacks", "order": 50, "name": "Card Packs" },
+  { "id": "specialEvents", "order": 60, "name": "Special Events" },
+  { "id": "forYou", "order": 90, "name": "For You", "description": "One-time offers picked for you, such as a key car you do not own yet." },
+  { "id": "garage", "order": 100, "name": "Garage" },
+  { "id": "cosmetics", "order": 110, "name": "Cosmetics" },
+  { "id": "gauntlet", "order": 120, "name": "Gauntlet", "description": "Blueprints and car keys for Gauntlet Coins." },
+  { "id": "limitedTimePacks", "order": 130, "name": "Limited-Time Packs", "description": "Single-car and multi-car packs for Tokens, in 1 or 10 pulls. Changes every season." },
+  { "id": "legendStore", "order": 140, "name": "Legend Store", "description": "Blueprints and import parts for Credits and Trade Coins.", "link": "/legendstoreprices", "linkLabel": "View Legend Store prices" },
+  { "id": "asphaltBank", "order": 150, "name": "Asphalt Bank" },
+  { "id": "garageLevelFund", "order": 160, "name": "Garage Level Fund", "description": "Extra rewards for reaching Garage Levels. Stage I covers levels 21 to 40. Stage II starts at level 41 and unlocks after you claim all of Stage I.", "link": "/garagelevels", "linkLabel": "View Garage Levels" },
+  { "id": "currencies", "order": 170, "name": "Currencies", "description": "Tokens for real money, and Credits for Tokens." }
+]

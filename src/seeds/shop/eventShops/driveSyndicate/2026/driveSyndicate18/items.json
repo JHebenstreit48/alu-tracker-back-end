@@ -1,0 +1,5 @@
+[
+  { "reward": { "type": "blueprint", "name": "Lamborghini Diablo GT", "normalizedKey": "lamborghini_diablo_gt", "amount": 1 }, "priceRises": true, "price": { "amount": 3200, "currency": "Syndicate Coins" } },
+  { "reward": { "type": "epicImportPart", "name": "Lamborghini Diablo GT", "normalizedKey": "lamborghini_diablo_gt", "amount": 1 }, "price": { "amount": 88889, "currency": "Syndicate Coins" } },
+  { "reward": { "type": "importPart", "name": "Class C Rare Import Part", "class": "C", "amount": 1 }, "price": { "amount": 6400, "currency": "Syndicate Coins" } }
+]

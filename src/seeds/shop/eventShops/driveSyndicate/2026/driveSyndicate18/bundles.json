@@ -1,0 +1,16 @@
+[
+  { "name": "Coins Relay", "price": { "amount": 500, "currency": "Tokens" }, "rewards": [{ "type": "currency", "name": "Syndicate Coins", "amount": 25000 }] },
+  { "name": "DS Credits Small Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD", "from": true }, "limit": 3, "rewards": [{ "type": "currency", "name": "Credits", "amount": 1250000 }] },
+  { "name": "Super Currencies Small Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 1 },
+  { "name": "Sadair's Star Up Pack", "price": { "region": "US", "amount": 19.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Koenigsegg Sadair's Spear", "normalizedKey": "koenigsegg_sadairs_spear" }] },
+  { "name": "Sadair's EIP Pack", "price": { "region": "US", "amount": 29.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Koenigsegg Sadair's Spear", "normalizedKey": "koenigsegg_sadairs_spear" }] },
+  { "name": "Chimera Star Up Pack", "price": { "region": "US", "amount": 14.99, "currency": "USD" }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Koenigsegg Chimera", "normalizedKey": "koenigsegg_chimera" }] },
+  { "name": "Chimera EIP Pack", "price": { "region": "US", "amount": 19.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Koenigsegg Chimera", "normalizedKey": "koenigsegg_chimera" }] },
+  { "name": "Manifesto Star Up Pack", "price": { "region": "US", "amount": 12.99, "currency": "USD" }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Lamborghini Manifesto", "normalizedKey": "lamborghini_manifesto" }] },
+  { "name": "Manifesto EIP Pack", "price": { "region": "US", "amount": 19.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Lamborghini Manifesto", "normalizedKey": "lamborghini_manifesto" }] },
+  { "name": "917 Star Up Pack", "price": { "region": "US", "amount": 6.99, "currency": "USD" }, "limit": 1, "rewards": [{ "type": "blueprint", "name": "Porsche 917 Living Legend", "normalizedKey": "porsche_917_living_legend" }] },
+  { "name": "917 EIP Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Porsche 917 Living Legend", "normalizedKey": "porsche_917_living_legend" }] },
+  { "name": "Diablo EIP Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Lamborghini Diablo GT", "normalizedKey": "lamborghini_diablo_gt" }] },
+  { "name": "Amalfi Star Up Pack", "price": { "region": "US", "amount": 9.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "blueprint", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi" }] },
+  { "name": "Amalfi EIP Pack", "price": { "region": "US", "amount": 4.99, "currency": "USD" }, "limit": 2, "rewards": [{ "type": "epicImportPart", "name": "Ferrari Amalfi", "normalizedKey": "ferrari_amalfi" }] }
+]

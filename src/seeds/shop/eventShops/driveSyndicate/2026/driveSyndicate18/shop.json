@@ -1,0 +1,14 @@
+{
+  "id": "driveSyndicate18",
+  "shopType": "driveSyndicate",
+  "name": "Syndicate Shop",
+  "eventId": "driveSyndicate18",
+  "start": "2026-12-17",
+  "end": "2027-01-22",
+  "currency": "Syndicate Coins",
+  "tips": [
+    "Single items change with the car stage you are on.",
+    "The price of a single blueprint goes up each time you claim one, so buy packs before singles.",
+    "Star Up packs may differ between players."
+  ]
+}
