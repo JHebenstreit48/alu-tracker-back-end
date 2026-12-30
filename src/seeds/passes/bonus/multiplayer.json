@@ -1,0 +1,23 @@
+{
+  "id": "multiplayerPass",
+  "passType": "bonus",
+  "name": "Multiplayer Pass",
+  "durationDays": 14,
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 6.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "benefits": [
+    "1 free gas refill every day",
+    "Gas refills 25% faster",
+    "+25% Series Points per race",
+    "+10% Credits per Multiplayer race",
+    "Extra Series Score milestones",
+    "Rewards from all Leagues reached"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bonusPassBundle",
+  "passType": "bonus",
+  "name": "Bonus Pass Bundle",
+  "durationDays": 14,
+  "prices": [
+    {
+      "platforms": ["Mobile", "Steam", "Xbox"],
+      "region": "US",
+      "amount": 11.99,
+      "currency": "USD",
+      "beforeTax": true
+    }
+  ],
+  "benefits": ["Multiplayer Pass", "Daily Events Pass", "Save 14% compared to buying both"]
+}
