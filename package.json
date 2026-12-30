@@ -25,6 +25,9 @@
     "seed:events": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts",
     "seed:events:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importEvents/importEvents.ts --dry",
 
+    "seed:seasons": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importSeasons/importSeasons.ts",
+    "seed:seasons:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importSeasons/importSeasons.ts --dry",
+
     "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts",
     "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts --apply",
 

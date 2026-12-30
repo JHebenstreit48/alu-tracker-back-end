@@ -1,1 +1,8 @@
-[]
+[
+  { "id": "holidayOverdrive", "name": "Holiday Overdrive", "update": "Holiday Overdrive Update", "start": "2025-12-11", "end": "2026-01-08" },
+  { "id": "blackFriday2025", "name": "Black Friday 2025", "update": "Phantom Riders Update", "start": "2025-11-13", "end": "2025-12-11" },
+  { "id": "phantomRiders", "name": "Phantom Riders", "update": "Phantom Riders Update", "start": "2025-10-16", "end": "2025-11-13" },
+  { "id": "legacyOfSpeed", "name": "Legacy of Speed", "update": "Legacy of Speed Update", "start": "2025-07-24", "end": "2025-08-20" },
+  { "id": "koreanSpring", "name": "Korean Spring", "start": "2025-04-03", "end": "2025-04-30" },
+  { "id": "goldPursuit", "name": "Gold Pursuit", "update": "Carnival Rush Update", "year": "2025" }
+]

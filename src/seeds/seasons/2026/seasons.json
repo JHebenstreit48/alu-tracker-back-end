@@ -1,1 +1,14 @@
-[]
+[
+  { "id": "shellAndSnow", "name": "Shell and Snow", "update": "Shell and Snow Update", "start": "2026-12-10", "end": "2027-01-07", "legendPassId": "shellAndSnow" },
+  { "id": "ferrariSeason", "name": "Ferrari Season", "update": "Brawl of the Deep Update", "start": "2026-11-11", "end": "2026-12-09" },
+  { "id": "brawlOfTheDeep", "name": "Brawl of the Deep", "update": "Brawl of the Deep Update", "start": "2026-10-14", "end": "2026-11-11" },
+  { "id": "sunsetSpeedway", "name": "Sunset Speedway", "update": "Touge Masters Update", "start": "2026-09-15", "end": "2026-10-14" },
+  { "id": "pixelPursuit", "name": "Pixel Pursuit", "update": "Touge Masters Update", "start": "2026-08-18", "end": "2026-09-15" },
+  { "id": "tougeMasters", "name": "Touge Masters", "update": "Touge Masters Update", "start": "2026-07-21", "end": "2026-08-18" },
+  { "id": "rawCircuit", "name": "Raw Circuit", "update": "Audi Season Update", "start": "2026-06-23", "end": "2026-07-21" },
+  { "id": "audiSeason", "name": "Audi Season", "update": "Audi Season Update", "start": "2026-05-27", "end": "2026-06-23" },
+  { "id": "porscheOfLegends", "name": "Porsche of Legends", "update": "Porsche of Legends Update", "start": "2026-03-31", "end": "2026-05-27" },
+  { "id": "voltageRush", "name": "Voltage Rush", "update": "Flames of Fortune Update", "start": "2026-03-03", "end": "2026-03-31" },
+  { "id": "flamesOfFortune", "name": "Flames of Fortune", "update": "Flames of Fortune Update", "start": "2026-02-03", "end": "2026-03-03" },
+  { "id": "speedResolutions", "name": "Speed Resolutions", "update": "Holiday Overdrive Update", "start": "2026-01-08", "end": "2026-02-03" }
+]
