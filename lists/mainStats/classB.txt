@@ -1,7 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 34 complete · ❌ 49 missing data
-Generated: 12/31/2026, 1:26:06 PM
+MAIN STATS — CLASS B (83) · ✅ 35 complete · ❌ 48 missing data
+Generated: 12/31/2026, 2:17:32 PM
 
-MISSING DATA (49)
+MISSING DATA (48)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -36,12 +36,6 @@ Ferrari Enzo Ferrari [ferrari_enzo_ferrari]
   Path: A-F\F\Ferrari\B\EnzoFerrari
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-
-Ferrari F12 Berlinetta [ferrari_f12_berlinetta]  (newer)
-  Path: A-F\F\Ferrari\B\F12Berlinetta
-  - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold unfinished: gold
 
 Ferrari F12tdf [ferrari_f12tdf]
   Path: A-F\F\Ferrari\B\F12TDF
@@ -240,7 +234,7 @@ Volkswagen W12 Coupé [volkswagen_w12_coupe]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
 
-COMPLETE (34)
+COMPLETE (35)
   Apex AP-0
   Apollo Evo
   Apollo IE
@@ -259,6 +253,7 @@ COMPLETE (34)
   Exotic Rides W70
   Ferrari 12 Cilindri  (newer)
   Ferrari 296 GT3 Evo  (newer)
+  Ferrari F12 Berlinetta  (newer)
   FV Frangivento GT65
   Ginetta Akula  (newer)
   Glickenhaus 003S
@@ -278,6 +273,6 @@ COMPLETE (34)
 
 BY GROUP
                        Total  Complete  Missing data
-Newer (not on MEI)        14         8             6
+Newer (not on MEI)        14         9             5
 New update cars            2         2             0
 Older cars                67        24            43

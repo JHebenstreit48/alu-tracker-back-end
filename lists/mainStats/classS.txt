@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 51 complete · ❌ 42 missing data
-Generated: 12/31/2026, 11:34:03 AM
+MAIN STATS — CLASS S (93) · ✅ 52 complete · ❌ 41 missing data
+Generated: 12/31/2026, 2:17:32 PM
 
-MISSING DATA (42)
+MISSING DATA (41)
 
 Aspark Owl [aspark_owl]
   Path: A-F\A\Aspark\S\Owl
@@ -52,11 +52,6 @@ Ferrari SF90 Stradale [ferrari_sf90_stradale]
   Path: A-F\F\Ferrari\S\SF90Stradale
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-
-Ford Mustang RTR Spec 5-FD [ford_mustang_rtr_spec_5_fd]  (newer)
-  Path: A-F\F\Ford\S\MustangRTRSpec5FD
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold unfinished: gold
 
 FV Frangivento Sorpasso GT3 [fv_frangivento_sorpasso_gt3]
   Path: A-F\F\FVFrangivento\S\SorpassoGT3
@@ -210,7 +205,7 @@ W Motors Lykan HyperSport [w_motors_lykan_hypersport]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
-COMPLETE (51)
+COMPLETE (52)
   Ajlani Drakuma
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
@@ -229,6 +224,7 @@ COMPLETE (51)
   Faraday Future FFZERO1
   Ferrante Design Elytron  (newer)
   Ferrari F80  (newer)
+  Ford Mustang RTR Spec 5-FD  (newer)
   Hennessey Venom F5
   Hennessey Venom GT  (newer)
   HTT Locus Pléthore LC750
@@ -265,6 +261,6 @@ COMPLETE (51)
 
 BY GROUP
                        Total  Complete  Missing data
-Newer (not on MEI)        23        16             7
+Newer (not on MEI)        23        17             6
 New update cars            1         1             0
 Older cars                69        34            35
