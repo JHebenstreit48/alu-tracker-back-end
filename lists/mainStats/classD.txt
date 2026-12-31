@@ -1,7 +1,7 @@
-MAIN STATS — CLASS D (48) · ✅ 15 complete · ❌ 33 missing data
-Generated: 12/31/2026, 11:34:03 AM
+MAIN STATS — CLASS D (48) · ✅ 18 complete · ❌ 30 missing data
+Generated: 12/31/2026, 12:42:59 PM
 
-MISSING DATA (33)
+MISSING DATA (30)
 
 Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
   Path: A-F\A\AstonMartin\D\VantageV122022
@@ -13,14 +13,6 @@ BMW i8 Roadster [bmw_i8_roadster]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
 
-BMW Z4 LCI E89 [bmw_z4_lci_e89]
-  Path: A-F\B\BMW\D\Z4LCIE89
-  - maxStar unfinished: threeStar
-
-Chevrolet Camaro LT [chevrolet_camaro_lt]
-  Path: A-F\C\Chevrolet\D\CamaroLT
-  - maxStar unfinished: threeStar
-
 Chevrolet Corvette C7.R [chevrolet_corvette_c7r]
   Path: A-F\C\Chevrolet\D\CorvetteC7R
   - stock unfinished: stock
@@ -29,12 +21,12 @@ Chevrolet Corvette C7.R [chevrolet_corvette_c7r]
 Dodge Challenger 392 Hemi Scat Pack [dodge_challenger_392_hemi_scat_pack]
   Path: A-F\D\Dodge\D\Challenger392HemiScatPack
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar
+  - maxStar unfinished: oneStar, twoStar
 
 DS Automobiles DS E-Tense [ds_automobiles_ds_e_tense]
   Path: A-F\D\DSAutomobiles\D\DSETense
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar
+  - maxStar unfinished: oneStar, twoStar
 
 DS Automobiles DS E-Tense Performance [ds_automobiles_ds_e_tense_performance]
   Path: A-F\D\DSAutomobiles\D\DSETensePerformance
@@ -75,10 +67,6 @@ Mazda Furai [mazda_furai]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
 
-Mitsubishi Lancer Evolution X [mitsubishi_lancer_evolution_x]
-  Path: M-S\M\Mitsubishi\D\LancerEvolutionX
-  - maxStar unfinished: threeStar
-
 Nissan 370Z Neon Edition [nissan_370z_neon_edition]
   Path: M-S\N\Nissan\D\370ZNeonEdition
   - stock unfinished: stock
@@ -87,12 +75,12 @@ Nissan 370Z Neon Edition [nissan_370z_neon_edition]
 Nissan 370Z Nismo [nissan_370z_nismo]
   Path: M-S\N\Nissan\D\370ZNismo
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar
+  - maxStar unfinished: oneStar, twoStar
 
 Nissan Leaf Nismo RC [nissan_leaf_nismo_rc]
   Path: M-S\N\Nissan\D\LeafNismoRC
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar
+  - maxStar unfinished: oneStar, twoStar
 
 Peugeot Inception [peugeot_inception]  (new update)
   Path: M-S\P\Peugeot\D\Inception
@@ -161,13 +149,15 @@ Volkswagen Electric R [volkswagen_electric_r]
 Volkswagen XL Sport Concept [volkswagen_xl_sport_concept]
   Path: T-Z\V\Volkswagen\D\XLSportConcept
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar
+  - maxStar unfinished: oneStar, twoStar
 
-COMPLETE (15)
+COMPLETE (18)
   Alfa Romeo Giulia GTAm
   Bentley Continental GT3
   Bertone Runabout  (new update)
   BMW M4 GT4 Evo  (newer)
+  BMW Z4 LCI E89
+  Chevrolet Camaro LT
   Ford Mustang Mach-E1400
   Ginetta G60
   Glickenhaus 004C
@@ -179,9 +169,10 @@ COMPLETE (15)
   Lamborghini Huracán Sterrato  (newer)
   Lotus Emeya  (newer)
   Mazda RX-7 Spirit R  (newer)
+  Mitsubishi Lancer Evolution X
 
 BY GROUP
                        Total  Complete  Missing data
 Newer (not on MEI)         5         4             1
 New update cars            2         1             1
-Older cars                41        10            31
+Older cars                41        13            28

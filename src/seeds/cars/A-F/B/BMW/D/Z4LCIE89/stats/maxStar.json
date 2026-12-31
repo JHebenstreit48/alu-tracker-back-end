@@ -1,23 +1,16 @@
 {
   "oneStar": {
     "rank": 793,
-    "topSpeed": 254.8,
+    "topSpeed": 254.80,
     "acceleration": 61.55,
     "handling": 41.43,
     "nitro": 48.65
   },
   "twoStar": {
     "rank": 1111,
-    "topSpeed": 260.3,
+    "topSpeed": 260.30,
     "acceleration": 64.95,
     "handling": 44.22,
     "nitro": 52.77
-  },
-  "threeStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
   }
 }

@@ -1,11 +1,7 @@
-MAIN STATS — CLASS C (65) · ✅ 21 complete · ❌ 44 missing data
-Generated: 12/31/2026, 11:34:03 AM
+MAIN STATS — CLASS C (65) · ✅ 22 complete · ❌ 43 missing data
+Generated: 12/31/2026, 12:42:59 PM
 
-MISSING DATA (44)
-
-ATS Automobili Corsa RRTurbo [ats_automobili_corsa_rrturbo]
-  Path: A-F\A\ATSAutomobili\C\CorsaRRTurbo
-  - maxStar unfinished: fourStar
+MISSING DATA (43)
 
 BMW 3.0 CSL Hommage [bmw_30_csl_hommage]
   Path: A-F\B\BMW\C\30CSLHommage
@@ -221,7 +217,7 @@ Vencer Sarthe [vencer_sarthe]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
-COMPLETE (21)
+COMPLETE (22)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
@@ -230,6 +226,7 @@ COMPLETE (21)
   Artega Scalo Superelletra
   Aston Martin DBS 770 Ultimate  (newer)
   Aston Martin V12 Speedster
+  ATS Automobili Corsa RRTurbo
   Audi R8 Coupé V10 Performance Quattro  (newer)
   Bentley Mulliner Bacalar
   Brabham BT62
@@ -248,4 +245,4 @@ BY GROUP
                        Total  Complete  Missing data
 Newer (not on MEI)        11         6             5
 New update cars            1         1             0
-Older cars                53        14            39
+Older cars                53        15            38
