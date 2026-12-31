@@ -1,3 +1,4 @@
+import { STAR_KEYS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { splitSourceNames } from '@/scripts/maintenance/mainStats/enterStats/sources/approvedSources';
 import type { InputCar } from '@/types/scripts/maintenance/mainStats';
 
@@ -5,13 +6,14 @@ const GUIDE = [
   'MAIN STATS INPUT',
   '',
   '1. Put the normalizedKey after the three equals signs.',
-  '2. Paste the stats under the site they came from (Overclock off, km/h).',
-  '   Or type a row: rank, top speed, acceleration, handling, nitro.',
+  '2. Fill in the rows up to the max stars of the car and leave the rest empty.',
+  '   Order: rank, top speed, acceleration, handling, nitro (Overclock off, km/h).',
   '     stock: 1954 322 73 39.83 28.55',
-  '   Row names match the JSON: stock, oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar, gold',
-  '   The top star is the No EIP row. gold is the site\'s highest star row.',
+  '   The top star is the No EIP row. gold is the highest star row on the site.',
+  '   Or paste the stats straight from the site under its label.',
   '3. npm run enter:main-stats:dry  shows what will change.',
   '4. npm run enter:main-stats      saves it and clears the finished cars.',
+  '5. For more cars, copy a whole block from === down to the last gold row.',
   '',
   'Labels: [A9 Garage] [ASEC] [MEI] [asphalt9.info] [In game] [Nox Fury Patch Notes Video]',
   'Optional lines under the key:',
@@ -21,8 +23,11 @@ const GUIDE = [
 
 const LABEL = /^\[([^\]]*[a-z][^\]]*)\]$/i;
 
-export function emptyCarText(key: string): string {
-  return [`=== ${key}`, 'sources:', '[A9 Garage]', '', '[ASEC]', ''].join('\n');
+const EMPTY_ROW = new RegExp(`^(stock|${STAR_KEYS.join('|')}|noEip|gold)\\s*:$`, 'i');
+
+export function emptyCarText(key: string, stars: number = STAR_KEYS.length): string {
+  const rows = ['stock', ...STAR_KEYS.slice(0, stars), 'gold'].map((name) => `${name}:`);
+  return [`=== ${key}`, 'sources:', '[A9 Garage]', ...rows, '', '[ASEC]', ...rows].join('\n');
 }
 
 export function buildDocument(carTexts: string[]): string {
@@ -36,6 +41,7 @@ function readCar(text: string): InputCar {
 
   for (const rawLine of lines) {
     const line = rawLine.trim();
+    if (EMPTY_ROW.test(line)) continue;
     const setting = /^(sources|use)\s*:\s*(.*)$/i.exec(line);
     const label = LABEL.exec(line);
     if (setting && setting[1].toLowerCase() === 'use') car.use = setting[2].trim() || null;

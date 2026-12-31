@@ -25,7 +25,7 @@ function main(): void {
     console.log(matches.length ? `All ${matches.length} matching cars are already complete.` : 'No cars match.');
     return;
   }
-  writeInputCars(wanted.map((car) => emptyCarText(car.key)));
+  writeInputCars(wanted.map((car) => emptyCarText(car.key, car.stars || undefined)));
   console.log(`Cars added to input/mainStats.txt: ${wanted.length} (${matches.length - wanted.length} complete cars skipped)`);
 }
 

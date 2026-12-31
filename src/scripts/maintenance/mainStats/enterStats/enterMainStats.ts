@@ -1,6 +1,6 @@
 import { findUnknownKeys, hasFilters, matchesFilters, readFilters } from '@/scripts/maintenance/mainStats/enterStats/document/carFilters';
 import { processCar } from '@/scripts/maintenance/mainStats/enterStats/save/processCar';
-import { hasStats, readDocument } from '@/scripts/maintenance/mainStats/enterStats/document/statsDocument';
+import { emptyCarText, hasStats, readDocument } from '@/scripts/maintenance/mainStats/enterStats/document/statsDocument';
 import { backUpInput, findCarTargets, readInputText, writeInputCars } from '@/scripts/maintenance/mainStats/enterStats/document/statsInputFile';
 import type { CarReport, CarTarget, InputCar } from '@/types/scripts/maintenance/mainStats';
 
@@ -61,7 +61,7 @@ function main(): void {
 
   const left = cars.filter((car) => !reports.get(car)?.finished && (car.key || hasStats(car)));
   if (finished || list.some((report) => report.changed)) console.log(`Backup: ${backUpInput(text)}`);
-  writeInputCars(left.map((car) => car.text));
+  writeInputCars([...left.map((car) => car.text), emptyCarText('')]);
   console.log(left.length ? `Cars left in input/mainStats.txt: ${left.length}` : 'input/mainStats.txt is reset');
   console.log('Update the lists: npm run list:main-stats');
 
