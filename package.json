@@ -81,6 +81,10 @@
     "fix:main-stats": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/fixMainStats.ts",
     "fix:main-stats:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/fixMainStats.ts --dry",
 
+    "template:main-stats": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/enterStats/createStatsTemplate.ts",
+    "enter:main-stats": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/enterStats/enterMainStats.ts",
+    "enter:main-stats:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/enterStats/enterMainStats.ts --dry",
+
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
 
