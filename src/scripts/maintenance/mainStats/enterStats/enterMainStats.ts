@@ -65,8 +65,9 @@ function main(): void {
   console.log(left.length ? `Cars left in input/mainStats.txt: ${left.length}` : 'input/mainStats.txt is reset');
   console.log('Update the lists: npm run list:main-stats');
 
-  const savedKeys = [...reports].filter(([, report]) => report.changed).map(([car]) => car.key);
-  if (savedKeys.length) console.log(`Seed them: npm run seed:cars:selected -- --keys=${savedKeys.join(',')}`);
+  const savedKeys = [...reports].filter(([, report]) => report.finished && report.changed).map(([car]) => car.key);
+  if (finished < ready.length) console.log('Do not seed yet: fix the cars marked ⚠️ first, they are still in input/mainStats.txt');
+  if (savedKeys.length) console.log(`Ready to seed: npm run seed:cars:selected -- --keys=${savedKeys.join(',')}`);
 }
 
 try {

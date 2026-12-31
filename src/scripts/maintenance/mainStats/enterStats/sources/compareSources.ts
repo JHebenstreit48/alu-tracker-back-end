@@ -1,5 +1,5 @@
 import { STAR_KEYS, STAT_FIELDS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
-import { IN_GAME_SOURCE, MAIN_SOURCES } from '@/scripts/maintenance/mainStats/enterStats/sources/approvedSources';
+import { MAIN_SOURCES, PROOF_SOURCES } from '@/scripts/maintenance/mainStats/enterStats/sources/approvedSources';
 import type { ComparedStats, SourceRows, StatRow } from '@/types/scripts/maintenance/mainStats';
 
 interface Candidate {
@@ -12,8 +12,11 @@ const isSame = (a: StatRow, b: StatRow): boolean => STAT_FIELDS.every((field) =>
 const allSame = (list: Candidate[]): boolean => list.every((item) => isSame(item.row, list[0].row));
 
 function pickRow(candidates: Candidate[], use: string | null): Candidate | null {
-  const chosen = candidates.find((item) => item.source === use) ?? candidates.find((item) => item.source === IN_GAME_SOURCE);
+  const chosen = candidates.find((item) => item.source === use);
   if (chosen) return chosen;
+
+  const proof = candidates.filter((item) => PROOF_SOURCES.includes(item.source));
+  if (proof.length) return allSame(proof) ? proof[0] : null;
 
   const main = candidates.filter((item) => MAIN_SOURCES.includes(item.source));
   const others = candidates.filter((item) => !MAIN_SOURCES.includes(item.source));
@@ -55,7 +58,7 @@ export function compareSources(sourceRows: SourceRows[], use: string | null): Co
 
   for (const [source, levels] of single) {
     const isEveryRow = levels.length === result.rows.size;
-    if (source !== IN_GAME_SOURCE) result.notes.push(`single source: ${source} (${isEveryRow ? 'all rows' : levels.join(', ')})`);
+    if (!PROOF_SOURCES.includes(source)) result.notes.push(`single source: ${source} (${isEveryRow ? 'all rows' : levels.join(', ')})`);
   }
   return result;
 }

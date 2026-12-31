@@ -4,51 +4,18 @@ MAIN STATS INPUT
 2. Paste the stats under the site they came from (Overclock off, km/h).
    Or type a row: rank, top speed, acceleration, handling, nitro.
      stock: 1954 322 73 39.83 28.55
-   Row names: stock, oneStar, twoStar, threeStar, fourStar, fiveStar, noEip, gold
+   Row names match the JSON: stock, oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar, gold
+   The top star is the No EIP row. gold is the site's highest star row.
 3. npm run enter:main-stats:dry  shows what will change.
 4. npm run enter:main-stats      saves it and clears the finished cars.
 
-Labels: [A9 Garage] [ASEC] [MEI] [asphalt9.info] [In game]
+Labels: [A9 Garage] [ASEC] [MEI] [asphalt9.info] [In game] [Nox Fury Patch Notes Video]
 Optional lines under the key:
   sources: Asphalt Fandom Wiki, Discord
   use: ASEC
 
-=== aston_martin_valour
+=== 
 sources:
 [A9 Garage]
-stock: 1954 322.0 73.00 39.83 28.55
-oneStar: 2181 323.6 73.97 42.89 34.49
-twoStar: 2534 326.2 75.48 47.64 43.70
-threeStar: 2878 328.8 76.91 52.22 52.93
-fourStar: 3070 330.2 77.77 54.95 57.85
-gold: 3178 331.0 78.23 56.43 60.73
 
 [ASEC]
-stock: 1954 322.0 73.00 39.83 28.55
-oneStar: 2181 323.6 73.97 42.89 34.49
-twoStar: 2534 326.2 75.48 47.64 43.70
-threeStar: 2878 328.8 76.91 52.22 52.93
-fourStar: 3070 330.2 77.77 54.95 57.85
-gold: 3178 331.0 78.23 56.43 60.73
-
-=== htt_locus_plethore_lc750
-sources:
-[A9 Garage]
-stock: 3746 398.0 74.80 59.90 55.70
-oneStar: 3901 400.2 75.22 61.97 59.46
-twoStar: 4083 402.7 75.71 64.41 63.87
-threeStar: 4278 405.4 76.24 67.00 68.58
-fourStar: 4481 408.1 76.80 69.80 73.32
-fiveStar: 4730 411.1 77.51 73.22 78.57
-sixStar: 4743 411.7 77.48 73.02 79.46
-gold: 4955 414.5 78.04 75.86 84.58
-
-[ASEC]
-stock: 3746 398.0 74.80 59.90 55.70
-oneStar: 3901 400.2 75.22 61.97 59.46
-twoStar: 4083 402.7 75.71 64.41 63.87
-threeStar: 4278 405.4 76.24 67.00 68.58
-fourStar: 4481 408.1 76.80 69.80 73.32
-fiveStar: 4730 411.1 77.51 73.22 78.57
-sixStar: 4743 411.7 77.48 73.02 79.46
-gold: 4955 414.5 78.04 75.86 84.58

@@ -2,6 +2,14 @@ export const IN_GAME_SOURCE = 'My own in-game research';
 
 export const MAIN_SOURCES = ['A9 Garage', 'ASEC'];
 
+const VIDEO_SOURCES = [
+  'Nox Fury Patch Notes Video',
+  'GamingWithAwesome Patch Notes Video',
+  'Tune, Race, Repeat! Patch Notes Video',
+];
+
+export const PROOF_SOURCES = [IN_GAME_SOURCE, ...VIDEO_SOURCES];
+
 const APPROVED_SOURCES = [
   'A9 Garage',
   'ASEC',
@@ -18,9 +26,7 @@ const APPROVED_SOURCES = [
   'Official patch notes',
   'Official website news',
   'Reddit community',
-  'Nox Fury Patch Notes Video',
-  'GamingWithAwesome Patch Notes Video',
-  'Tune, Race, Repeat! Patch Notes Video',
+  ...VIDEO_SOURCES,
 ];
 
 const SHORT_NAMES: Record<string, string> = {

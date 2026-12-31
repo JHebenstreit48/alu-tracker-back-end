@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 50 complete · 🟡 0 format only · ❌ 43 missing data
-Generated: 12/31/2026, 9:36:40 AM
+MAIN STATS — CLASS S (93) · ✅ 51 complete · 🟡 0 format only · ❌ 42 missing data
+Generated: 12/31/2026, 10:57:32 AM
 
-INCOMPLETE (43)
+INCOMPLETE (42)
 
 Aspark Owl [aspark_owl]
   Path: A-F\A\Aspark\S\Owl
@@ -84,12 +84,6 @@ FV Frangivento Sorpasso GT3 [fv_frangivento_sorpasso_gt3]
   - maxStar unfinished: sixStar
   - maxStar format: oneStar topSpeed 383.4, twoStar topSpeed 384.7, threeStar topSpeed 386.2, threeStar nitro 30.6, fourStar topSpeed 387.7, fiveStar topSpeed 389.4
   - gold format: topSpeed 391.3, acceleration 85.7
-
-HTT Locus Pléthore LC750 [htt_locus_plethore_lc750]
-  Path: G-L\H\HTT\S\LocusPlethoreLC750
-  - stock format: topSpeed 398, acceleration 74.8, handling 59.9, nitro 55.7
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 415.5
 
 Icona Vulcano Spyder [icona_vulcano_spyder]  (newer)
   Path: G-L\I\Icona\S\VulcanoSpyder
@@ -267,7 +261,7 @@ W Motors Lykan HyperSport [w_motors_lykan_hypersport]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 407.5
 
-COMPLETE (50)
+COMPLETE (51)
   Ajlani Drakuma
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
@@ -288,6 +282,7 @@ COMPLETE (50)
   Ferrari F80  (newer)
   Hennessey Venom F5
   Hennessey Venom GT  (newer)
+  HTT Locus Pléthore LC750
   Hyundai N Vision 74 Concept
   Jaguar XJ220S TWR
   Koenigsegg Agera RS
@@ -323,4 +318,4 @@ BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
 Newer (not on MEI)        23        16           7            0             7
 New update cars            1         1           0            0             0
-Older cars                69        33          36            0            36
+Older cars                69        34          35            0            35
