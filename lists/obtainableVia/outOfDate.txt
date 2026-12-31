@@ -1,0 +1,262 @@
+OBTAINABLE VIA — OUT OF DATE (game day 2026-12-30)
+Total: 46 methods in 34 cars
+
+Apollo IE [apollo_ie]
+  Path: A-F\A\Apollo\B\IE
+  - "Tekken 8 Spotlight (Brawl of the Deep Update)" is in current, ended 2026-11-11 → move to inactive
+
+Aston Martin DBS Superleggera [aston_martin_dbs_superleggera]
+  Path: A-F\A\AstonMartin\B\DBSSuperleggera
+  - "Porsche 918 Spyder Asphalt Edition Limited Starway (Shell & Snow Season - support car blueprints; count to confirm)" is in upcoming, started 2026-12-14 → move to current
+  - "Aston Martin DBS Superleggera Car Hunt (Shell & Snow Season)" is in upcoming, started 2026-12-18 → move to current
+
+Aston Martin Valhalla Concept Car [aston_martin_valhalla_concept_car]
+  Path: A-F\A\AstonMartin\A\ValhallaConceptCar
+  - "Aston Martin Valhalla Concept Car Special Hunt (Ferrari Season Update)" is in current, ended 2026-12-18 → move to inactive
+
+Aston Martin Valiant [aston_martin_valiant]
+  Path: A-F\A\AstonMartin\B\Valiant
+  - "Aston Martin Valiant Grand Prix (Shell & Snow Season)" is in upcoming, started 2026-12-28 → move to current
+
+Aston Martin Valkyrie AMR Pro [aston_martin_valkyrie_amr_pro]
+  Path: A-F\A\AstonMartin\S\ValkyrieAMRPro
+  - "Festive Countdown TLE (Shell & Snow Season)" is in upcoming, ended 2026-12-24 → move to inactive
+
+Aston Martin Vulcan [aston_martin_vulcan]
+  Path: A-F\A\AstonMartin\A\Vulcan
+  - "Bugatti Bolide (support car, Ferrari Season)" is in current, ended 2026-12-17 → move to inactive
+
+Audi R8 Coupé V10 Performance Quattro [audi_r8_coupe_v10_performance_quattro]
+  Path: A-F\A\Audi\C\R8CoupeV10PerformanceQuattro
+  - "Festive Countdown TLE 3 (Shell & Snow Season - featured car, rewards to confirm)" is in upcoming, ended 2026-12-21 → move to inactive
+  - "Audi R8 Coupé V10 Performance Quattro Car Hunt (Shell & Snow Season)" is in current, ended 2026-12-23 → move to inactive
+  - "Audi R8 Coupé V10 Performance Quattro featured car pack (Shell & Snow Season - 75 Tokens single, 750 Tokens 10 pull, standard pool)" is in current, ended 2026-12-22 → move to inactive
+
+Bentley Batur [bentley_batur]
+  Path: A-F\B\Bentley\A\Batur
+  - "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)" is in upcoming, started 2026-12-10 → move to current
+  - "Festive Countdown TLE (Shell & Snow Season)" is in upcoming, ended 2026-12-27 → move to inactive
+
+BMW M4 GT4 Evo [bmw_m4_gt4_evo]
+  Path: A-F\B\BMW\D\M4GT4Evo
+  - "2026 Ferrari Season (paid tier: 15 blueprints on purchase + 25 from pass levels + 4 from episode completions = 44 blueprints, plus 1 Epic Import Part)" is in current, ended 2026-12-10 → move to inactive
+
+Bugatti Bolide [bugatti_bolide]
+  Path: A-F\B\Bugatti\S\Bolide
+  - "Bugatti Bolide (Ferrari Season)" is in current, ended 2026-12-17 → move to inactive
+  - "Bugatti Bolide pack (unlocks at 240 event conditions; price to check)" is in current, ended 2026-12-17 → move to inactive
+
+Bugatti Divo [bugatti_divo]
+  Path: A-F\B\Bugatti\S\Divo
+  - "W Motors Lykan Neon Special Event (Shell & Snow Season - support car)" is in upcoming, started 2026-12-22 → move to current
+
+Bugatti Tourbillon [bugatti_tourbillon]
+  Path: A-F\B\Bugatti\S\Tourbillon
+  - "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Bentley Batur, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)" is in upcoming, started 2026-12-10 → move to current
+  - "Festive Countdown TLE (Shell & Snow Season)" is in upcoming, ended 2026-12-27 → move to inactive
+
+Citroën GT by Citroën [citroen_gt_by_citroen]
+  Path: A-F\C\Citroen\A\GTByCitroen
+  - "GT by Citroën Car Hunt (Shell & Snow Season - blueprints to confirm)" is in current, ended 2026-12-23 → move to inactive
+
+Czinger 21C [czinger_21c]
+  Path: A-F\C\Czinger\S\21C
+  - "Black Friday Spotlight (7 blueprints per race finished, up to 5 times, plus other objectives)" is in current, ended 2026-12-10 → move to inactive
+
+Deus Vayanne [deus_vayanne]
+  Path: A-F\D\Deus\S\vayanne
+  - "2026 Black Friday II and IV (Brawl of the Deep Update)" is in current, ended 2026-12-10 → move to inactive
+  - "Zenvo Aurora Tur Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10; 15 or 4 blueprints per drop)" is in current, ended 2026-12-17 → move to inactive
+
+Ferrante Design Elytron [ferrante_design_elytron]
+  Path: A-F\F\FerranteDesign\S\Elytron
+  - "Festive Countdown TLE (Shell & Snow Season)" is in upcoming, ended 2026-12-18 → move to inactive
+
+Ferrari 296 GT3 Evo [ferrari_296_gt3_evo]
+  Path: A-F\F\Ferrari\B\296GT3Evo
+  - "Ferrari 296 GT3 Evo Grand Prix (key from the final leaderboard; 12 blueprints)" is in current, ended 2026-12-03 → move to inactive
+
+Ferrari 849 Testarossa [ferrari_849_testarossa]
+  Path: A-F\F\Ferrari\A\849Testarossa
+  - "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)" is in upcoming, ended 2026-12-27 → move to inactive
+
+Ferrari Amalfi [ferrari_amalfi]
+  Path: A-F\F\Ferrari\C\Amalfi
+  - "Drive Syndicate 18 (Shell & Snow Season - support car)" is in upcoming, started 2026-12-17 → move to current
+
+Ferrari F12 Berlinetta [ferrari_f12_berlinetta]
+  Path: A-F\F\Ferrari\B\F12Berlinetta
+  - "Ferrari Spotlight - stages 3 and 8 (10 blueprints, 2 Epic Import Parts)" is in current, ended 2026-12-10 → move to inactive
+  - "Ferrari Spotlight - Spotlight shop (random blueprints each refresh)" is in current, ended 2026-12-10 → move to inactive
+  - "Ferrari F80 Spotlight Pass (Level 3: 5 blueprints free, 15 paid)" is in current, ended 2026-12-10 → move to inactive
+
+Ford GT MK IV TMNT Edition [ford_gt_mk_iv_tmnt_edition]
+  Path: A-F\F\Ford\A\GtMkIVTMNTEdition
+  - "Teenage Mutant Ninja Turtles Spotlight (Shell & Snow Season - main car)" is in upcoming, started 2026-12-10 → move to current
+
+Koenigsegg Sadair's Spear [koenigsegg_sadairs_spear]
+  Path: G-L\K\Koenigsegg\S\SadairsSpear
+  - "Drive Syndicate 18 (Shell & Snow Season - main car)" is in upcoming, started 2026-12-17 → move to current
+
+Lamborghini Countach 25th Anniversary [lamborghini_countach_25th_anniversary]
+  Path: G-L\L\Lamborghini\D\Countach25thAnniversary
+  - "Vencer Sarthe (Brawl of the Deep Update)" is in current, ended 2026-11-11 → move to inactive
+
+Lamborghini Huracán Sterrato [lamborghini_huracan_sterrato]
+  Path: G-L\L\Lamborghini\D\HuracanSterrato
+  - "Festive Countdown TLE (Shell & Snow Season)" is in upcoming, ended 2026-12-18 → move to inactive
+
+Lamborghini Manifesto [lamborghini_manifesto]
+  Path: G-L\L\Lamborghini\A\Manifesto
+  - "Drive Syndicate 18 (Shell & Snow Season - support car)" is in upcoming, started 2026-12-17 → move to current
+
+Mazda Furai [mazda_furai]
+  Path: M-S\M\Mazda\D\Furai
+  - "Ferrari Season" is in upcoming, ended 2026-12-08 → move to inactive
+
+McLaren 765LT [mclaren_765lt]
+  Path: M-S\M\McLaren\B\765LT
+  - "McLaren 750S Coupé (support car, event packs in Shop - Ferrari Season)" is in current, ended 2026-11-28 → move to inactive
+
+Mercedes-Benz Vision One-Eleven [mercedes_benz_vision_one_eleven]
+  Path: M-S\M\MercedesBenz\A\VisionOneEleven
+  - "Bugatti Bolide Burst of Speed" is in current, ended 2026-12-17 → move to inactive
+
+Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]
+  Path: M-S\M\Mitsubishi\C\LancerEvolutionXTekkenEdition
+  - "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)" is in upcoming, started 2026-12-10 → move to current
+
+Nissan 370Z Neon Edition [nissan_370z_neon_edition]
+  Path: M-S\N\Nissan\D\370ZNeonEdition
+  - "Tekken 8 Spotlight (Brawl of the Deep Update)" is in current, ended 2026-11-11 → move to inactive
+
+SSC Tuatara [ssc_tuatara]
+  Path: M-S\S\SSC\S\Tuatara
+  - "Black Friday Burst of Speed II and IV (Ferrari Season Update)" is in current, ended 2026-12-10 → move to inactive
+  - "Tushek Aeon E pack (Bugatti Bolide Special Event packs - 75 Tokens, 750 for 10)" is in current, ended 2026-12-17 → move to inactive
+
+Tushek Aeon E [tushek_aeon_e]
+  Path: T-Z\T\Tushek\S\AeonE
+  - "2026 Black Friday III and IV (Brawl of the Deep Update)" is in current, ended 2026-12-10 → move to inactive
+  - "Tushek Aeon E Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10)" is in current, ended 2026-12-17 → move to inactive
+
+VLF Force 1 V10 [vlf_force_1_v10]
+  Path: T-Z\V\VLF\A\Force1V10
+  - "Ferrari Season" is in current, ended 2026-12-17 → move to inactive
+
+Zenvo Aurora Tur [zenvo_aurora_tur]
+  Path: T-Z\Z\Zenvo\S\auroraTur
+  - "2026 Black Friday III and IV (Brawl of the Deep Update)" is in current, ended 2026-12-10 → move to inactive
+  - "Zenvo Aurora Tur Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10; 15 or 4 blueprints per drop)" is in current, ended 2026-12-17 → move to inactive
+
+TO CONFIRM (32) — look these up; the text is never changed
+
+Arash AF8 Falcon Edition [arash_af8_falcon_edition]
+  Path: A-F\A\Arash\B\AF8FalconEdition
+  - [upcoming] "Automobili Pininfarina Battista Edizione Nino Farina Unleashed (Shell & Snow Season - support car blueprints; count to confirm)"
+
+Ares S1 [ares_s1]
+  Path: A-F\A\Ares\C\S1
+  - [current] "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)"
+
+Aston Martin DBS Superleggera [aston_martin_dbs_superleggera]
+  Path: A-F\A\AstonMartin\B\DBSSuperleggera
+  - [upcoming] "Porsche 918 Spyder Asphalt Edition Limited Starway (Shell & Snow Season - support car blueprints; count to confirm)"
+
+Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
+  Path: A-F\A\AstonMartin\D\VantageV122022
+  - [current] "2 blueprints for 150 (from VIP Level 1, since Korean Spring Update - currency to confirm)"
+
+Audi R8 Coupé V10 Performance Quattro [audi_r8_coupe_v10_performance_quattro]
+  Path: A-F\A\Audi\C\R8CoupeV10PerformanceQuattro
+  - [upcoming] "Festive Countdown TLE 3 (Shell & Snow Season - featured car, rewards to confirm)"
+
+Bentley Batur [bentley_batur]
+  Path: A-F\B\Bentley\A\Batur
+  - [upcoming] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)"
+
+BMW M4 GT4 Evo [bmw_m4_gt4_evo]
+  Path: A-F\B\BMW\D\M4GT4Evo
+  - [original] "Brawl of the Deep Season (paid tier; blueprint and Epic Import Part counts to confirm)"
+
+Bugatti Chiron [bugatti_chiron]
+  Path: A-F\B\Bugatti\S\Chiron
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+  - [inactive] "EVO Competition: Bugatti Chiron (Phantom Riders Update - rewards to confirm)"
+
+Bugatti Divo [bugatti_divo]
+  Path: A-F\B\Bugatti\S\Divo
+  - [inactive] "Bugatti Divo Seasonal Revving (role and blueprint count to confirm)"
+
+Bugatti Tourbillon [bugatti_tourbillon]
+  Path: A-F\B\Bugatti\S\Tourbillon
+  - [upcoming] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Bentley Batur, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)"
+
+Chevrolet Corvette ZR1 [chevrolet_corvette_zr1]
+  Path: A-F\C\Chevrolet\A\CorvetteZr1
+  - [upcoming] "Battista Edizione Nino Farina Unleashed (Shell & Snow Season - blueprints to confirm)"
+
+Citroën GT by Citroën [citroen_gt_by_citroen]
+  Path: A-F\C\Citroen\A\GTByCitroen
+  - [current] "GT by Citroën Car Hunt (Shell & Snow Season - blueprints to confirm)"
+  - [current] "GT by Citroën Pack (90 Tokens single, 900 for 10 - extended pool, end date to confirm)"
+
+Ferrari 499P Modificata [ferrari_499p_modificata]
+  Path: A-F\F\Ferrari\A\499PModificata
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Ferrari 849 Testarossa [ferrari_849_testarossa]
+  Path: A-F\F\Ferrari\A\849Testarossa
+  - [upcoming] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+  - [current] "Seasonal Revving (Shell and Snow Season - rewards to confirm)"
+
+Ferrari Daytona SP3 [ferrari_daytona_sp3]
+  Path: A-F\F\Ferrari\C\DaytonaSP3
+  - [inactive] "Ferrari 849 Testarossa (Ferrari Season - support car, rewards to confirm)"
+  - [inactive] "Qixi Festival TLE (Pixel Pursuit Season - featured car with the Ferrari F40 and Ferrari LaFerrari, rewards to confirm)"
+
+Ferrari F80 [ferrari_f80]
+  Path: A-F\F\Ferrari\S\F80
+  - [current] "Seasonal Revving (Shell and Snow Season - rewards to confirm)"
+  - [inactive] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+
+Formula E Gen 4 [formula_e_gen_4]
+  Path: A-F\F\FormulaE\A\gen4
+  - [inactive] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+
+Icona Vulcano Spyder [icona_vulcano_spyder]
+  Path: G-L\I\Icona\S\VulcanoSpyder
+  - [inactive] "Festive Countdown TLE (Shell & Snow Season - rewards to confirm)"
+  - [original] "Voltage Rush Season Ultimate Legend Pass (Flames of Fortune Update - blueprints to confirm)"
+
+Lamborghini Gallardo LP 560-4 [lamborghini_gallardo_lp_560_4]
+  Path: G-L\L\Lamborghini\C\GallardoLP560-4
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]
+  Path: M-S\M\Mitsubishi\C\LancerEvolutionXTekkenEdition
+  - [upcoming] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)"
+
+Peugeot 9X8 [peugeot_9x8]
+  Path: M-S\P\Peugeot\A\9X8
+  - [current] "From Garage Level 45 (2,700 per blueprint - currency to confirm)"
+
+Peugeot Inception [peugeot_inception]
+  Path: M-S\P\Peugeot\D\Inception
+  - [current] "XMAS Spotlight (Shell and Snow Season - main car, blueprints to confirm)"
+
+Peugeot SR1 [peugeot_sr1]
+  Path: M-S\P\Peugeot\D\SR1
+  - [original] "Car Hunt Start (Oct 5 - 13) and Riot (Oct 13 - 17) - Around the World Update (year to confirm)"
+
+Porsche 911 GT3 RS [porsche_911_gt3_rs]
+  Path: M-S\P\Porsche\B\911GT3RS
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Tushek Aeon E [tushek_aeon_e]
+  Path: T-Z\T\Tushek\S\AeonE
+  - [inactive] "Bugatti Divo Seasonal Revving (support car; store blueprints to confirm)"
+
+Tushek Aeon R [tushek_aeon_r]
+  Path: T-Z\T\Tushek\S\AeonR
+  - [inactive] "Zenvo Aurora Agil Seasonal Revving (support car; store blueprints to confirm)"

@@ -45,6 +45,7 @@
     "list:carNames": "ts-node -r tsconfig-paths/register src/scripts/listCarNames.ts",
     "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/garageOrder/listGarageOrder.ts",
     "list:obtainable": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/obtainableVia/listObtainableVia.ts",
+    "list:obtainable-status": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/fixObtainableDates.ts --list",
     "list:main-stats": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/mainStats/listMainStats.ts",
 
     "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
@@ -73,6 +74,9 @@
     "migrate:obtainable:class:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --class --dry",
     "migrate:obtainable:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --all",
     "migrate:obtainable:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --all --dry",
+
+    "fix:obtainable-status": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/fixObtainableDates.ts",
+    "fix:obtainable-status:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/fixObtainableDates.ts --dry",
 
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
