@@ -28,16 +28,32 @@ export function formatMoves(cars: CarDates[]): string[] {
     .flatMap((car) => carBlock(car, car.moves.map(formatMove)));
 }
 
-export function formatReport(cars: CarDates[], gameDay: string): string {
-  const toConfirm = cars.filter((car) => car.toConfirm.length > 0);
-  const confirmTotal = toConfirm.reduce((sum, car) => sum + car.toConfirm.length, 0);
+export function formatOutOfDate(cars: CarDates[], gameDay: string): string {
+  const moves = formatMoves(cars);
 
   return [
     `OBTAINABLE VIA — OUT OF DATE (game day ${gameDay})`,
     `Total: ${countMoves(cars)}`,
+    ...(moves.length > 0 ? moves : ['', 'Everything is up to date.']),
+  ].join('\n');
+}
+
+export function formatLastMoved(cars: CarDates[], gameDay: string): string {
+  return [
+    `OBTAINABLE VIA — LAST MOVED (game day ${gameDay})`,
+    `Total: ${countMoves(cars)}`,
     ...formatMoves(cars),
-    '',
-    `TO CONFIRM (${confirmTotal}) — look these up; the text is never changed`,
+  ].join('\n');
+}
+
+export function formatToConfirm(cars: CarDates[], gameDay: string): string {
+  const toConfirm = cars.filter((car) => car.toConfirm.length > 0);
+  const total = toConfirm.reduce((sum, car) => sum + car.toConfirm.length, 0);
+
+  return [
+    `OBTAINABLE VIA — TO CONFIRM (game day ${gameDay})`,
+    `Total: ${total} in ${toConfirm.length} ${toConfirm.length === 1 ? 'car' : 'cars'}`,
+    'A line drops off once "to confirm" is gone from its name and objective.',
     ...toConfirm.flatMap((car) =>
       carBlock(
         car,

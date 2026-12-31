@@ -4,7 +4,12 @@ import path from 'path';
 import { findCarFiles } from '@/scripts/diagnosing/obtainableVia/obtainableViaCarUtils';
 import { applyMoves, findMoves } from '@/scripts/maintenance/obtainableVia/obtainableDateRules';
 
-import type { CarDates, ViaFile, ViaGroup } from '@/types/scripts/carData/obtainableVia/obtainableDates';
+import type {
+  CarDates,
+  ViaFile,
+  ViaGroup,
+  ViaMethod,
+} from '@/types/scripts/carData/obtainableVia/obtainableDates';
 
 const FROM_ARRAY = /"from": \[[^\]]*\]/g;
 
@@ -19,9 +24,9 @@ function parseJson<T>(file: string, text: string): T {
 function findToConfirm(groups: ViaGroup[]): CarDates['toConfirm'] {
   return groups.flatMap(({ status, methods }) =>
     methods
-      .map((method) => (typeof method === 'string' ? method : (method.name ?? '')))
-      .filter((name) => name.toLowerCase().includes('to confirm'))
-      .map((name) => ({ name, status }))
+      .map((method): ViaMethod => (typeof method === 'string' ? { name: method } : method))
+      .filter(({ name, objective }) => `${name} ${objective}`.toLowerCase().includes('to confirm'))
+      .map(({ name, section }) => ({ name: name ?? section ?? 'Unnamed method', status }))
   );
 }
 

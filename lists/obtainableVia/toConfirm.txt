@@ -1,0 +1,121 @@
+OBTAINABLE VIA — TO CONFIRM (game day 2026-12-31)
+Total: 34 in 28 cars
+A line drops off once "to confirm" is gone from its name and objective.
+
+Arash AF8 Falcon Edition [arash_af8_falcon_edition]
+  Path: A-F\A\Arash\B\AF8FalconEdition
+  - [upcoming] "Automobili Pininfarina Battista Edizione Nino Farina Unleashed (Shell & Snow Season - support car blueprints; count to confirm)"
+
+Ares S1 [ares_s1]
+  Path: A-F\A\Ares\C\S1
+  - [current] "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)"
+
+Aston Martin DBS Superleggera [aston_martin_dbs_superleggera]
+  Path: A-F\A\AstonMartin\B\DBSSuperleggera
+  - [current] "Porsche 918 Spyder Asphalt Edition Limited Starway (Shell & Snow Season - support car blueprints; count to confirm)"
+
+Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
+  Path: A-F\A\AstonMartin\D\VantageV122022
+  - [current] "2 blueprints for 150 (from VIP Level 1, since Korean Spring Update - currency to confirm)"
+
+Audi R8 Coupé V10 Performance Quattro [audi_r8_coupe_v10_performance_quattro]
+  Path: A-F\A\Audi\C\R8CoupeV10PerformanceQuattro
+  - [inactive] "Festive Countdown TLE 3 (Shell & Snow Season - featured car, rewards to confirm)"
+
+Automobili Pininfarina Battista [automobili_pininfarina_battista]
+  Path: A-F\A\AutomobiliPininfarina\S\Battista
+  - [current] "Teenage Mutant Ninja Turtles Spotlight (Shell & Snow Season - featured car, Turtle-inspired decal)"
+
+Bentley Batur [bentley_batur]
+  Path: A-F\B\Bentley\A\Batur
+  - [current] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)"
+
+BMW M4 GT4 Evo [bmw_m4_gt4_evo]
+  Path: A-F\B\BMW\D\M4GT4Evo
+  - [original] "Brawl of the Deep Season (paid tier; blueprint and Epic Import Part counts to confirm)"
+
+Bugatti Chiron [bugatti_chiron]
+  Path: A-F\B\Bugatti\S\Chiron
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+  - [inactive] "EVO Competition: Bugatti Chiron (Phantom Riders Update - rewards to confirm)"
+
+Bugatti Divo [bugatti_divo]
+  Path: A-F\B\Bugatti\S\Divo
+  - [inactive] "Bugatti Divo Seasonal Revving (role and blueprint count to confirm)"
+
+Bugatti Tourbillon [bugatti_tourbillon]
+  Path: A-F\B\Bugatti\S\Tourbillon
+  - [current] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Bentley Batur, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)"
+
+Chevrolet Corvette ZR1 [chevrolet_corvette_zr1]
+  Path: A-F\C\Chevrolet\A\CorvetteZr1
+  - [upcoming] "Battista Edizione Nino Farina Unleashed (Shell & Snow Season - blueprints to confirm)"
+
+Citroën GT by Citroën [citroen_gt_by_citroen]
+  Path: A-F\C\Citroen\A\GTByCitroen
+  - [current] "GT by Citroën Pack (90 Tokens single, 900 for 10 - extended pool, end date to confirm)"
+  - [inactive] "GT by Citroën Car Hunt (Shell & Snow Season - blueprints to confirm)"
+
+DS Automobiles DS E-Tense Performance [ds_automobiles_ds_e_tense_performance]
+  Path: A-F\D\DSAutomobiles\D\DSETensePerformance
+  - [inactive] "Clean Energies Tour TLE (Festive Fury Update - rewards to confirm)"
+
+Ferrari 499P Modificata [ferrari_499p_modificata]
+  Path: A-F\F\Ferrari\A\499PModificata
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Ferrari 849 Testarossa [ferrari_849_testarossa]
+  Path: A-F\F\Ferrari\A\849Testarossa
+  - [current] "Seasonal Revving (Shell and Snow Season - rewards to confirm)"
+  - [inactive] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+
+Ferrari Daytona SP3 [ferrari_daytona_sp3]
+  Path: A-F\F\Ferrari\C\DaytonaSP3
+  - [inactive] "Ferrari 849 Testarossa (Ferrari Season - support car, rewards to confirm)"
+  - [inactive] "Qixi Festival TLE (Pixel Pursuit Season - featured car with the Ferrari F40 and Ferrari LaFerrari, rewards to confirm)"
+
+Ferrari F80 [ferrari_f80]
+  Path: A-F\F\Ferrari\S\F80
+  - [current] "Seasonal Revving (Shell and Snow Season - rewards to confirm)"
+  - [inactive] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+
+Formula E Gen 4 [formula_e_gen_4]
+  Path: A-F\F\FormulaE\A\gen4
+  - [inactive] "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)"
+
+Icona Vulcano Spyder [icona_vulcano_spyder]
+  Path: G-L\I\Icona\S\VulcanoSpyder
+  - [inactive] "Festive Countdown TLE (Shell & Snow Season - rewards to confirm)"
+  - [original] "Voltage Rush Season Ultimate Legend Pass (Flames of Fortune Update - blueprints to confirm)"
+
+Lamborghini Gallardo LP 560-4 [lamborghini_gallardo_lp_560_4]
+  Path: G-L\L\Lamborghini\C\GallardoLP560-4
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]
+  Path: M-S\M\Mitsubishi\C\LancerEvolutionXTekkenEdition
+  - [current] "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)"
+
+Peugeot 9X8 [peugeot_9x8]
+  Path: M-S\P\Peugeot\A\9X8
+  - [current] "From Garage Level 45 (2,700 per blueprint - currency to confirm)"
+
+Peugeot Inception [peugeot_inception]
+  Path: M-S\P\Peugeot\D\Inception
+  - [current] "XMAS Spotlight (Shell and Snow Season - main car, blueprints to confirm)"
+
+Peugeot SR1 [peugeot_sr1]
+  Path: M-S\P\Peugeot\D\SR1
+  - [original] "Car Hunt Start (Oct 5 - 13) and Riot (Oct 13 - 17) - Around the World Update (year to confirm)"
+
+Porsche 911 GT3 RS [porsche_911_gt3_rs]
+  Path: M-S\P\Porsche\B\911GT3RS
+  - [current] "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)"
+
+Tushek Aeon E [tushek_aeon_e]
+  Path: T-Z\T\Tushek\S\AeonE
+  - [inactive] "Bugatti Divo Seasonal Revving (support car; store blueprints to confirm)"
+
+Tushek Aeon R [tushek_aeon_r]
+  Path: T-Z\T\Tushek\S\AeonR
+  - [inactive] "Zenvo Aurora Agil Seasonal Revving (support car; store blueprints to confirm)"
