@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "current",
       "methods": [
         {
           "area": "Special Events",
@@ -9,7 +9,12 @@
           "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Bentley Batur, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)",
           "start": "2026-12-10",
           "end": "2027-01-07"
-        },
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
         {
           "area": "Daily Events",
           "section": "TLE",

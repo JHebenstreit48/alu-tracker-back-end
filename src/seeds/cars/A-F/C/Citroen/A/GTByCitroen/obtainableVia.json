@@ -4,13 +4,6 @@
       "status": "current",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "GT by Citroën Car Hunt (Shell & Snow Season - blueprints to confirm)",
-          "start": "2026-12-10",
-          "end": "2026-12-23"
-        },
-        {
           "area": "Shop",
           "section": "Limited Time Packs",
           "currency": "Tokens",
@@ -33,6 +26,13 @@
     {
       "status": "inactive",
       "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "GT by Citroën Car Hunt (Shell & Snow Season - blueprints to confirm)",
+          "start": "2026-12-10",
+          "end": "2026-12-23"
+        },
         {
           "area": "Gameloft Shop",
           "section": "Free Daily Gift",
