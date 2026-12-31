@@ -8,8 +8,9 @@ const GUIDE = [
   '1. Put the normalizedKey after the three equals signs.',
   '2. Fill in the rows up to the max stars of the car and leave the rest empty.',
   '   Order: rank, top speed, acceleration, handling, nitro (Overclock off, km/h).',
-  '     stock: 1954 322 73 39.83 28.55',
+  '     stock: 1954, 322.0, 73.00, 39.83, 28.55   (commas are optional)',
   '   The top star is the No EIP row. gold is the highest star row on the site.',
+  '   3 star Class D cars have no Epic Import Parts, so stop at twoStar and fill in gold.',
   '   Or paste the stats straight from the site under its label.',
   '3. npm run enter:main-stats:dry  shows what will change.',
   '4. npm run enter:main-stats      saves it and clears the finished cars.',
@@ -25,8 +26,8 @@ const LABEL = /^\[([^\]]*[a-z][^\]]*)\]$/i;
 
 const EMPTY_ROW = new RegExp(`^(stock|${STAR_KEYS.join('|')}|noEip|gold)\\s*:$`, 'i');
 
-export function emptyCarText(key: string, stars: number = STAR_KEYS.length): string {
-  const rows = ['stock', ...STAR_KEYS.slice(0, stars), 'gold'].map((name) => `${name}:`);
+export function emptyCarText(key: string, starKeys: string[] = STAR_KEYS): string {
+  const rows = ['stock', ...starKeys, 'gold'].map((name) => `${name}:`);
   return [`=== ${key}`, 'sources:', '[A9 Garage]', ...rows, '', '[ASEC]', ...rows].join('\n');
 }
 

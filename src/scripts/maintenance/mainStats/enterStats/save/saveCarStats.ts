@@ -17,7 +17,7 @@ export function saveStatsFiles(car: CarTarget, rows: LevelRows, isDryRun: boolea
   const lines: string[] = [];
   let changed = false;
 
-  for (const [file, levels] of Object.entries(statsFileLevels(car.stars))) {
+  for (const [file, levels] of Object.entries(statsFileLevels(car))) {
     const full = path.join(car.folder, 'stats', file);
     const entered = levels.filter((level) => rows.has(level));
     if (entered.length === 0 && (rows.size === 0 || !fs.existsSync(full))) continue;

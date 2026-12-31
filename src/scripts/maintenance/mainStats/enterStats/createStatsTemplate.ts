@@ -1,3 +1,4 @@
+import { maxStarKeys } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { findUnknownKeys, hasFilters, matchesFilters, readFilters } from '@/scripts/maintenance/mainStats/enterStats/document/carFilters';
 import { emptyCarText, hasStats, readDocument } from '@/scripts/maintenance/mainStats/enterStats/document/statsDocument';
 import { findCarTargets, readInputText, writeInputCars } from '@/scripts/maintenance/mainStats/enterStats/document/statsInputFile';
@@ -25,7 +26,7 @@ function main(): void {
     console.log(matches.length ? `All ${matches.length} matching cars are already complete.` : 'No cars match.');
     return;
   }
-  writeInputCars(wanted.map((car) => emptyCarText(car.key, car.stars || undefined)));
+  writeInputCars(wanted.map((car) => emptyCarText(car.key, maxStarKeys(car.stars, car.carClass))));
   console.log(`Cars added to input/mainStats.txt: ${wanted.length} (${matches.length - wanted.length} complete cars skipped)`);
 }
 

@@ -15,7 +15,153 @@ Optional lines under the key:
   sources: Asphalt Fandom Wiki, Discord
   use: ASEC
 
-=== 
+=== ats_automobili_corsa_rrturbo
+sources:
+[A9 Garage]
+stock: 1979, 305.0, 81.10, 39.39, 17.31
+oneStar: 2284, 308.8, 82.38, 45.20, 23.93
+twoStar: 2684, 313.5, 84.14, 53.15, 32.16
+threeStar: 3062, 317.9, 86.03, 61.64, 39.72
+fourStar: 3329, 320.9, 87.22, 66.97, 45.02
+gold: 3392, 321.7, 87.51, 68.27, 46.32
+
+[ASEC]
+stock: 1979, 305.0,  81.10, 39.39, 17.31
+oneStar: 2284, 308.8, 82.38, 45.20, 23.93
+twoStar: 2684, 313.5, 84.14, 53.15, 32.16
+threeStar: 3062, 317.9, 86.03, 61.64, 39.72
+fourStar: 3329, 320.9, 87.22, 66.97, 45.02
+gold: 3392, 321.7, 87.51, 68.27, 46.32
+
+=== bmw_z4_lci_e89
+sources:
+[A9 Garage]
+stock: 518, 250.0, 58.60, 39.02, 45.09
+oneStar: 793, 254.8, 61.55, 41.43, 48.65
+twoStar: 1111, 260.3, 64.95, 44.22, 52.77
+threeStar: 1476, 266.8, 68.86, 47.43, 57.49
+gold: 1476, 266.8, 68.86, 47.43, 57.49
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+gold:
+
+=== chevrolet_camaro_lt
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+gold:
+
+=== fv_frangivento_sorpasso_gt3
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+sixStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+sixStar:
+gold:
+
+=== lamborghini_essenza_scv12
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+gold:
+
+=== lamborghini_reventon_roadster
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+gold:
+
+=== lotus_elise_sprint_220
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+gold:
+
+=== mitsubishi_lancer_evolution_x
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+gold:
+
+=== pagani_huayra_r
 sources:
 [A9 Garage]
 stock:

@@ -1,8 +1,8 @@
-import { STAR_KEYS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
+import { hasNoEpicParts, STAR_KEYS, STAT_FIELDS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { findApprovedSource } from '@/scripts/maintenance/mainStats/enterStats/sources/approvedSources';
 import { parseAsphaltInfo } from '@/scripts/maintenance/mainStats/enterStats/parse/parseAsphaltInfo';
 import { parseStatRows } from '@/scripts/maintenance/mainStats/enterStats/parse/parseStatRows';
-import type { CollectedStats, InputCar, LevelRows } from '@/types/scripts/maintenance/mainStats';
+import type { CarTarget, CollectedStats, InputCar, LevelRows } from '@/types/scripts/maintenance/mainStats';
 
 function removeUnknownLevels(rows: LevelRows, stars: number): string[] {
   const allowed = ['stock', ...STAR_KEYS.slice(0, stars), 'gold'];
@@ -11,15 +11,16 @@ function removeUnknownLevels(rows: LevelRows, stars: number): string[] {
   return unknown;
 }
 
-function fillThreeStarCar(rows: LevelRows, stars: number): void {
+function moveThreeStarToGold(rows: LevelRows): boolean {
   const gold = rows.get('gold');
-  const topStar = rows.get('threeStar');
-  if (stars !== 3) return;
-  if (gold && !topStar) rows.set('threeStar', gold);
-  if (topStar && !gold) rows.set('gold', topStar);
+  const threeStar = rows.get('threeStar');
+  rows.delete('threeStar');
+  if (threeStar && !gold) rows.set('gold', threeStar);
+  return !gold || !threeStar || STAT_FIELDS.every((field) => gold[field] === threeStar[field]);
 }
 
-export function collectCarStats(car: InputCar, stars: number): CollectedStats {
+export function collectCarStats(car: InputCar, target: CarTarget): CollectedStats {
+  const { stars, carClass } = target;
   const result: CollectedStats = { sourceRows: [], sourceNames: [], warnings: [] };
 
   for (const block of car.blocks) {
@@ -33,7 +34,9 @@ export function collectCarStats(car: InputCar, stars: number): CollectedStats {
     const parse = source === 'asphalt9.info' ? parseAsphaltInfo : parseStatRows;
     const { rows, skipped } = parse(block.lines, stars);
     const unknown = removeUnknownLevels(rows, stars);
-    fillThreeStarCar(rows, stars);
+    if (hasNoEpicParts(stars, carClass) && !moveThreeStarToGold(rows)) {
+      result.warnings.push(`${source} threeStar and gold are different, so this car may have Epic Import Parts`);
+    }
 
     skipped.forEach((problem) => result.warnings.push(`${source} skipped ${problem}`));
     unknown.forEach((level) => result.warnings.push(`${source} skipped ${level} (this car has ${stars} stars)`));

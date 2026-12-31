@@ -1,4 +1,4 @@
-import { STAR_KEYS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
+import { maxStarKeys } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { findApprovedSource } from '@/scripts/maintenance/mainStats/enterStats/sources/approvedSources';
 import { collectCarStats } from '@/scripts/maintenance/mainStats/enterStats/sources/collectCarStats';
 import { compareSources } from '@/scripts/maintenance/mainStats/enterStats/sources/compareSources';
@@ -9,7 +9,7 @@ import type { CarReport, CarTarget, InputCar, LevelRows } from '@/types/scripts/
 
 function readSavedRows(car: CarTarget): LevelRows {
   const rows: LevelRows = new Map();
-  for (const [file, levels] of Object.entries(statsFileLevels(car.stars))) {
+  for (const [file, levels] of Object.entries(statsFileLevels(car))) {
     const text = readStatsText(car.folder, file, levels);
     for (const level of levels) {
       const row = readLevel(text, level);
@@ -20,12 +20,12 @@ function readSavedRows(car: CarTarget): LevelRows {
 }
 
 export function processCar(input: InputCar, car: CarTarget, isDryRun: boolean): CarReport {
-  const levels = ['stock', ...STAR_KEYS.slice(0, car.stars), 'gold'];
-  const collected = collectCarStats(input, car.stars);
+  const levels = ['stock', ...maxStarKeys(car.stars, car.carClass), 'gold'];
+  const collected = collectCarStats(input, car);
   const compared = compareSources(collected.sourceRows, input.use ? findApprovedSource(input.use) : null);
   const saved = readSavedRows(car);
 
-  const order = checkOrder(levels, new Map([...saved, ...compared.rows]), compared.rows, car.stars);
+  const order = checkOrder(levels, new Map([...saved, ...compared.rows]), compared.rows);
   order.blocked.forEach((level) => compared.rows.delete(level));
 
   const failed = [...order.blocked, ...compared.conflicts.map((text) => text.split(':')[0])];

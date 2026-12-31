@@ -1,13 +1,13 @@
 import fs from 'fs';
 import path from 'path';
-import { STAR_KEYS, STAT_FIELDS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
+import { maxStarKeys, STAT_FIELDS } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { formatStatsText } from '@/scripts/maintenance/mainStats/formatStatsText';
-import type { StatRow } from '@/types/scripts/maintenance/mainStats';
+import type { CarTarget, StatRow } from '@/types/scripts/maintenance/mainStats';
 
 const EMPTY_ROW: StatRow = { rank: '0', topSpeed: '0', acceleration: '0', handling: '0', nitro: '0' };
 
-export function statsFileLevels(stars: number): Record<string, string[]> {
-  return { 'stock.json': ['stock'], 'maxStar.json': STAR_KEYS.slice(0, stars), 'gold.json': ['gold'] };
+export function statsFileLevels(car: CarTarget): Record<string, string[]> {
+  return { 'stock.json': ['stock'], 'maxStar.json': maxStarKeys(car.stars, car.carClass), 'gold.json': ['gold'] };
 }
 
 const levelPattern = (level: string): RegExp => new RegExp(`"${level}"\\s*:\\s*\\{[^{}]*\\}`);

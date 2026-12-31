@@ -10,7 +10,7 @@ export interface OrderCheck {
 export const isFilled = (row: StatRow | null | undefined): row is StatRow =>
   !!row && STAT_FIELDS.every((field) => Number(row[field]) !== 0);
 
-export function checkOrder(levels: string[], merged: LevelRows, entered: LevelRows, stars: number): OrderCheck {
+export function checkOrder(levels: string[], merged: LevelRows, entered: LevelRows): OrderCheck {
   const result: OrderCheck = { blocked: [], problems: [], warnings: [] };
   const filled = levels.filter((level) => isFilled(merged.get(level)));
 
@@ -19,10 +19,8 @@ export function checkOrder(levels: string[], merged: LevelRows, entered: LevelRo
     if (!entered.has(level) && !entered.has(previous)) return;
     const low = merged.get(previous) as StatRow;
     const high = merged.get(level) as StatRow;
-    const mayMatch = stars === 3 && level === 'gold';
-    const isRankWrong = mayMatch ? Number(high.rank) < Number(low.rank) : Number(high.rank) <= Number(low.rank);
 
-    if (isRankWrong) {
+    if (Number(high.rank) <= Number(low.rank)) {
       result.problems.push(`rank order: ${previous} ${low.rank}, ${level} ${high.rank}`);
       result.blocked.push(...[previous, level].filter((name) => entered.has(name)));
     } else if (Number(high.topSpeed) < Number(low.topSpeed)) {
