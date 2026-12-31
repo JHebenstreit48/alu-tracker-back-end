@@ -1,50 +1,41 @@
-MAIN STATS — CLASS B (83) · ✅ 33 complete · 🟡 0 format only · ❌ 50 missing data
-Generated: 12/31/2026, 10:57:32 AM
+MAIN STATS — CLASS B (83) · ✅ 33 complete · ❌ 50 missing data
+Generated: 12/31/2026, 11:34:03 AM
 
-INCOMPLETE (50)
+MISSING DATA (50)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
-  - stock format: topSpeed 325, acceleration 67.6
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
-  - maxStar format: oneStar topSpeed 327.7, oneStar nitro 57.4
-  - gold format: topSpeed 343.2
 
 Aston Martin One-77 [aston_martin_one_77]
   Path: A-F\A\AstonMartin\B\One77
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 363.5, handling 68.7
 
 BMW M4 GT3 [bmw_m4_gt3]
   Path: A-F\B\BMW\B\M4GT3
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 333.3
 
 Cadillac Cien Concept [cadillac_cien_concept]
   Path: A-F\C\Cadillac\B\CienConcept
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 368, nitro 61.1
 
 Ferrari 488 Challenge Evo [ferrari_488_challenge_evo]
   Path: A-F\F\Ferrari\B\488ChallengeEvo
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 351.2
 
 Ferrari 488 GTB [ferrari_488_gtb]
   Path: A-F\F\Ferrari\B\488GTB
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 347.6
 
 Ferrari Enzo Ferrari [ferrari_enzo_ferrari]
   Path: A-F\F\Ferrari\B\EnzoFerrari
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 364.8
 
 Ferrari F12 Berlinetta [ferrari_f12_berlinetta]  (newer)
   Path: A-F\F\Ferrari\B\F12Berlinetta
@@ -56,47 +47,38 @@ Ferrari F12tdf [ferrari_f12tdf]
   Path: A-F\F\Ferrari\B\F12TDF
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 360.5
 
 Ferrari F50 [ferrari_f50]
   Path: A-F\F\Ferrari\B\F50
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 338.9
 
 Ferrari Roma [ferrari_roma]
   Path: A-F\F\Ferrari\B\Roma
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 331.7
 
 Ford GT [ford_gt]
   Path: A-F\F\Ford\B\GT
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 362.8
 
 Ford GT MK II [ford_gt_mk_ii]
   Path: A-F\F\Ford\B\GTMkII
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 315.5, handling 79
 
 Ford GT MK IV [ford_gt_mk_iv]
   Path: A-F\F\Ford\B\GTMkIV
-  - stock format: topSpeed 350, acceleration 77.5
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 366.5, nitro 60.2
 
 Ford Mustang RTR Spec 5 10th Anniversary [ford_mustang_rtr_spec_5_10th_anniversary]
   Path: A-F\F\Ford\B\MustangRTRSpec510thAnniversary
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 335.2
 
 Formula E Gen 3 Evo Championship Edition [formula_e_gen_3_evo_championship_edition]  (newer)
   Path: A-F\F\FormulaE\B\Gen3EvoChampionshipEdition
-  - stock format: topSpeed 322
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold unfinished: gold
 
@@ -104,93 +86,72 @@ Italdesign Zerouno [italdesign_zerouno]
   Path: G-L\I\Italdesign\B\Zerouno
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 341, nitro 54.1
 
 Jaguar F-Type SVR [jaguar_f_type_svr]
   Path: G-L\J\Jaguar\B\FTypeSVR
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 341
 
 Lamborghini Essenza SCV12 [lamborghini_essenza_scv12]
   Path: G-L\L\Lamborghini\B\EssenzaSCV12
   - stock unfinished: stock
-  - maxStar format: oneStar topSpeed 321.6, twoStar topSpeed 325.9, threeStar topSpeed 329.5, fourStar topSpeed 335.1, fiveStar topSpeed 340.8
-  - gold format: topSpeed 340.5, acceleration 85.1
 
 Lamborghini Huracán EVO Spyder [lamborghini_huracan_evo_spyder]
   Path: G-L\L\Lamborghini\B\HuracanEVOSpyder
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 344
 
 Lamborghini Invencible [lamborghini_invencible]
   Path: G-L\L\Lamborghini\B\Invencible
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 340.4
 
 Lamborghini Murciélago LP 640 Roadster [lamborghini_murcielago_lp_640_roadster]
   Path: G-L\L\Lamborghini\B\MurcielagoLP640Roadster
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 354.1
 
 Lamborghini Reventón Roadster [lamborghini_reventon_roadster]
   Path: G-L\L\Lamborghini\B\ReventonRoadster
-  - stock format: topSpeed 340, acceleration 69.4
   - maxStar unfinished: fiveStar
-  - maxStar format: oneStar topSpeed 342.4, twoStar topSpeed 345.6, twoStar nitro 62, threeStar topSpeed 348.3, fourStar topSpeed 352.3
-  - gold format: topSpeed 356.3
 
 Lamborghini Sesto Elemento [lamborghini_sesto_elemento]
   Path: G-L\L\Lamborghini\B\SestoElemento
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 346.5
 
 Lamborghini Temerario [lamborghini_temerario]
   Path: G-L\L\Lamborghini\B\Temerario
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 359.1, nitro 62.7
 
 LEGO Technic BMW M4 GT3 Evo [lego_technic_bmw_m4_gt3_evo]  (newer)
   Path: G-L\L\LegoTechnic\B\BMWM4GT3Evo
-  - stock format: topSpeed 320, acceleration 69.4, nitro 55.2
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold unfinished: gold
 
 LEGO Technic Chevrolet Corvette Stingray [lego_technic_chevrolet_corvette_stingray]
   Path: G-L\L\LegoTechnic\B\ChevroletCorvetteStingray
-  - stock format: topSpeed 312, acceleration 73
   - maxStar unfinished: threeStar, fourStar, fiveStar
-  - maxStar format: oneStar topSpeed 314.1, twoStar topSpeed 316.9, twoStar acceleration 76.2, twoStar handling 61.6
-  - gold format: topSpeed 327.7, nitro 70.4
 
 LEGO Technic Lamborghini Revuelto [lego_technic_lamborghini_revuelto]  (newer)
   Path: G-L\L\LegoTechnic\B\LamborghiniRevuelto
-  - stock format: topSpeed 350, acceleration 76
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Lotus E-R9 [lotus_e_r9]
   Path: G-L\L\Lotus\B\ER9
-  - stock format: topSpeed 353.4, acceleration 79.3, nitro 26.4
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 365.2, handling 68.4, nitro 51.8
 
 Maserati MC20 [maserati_mc20]
   Path: M-S\M\Maserati\B\MC20
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 335.7
 
 McLaren 600LT Spider [mclaren_600lt_spider]
   Path: M-S\M\McLaren\B\600LTSpider
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 340.5
 
 McLaren 750S Coupé [mclaren_750s_coupe]  (newer)
   Path: M-S\M\McLaren\B\750SCoupe
@@ -202,75 +163,57 @@ McLaren 765LT [mclaren_765lt]
   Path: M-S\M\McLaren\B\765LT
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 349.5, acceleration 80.5
 
 McLaren Artura [mclaren_artura]
   Path: M-S\M\McLaren\B\Artura
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 337.7
 
 McLaren Elva [mclaren_elva]
   Path: M-S\M\McLaren\B\Elva
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 339.1, nitro 65.9
 
 McLaren Solus GT [mclaren_solus_gt]
   Path: M-S\M\McLaren\B\SolusGT
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 335.4, acceleration 89.3
 
 Mercedes-Benz SLR McLaren [mercedes_benz_slr_mclaren]
   Path: M-S\M\MercedesBenz\B\SLRMcLaren
-  - stock format: topSpeed 334, acceleration 67.6
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
-  - maxStar format: oneStar topSpeed 337
-  - gold format: topSpeed 353.3, handling 66.6
 
 Nissan R390 GT1 [nissan_r390_gt1]
   Path: M-S\N\Nissan\B\R390GT1
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 373.5
 
 Pagani Huayra R [pagani_huayra_r]
   Path: M-S\P\Pagani\B\HuayraR
-  - stock format: topSpeed 360, acceleration 73
   - maxStar unfinished: sixStar
-  - maxStar format: oneStar topSpeed 362.4, twoStar topSpeed 365, threeStar topSpeed 367.4, fourStar topSpeed 370.9, fourStar acceleration 78.7, fiveStar topSpeed 374.3, fiveStar handling 55.4
-  - gold format: topSpeed 376.6
 
 Porsche 718 Cayman Pac-Man Edition [porsche_718_cayman_pac_man_edition]  (newer)
   Path: M-S\P\Porsche\B\718CaymanPacManEdition
-  - stock format: topSpeed 336.5, acceleration 73
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 360
 
 Porsche 911 GT1 Evolution [porsche_911_gt1_evolution]
   Path: M-S\P\Porsche\B\911GT1Evolution
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 329.8, handling 53.7
 
 Porsche 911 GT3 RS [porsche_911_gt3_rs]
   Path: M-S\P\Porsche\B\911GT3RS
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 339.4
 
 Porsche 911 GTS Coupé [porsche_911_gts_coupe]
   Path: M-S\P\Porsche\B\911GTSCoupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
-  - gold format: topSpeed 328.8, nitro 56.6
 
 Porsche 911 Turbo 50 Years [porsche_911_turbo_50_years]
   Path: M-S\P\Porsche\B\911Turbo50Years
-  - stock format: topSpeed 330, acceleration 75.7
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
-  - gold format: topSpeed 343.5
 
 Porsche 963 [porsche_963]  (new update)
   Path: M-S\P\Porsche\B\963
@@ -280,32 +223,26 @@ Porsche Carrera GT [porsche_carrera_gt]
   Path: M-S\P\Porsche\B\CarreraGT
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 347.8
 
 Puritalia Berlinetta [puritalia_berlinetta]
   Path: M-S\P\Puritalia\B\Berlinetta
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 349.5
 
 SIN R1 550 [sin_r1_550]
   Path: M-S\S\SIN\B\R1550
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-  - gold format: topSpeed 370.6, nitro 85
 
 Toyota GR Super Sport Concept [toyota_gr_super_sport_concept]
   Path: T-Z\T\Toyota\B\GRSuperSportConcept
-  - stock format: topSpeed 350, acceleration 77.5
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
-  - maxStar format: oneStar topSpeed 352.1
   - gold unfinished: gold
 
 Volkswagen W12 Coupé [volkswagen_w12_coupe]
   Path: T-Z\V\Volkswagen\B\W12Coupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 370.5
 
 COMPLETE (33)
   Apex AP-0
@@ -343,7 +280,7 @@ COMPLETE (33)
   Zenvo TSR-S
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only  Missing data
-Newer (not on MEI)        14         8           6            0             6
-New update cars            2         1           1            0             1
-Older cars                67        24          43            0            43
+                       Total  Complete  Missing data
+Newer (not on MEI)        14         8             6
+New update cars            2         1             1
+Older cars                67        24            43

@@ -18,25 +18,28 @@ export function saveStatsFiles(car: CarTarget, rows: LevelRows, isDryRun: boolea
   let changed = false;
 
   for (const [file, levels] of Object.entries(statsFileLevels(car.stars))) {
+    const full = path.join(car.folder, 'stats', file);
     const entered = levels.filter((level) => rows.has(level));
-    if (entered.length === 0) continue;
+    if (entered.length === 0 && (rows.size === 0 || !fs.existsSync(full))) continue;
 
     const original = readStatsText(car.folder, file, levels);
+    const fileLines: string[] = [];
     let text = original;
-    lines.push(file);
     for (const level of entered) {
       const row = rows.get(level) as StatRow;
-      lines.push(`  ${describeLevel(level, readLevel(original, level), row)}`);
+      fileLines.push(`  ${describeLevel(level, readLevel(original, level), row)}`);
       text = setLevel(text, level, row);
     }
 
     text = cleanText(text);
     JSON.parse(text);
+    if (entered.length === 0 && text !== original) fileLines.push('  number formatting cleaned up');
+    if (fileLines.length) lines.push(file, ...fileLines);
     if (text === original) continue;
     changed = true;
     if (isDryRun) continue;
-    fs.mkdirSync(path.join(car.folder, 'stats'), { recursive: true });
-    fs.writeFileSync(path.join(car.folder, 'stats', file), text, 'utf8');
+    fs.mkdirSync(path.dirname(full), { recursive: true });
+    fs.writeFileSync(full, text, 'utf8');
   }
 
   return { lines, changed };
