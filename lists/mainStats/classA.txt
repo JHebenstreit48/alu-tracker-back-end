@@ -1,7 +1,7 @@
-MAIN STATS — CLASS A (75) · ✅ 25 complete · ❌ 50 missing data
-Generated: 12/31/2026, 11:34:03 AM
+MAIN STATS — CLASS A (75) · ✅ 27 complete · ❌ 48 missing data
+Generated: 12/31/2026, 1:26:06 PM
 
-MISSING DATA (50)
+MISSING DATA (48)
 
 Aston Martin DBS GT Zagato [aston_martin_dbs_gt_zagato]
   Path: A-F\A\AstonMartin\A\DBSGTZagato
@@ -78,10 +78,6 @@ Ford GT Frankie Edition [ford_gt_frankie_edition]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
-Ford GT MK IV TMNT Edition [ford_gt_mk_iv_tmnt_edition]  (new update)
-  Path: A-F\F\Ford\A\GtMkIVTMNTEdition
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-
 Ford Shelby Super Snake [ford_shelby_super_snake]
   Path: A-F\F\Ford\A\ShelbySuperSnake
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
@@ -117,10 +113,6 @@ Lamborghini Aventador SV Coupé [lamborghini_aventador_sv_coupe]
 Lamborghini Aventador SVJ Roadster [lamborghini_aventador_svj_roadster]
   Path: G-L\L\Lamborghini\A\AventadorSVJRoadster
   - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-
-Lamborghini Manifesto [lamborghini_manifesto]  (new update)
-  Path: G-L\L\Lamborghini\A\Manifesto
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
 
 Lamborghini SC18 [lamborghini_sc18]
@@ -249,7 +241,7 @@ VLF Force 1 V10 [vlf_force_1_v10]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
-COMPLETE (25)
+COMPLETE (27)
   Aston Martin Valhalla Concept Car
   Automobili Pininfarina B95  (newer)
   Bentley Batur  (newer)
@@ -258,10 +250,12 @@ COMPLETE (25)
   Chevrolet Corvette ZR1
   Ferrari 499P Modificata
   Ferrari 849 Testarossa  (newer)
+  Ford GT MK IV TMNT Edition  (new update)
   FV Frangivento Asfanè
   Genty Akylone
   Glickenhaus 007S
   Lamborghini Countach LPI 800-4
+  Lamborghini Manifesto  (new update)
   Lexus Electrified Sport Concept
   Mercedes-Benz Mercedes-AMG One  (newer)
   Mercedes-Benz Vision One-Eleven
@@ -279,5 +273,5 @@ COMPLETE (25)
 BY GROUP
                        Total  Complete  Missing data
 Newer (not on MEI)        17        10             7
-New update cars            2         0             2
+New update cars            2         2             0
 Older cars                56        15            41

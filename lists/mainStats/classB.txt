@@ -1,7 +1,7 @@
-MAIN STATS — CLASS B (83) · ✅ 33 complete · ❌ 50 missing data
-Generated: 12/31/2026, 11:34:03 AM
+MAIN STATS — CLASS B (83) · ✅ 34 complete · ❌ 49 missing data
+Generated: 12/31/2026, 1:26:06 PM
 
-MISSING DATA (50)
+MISSING DATA (49)
 
 Aston Martin DB12 [aston_martin_db12]
   Path: A-F\A\AstonMartin\B\DB12
@@ -215,10 +215,6 @@ Porsche 911 Turbo 50 Years [porsche_911_turbo_50_years]
   Path: M-S\P\Porsche\B\911Turbo50Years
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
 
-Porsche 963 [porsche_963]  (new update)
-  Path: M-S\P\Porsche\B\963
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-
 Porsche Carrera GT [porsche_carrera_gt]
   Path: M-S\P\Porsche\B\CarreraGT
   - stock unfinished: stock
@@ -244,7 +240,7 @@ Volkswagen W12 Coupé [volkswagen_w12_coupe]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
 
-COMPLETE (33)
+COMPLETE (34)
   Apex AP-0
   Apollo Evo
   Apollo IE
@@ -276,11 +272,12 @@ COMPLETE (33)
   Nissan GT-R50 Italdesign
   Porsche 911 GT3 RS (2023)  (newer)
   Porsche 917 Living Legend  (newer)
+  Porsche 963  (new update)
   Toyota Supra RZ Mark IV  (newer)
   Zenvo TSR-S
 
 BY GROUP
                        Total  Complete  Missing data
 Newer (not on MEI)        14         8             6
-New update cars            2         1             1
+New update cars            2         2             0
 Older cars                67        24            43

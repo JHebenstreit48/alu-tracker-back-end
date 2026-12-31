@@ -1,7 +1,7 @@
-MAIN STATS — CLASS D (48) · ✅ 18 complete · ❌ 30 missing data
-Generated: 12/31/2026, 12:42:59 PM
+MAIN STATS — CLASS D (48) · ✅ 19 complete · ❌ 29 missing data
+Generated: 12/31/2026, 1:26:06 PM
 
-MISSING DATA (30)
+MISSING DATA (29)
 
 Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
   Path: A-F\A\AstonMartin\D\VantageV122022
@@ -82,10 +82,6 @@ Nissan Leaf Nismo RC [nissan_leaf_nismo_rc]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar
 
-Peugeot Inception [peugeot_inception]  (new update)
-  Path: M-S\P\Peugeot\D\Inception
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-
 Peugeot SR1 [peugeot_sr1]
   Path: M-S\P\Peugeot\D\SR1
   - stock unfinished: stock
@@ -151,7 +147,7 @@ Volkswagen XL Sport Concept [volkswagen_xl_sport_concept]
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar
 
-COMPLETE (18)
+COMPLETE (19)
   Alfa Romeo Giulia GTAm
   Bentley Continental GT3
   Bertone Runabout  (new update)
@@ -170,9 +166,10 @@ COMPLETE (18)
   Lotus Emeya  (newer)
   Mazda RX-7 Spirit R  (newer)
   Mitsubishi Lancer Evolution X
+  Peugeot Inception  (new update)
 
 BY GROUP
                        Total  Complete  Missing data
 Newer (not on MEI)         5         4             1
-New update cars            2         1             1
+New update cars            2         2             0
 Older cars                41        13            28
