@@ -87,6 +87,9 @@
 
     "read:upgrades:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/upgrades/readUpgrades/readUpgrades.ts --dry",
 
+    "enter:upgrades": "ts-node -r tsconfig-paths/register src/scripts/maintenance/upgrades/enterUpgrades/enterUpgrades.ts",
+    "enter:upgrades:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/upgrades/enterUpgrades/enterUpgrades.ts --dry",
+
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
 

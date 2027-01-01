@@ -73,7 +73,7 @@ export function buildResults(
       checkUpgrade(result, reading, rankChange, valueChange);
     }
 
-    saveGain(result, result.stages, reading.stage === null ? null : reading.stage + 1, reading, file, false);
+    if (reading.hasGain) saveGain(result, result.stages, reading.stage === null ? null : reading.stage + 1, reading, file, false);
     const values: LastScreen['values'] = { ...last?.values, ...(reading.value === null ? {} : { [reading.stat]: reading.value }) };
     last = { result, rank, values };
   }

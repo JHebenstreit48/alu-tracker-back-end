@@ -1,0 +1,30 @@
+import { STATS } from '@/scripts/maintenance/upgrades/readUpgrades/pictures/findMarkers';
+import type { EnterOptions, EnterReport, GainsByStat, NumbersByStat } from '@/types/scripts/maintenance/upgrades';
+
+export function emptyNumbers(): NumbersByStat {
+  return { topSpeed: 0, acceleration: 0, handling: 0, nitro: 0 };
+}
+
+export function fillGains(
+  label: string,
+  gains: GainsByStat,
+  ranks: NumbersByStat,
+  stats: NumbersByStat,
+  options: EnterOptions,
+  report: EnterReport,
+): boolean {
+  const filled: string[] = [];
+  for (const stat of STATS) {
+    const gain = gains[stat];
+    if (!gain || (ranks[stat] === gain.rankGain && stats[stat] === gain.statGain)) continue;
+    if ((ranks[stat] || stats[stat]) && !options.replace) {
+      report.kept.push(`${label} ${stat}: file ${stats[stat].toFixed(2)} / ${ranks[stat]}, picture ${gain.statGain.toFixed(2)} / ${gain.rankGain}`);
+      continue;
+    }
+    ranks[stat] = gain.rankGain;
+    stats[stat] = gain.statGain;
+    filled.push(`${stat} ${gain.statGain.toFixed(2)} / ${gain.rankGain}`);
+  }
+  if (filled.length) report.filled.push(`${label}: ${filled.join(', ')}`);
+  return filled.length > 0;
+}

@@ -50,7 +50,7 @@ export function matchImports(
 ): boolean[] | null {
   const belongs = imports.map((item) => belongsToCar(item, carKey, known));
   if (belongs.includes(false)) return null;
-  if (rankChange === null) return belongs.every(Boolean) ? belongs.map(() => false) : null;
+  if (rankChange === null) return belongs.map(() => false);
 
   const counts = findCounts(imports.map((item) => item.rankGain), rankChange).filter((list) => {
     if (!valueChange) return true;
@@ -58,6 +58,5 @@ export function matchImports(
     return Math.abs(total - valueChange.amount) < 0.11;
   });
   if (counts.length === 0) return null;
-  const applied = imports.map((_, index) => counts.every((list) => list[index] > 0));
-  return applied.every((isApplied, index) => isApplied || belongs[index]) ? applied : null;
+  return imports.map((_, index) => counts.every((list) => list[index] > 0));
 }

@@ -35,3 +35,16 @@ export function findImportRarity(picture: Picture): Rarity | null {
   if (blue === highest) return red > green + 20 ? 'rare' : 'uncommon';
   return red === highest && blue < green ? 'epic' : null;
 }
+
+export function findRankEnd(picture: Picture): number {
+  const hasNoOverclock = [2240, 2320].every((x) => readColor(picture, x, 176).every((level) => level > 230));
+  return hasNoOverclock ? 2226 : 2122;
+}
+
+export function isStageEleven(picture: Picture): boolean {
+  const columns = range(900, 1125, 1).filter((x) =>
+    range(480, 555, 5).some((y) => readColor(picture, x, y).every((level) => level > 235)),
+  );
+  const width = columns.length ? columns[columns.length - 1] - columns[0] : 0;
+  return width > 70 && width < 100;
+}

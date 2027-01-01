@@ -7,8 +7,9 @@ import { readPicture } from '@/scripts/maintenance/upgrades/readUpgrades/screens
 import type { PictureReading, Reading } from '@/types/scripts/maintenance/upgrades';
 
 const SAVED_FILE = path.join(PICTURES_DIR, 'readings.json');
-const SAVED_VERSION = 1;
+const SAVED_VERSION = 2;
 const SAVE_EVERY = 25;
+const RETRY = process.argv.includes('--retry');
 
 interface SavedReadings {
   version: number;
@@ -34,6 +35,13 @@ function savedName(file: string): string {
   return `${path.basename(file)}|${size}|${Math.round(mtimeMs)}`;
 }
 
+function isUnclear(reading: Reading): boolean {
+  if (reading.kind === 'other') return true;
+  if (reading.kind === 'import') return false;
+  const gainMissing = reading.rankGain === null || reading.statGain === null;
+  return reading.stage === null || reading.rank === null || (reading.hasGain !== false && gainMissing);
+}
+
 async function readOne(file: string, reader: TextReader): Promise<Reading> {
   try {
     return await readPicture(file, reader);
@@ -42,10 +50,21 @@ async function readOne(file: string, reader: TextReader): Promise<Reading> {
   }
 }
 
+export function readSavedPictures(files: string[]): PictureReading[] {
+  const saved = loadSaved();
+  return files.flatMap((file) => {
+    const reading = saved[savedName(file)];
+    return reading ? [{ file: path.basename(file), reading }] : [];
+  });
+}
+
 export async function readAllPictures(files: string[], readAgain: boolean): Promise<PictureReading[]> {
   const saved = loadSaved();
   const names = new Map(files.map((file) => [file, savedName(file)]));
-  const waiting = files.filter((file) => readAgain || !saved[names.get(file)!]);
+  const waiting = files.filter((file) => {
+    const reading = saved[names.get(file)!];
+    return !reading || readAgain || (RETRY && isUnclear(reading));
+  });
   console.log(`Pictures: ${files.length} · already read: ${files.length - waiting.length} · to read: ${waiting.length}`);
 
   let next = 0;

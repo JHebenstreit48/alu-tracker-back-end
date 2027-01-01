@@ -11,9 +11,9 @@ export async function readPicture(file: string, reader: TextReader): Promise<Rea
 
   const green = findRankGainBox(picture);
   const row = findSelectedRow(picture);
-  if (green && row >= 0) return readStageScreen(picture, reader, row, green);
+  if (row >= 0) return readStageScreen(picture, reader, row, green);
 
-  const rarity = row < 0 ? findImportRarity(picture) : null;
+  const rarity = findImportRarity(picture);
   if (rarity) return readImportScreen(picture, reader, rarity);
-  return { kind: 'other', reason: row >= 0 ? 'no rank gain on the screen' : 'not an upgrade or import screen' };
+  return { kind: 'other', reason: 'not an upgrade or import screen' };
 }

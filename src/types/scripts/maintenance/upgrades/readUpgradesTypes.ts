@@ -14,6 +14,7 @@ export interface Picture {
 export interface StageReading {
   kind: 'stage';
   nameText: string;
+  hasGain: boolean;
   stat: StatName;
   stage: number | null;
   rank: number | null;
