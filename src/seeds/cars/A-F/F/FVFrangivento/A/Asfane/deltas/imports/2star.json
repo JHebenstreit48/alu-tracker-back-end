@@ -3,16 +3,32 @@
     "stage": 6,
     "rarity": "uncommon",
     "cardsAppliedByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 8,
+      "acceleration": 6,
+      "handling": 9,
+      "nitro": 6
     },
     "statDeltaByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.30,
+      "acceleration": 0.16,
+      "handling": 0.51,
+      "nitro": 0.54
+    }
+  },
+  {
+    "stage": 6,
+    "rarity": "rare",
+    "cardsAppliedByStat": {
+      "topSpeed": 11,
+      "acceleration": 10,
+      "handling": 14,
+      "nitro": 9
+    },
+    "statDeltaByStat": {
+      "topSpeed": 0.50,
+      "acceleration": 0.24,
+      "handling": 0.77,
+      "nitro": 0.81
     }
   }
 ]

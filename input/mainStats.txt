@@ -1,0 +1,39 @@
+MAIN STATS INPUT
+
+1. Put the normalizedKey after the three equals signs.
+2. Fill in the rows up to the max stars of the car and leave the rest empty.
+   Order: rank, top speed, acceleration, handling, nitro (Overclock off, km/h).
+     stock: 1954, 322.0, 73.00, 39.83, 28.55   (commas are optional)
+   The top star is the No EIP row. gold is the highest star row on the site.
+   3 star Class D cars have no Epic Import Parts, so stop at twoStar and fill in gold.
+   Or paste the stats straight from the site under its label.
+3. npm run enter:main-stats:dry  shows what will change.
+4. npm run enter:main-stats      saves it and clears the finished cars.
+5. For more cars, copy a whole block from === down to the last gold row.
+
+Labels: [A9 Garage] [ASEC] [MEI] [asphalt9.info] [In game] [Nox Fury Patch Notes Video]
+Optional lines under the key:
+  sources: Asphalt Fandom Wiki, Discord
+  use: ASEC
+
+=== 
+sources:
+[A9 Garage]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+sixStar:
+gold:
+
+[ASEC]
+stock:
+oneStar:
+twoStar:
+threeStar:
+fourStar:
+fiveStar:
+sixStar:
+gold:

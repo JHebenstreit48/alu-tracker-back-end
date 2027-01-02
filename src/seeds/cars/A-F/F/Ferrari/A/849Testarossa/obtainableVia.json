@@ -1,18 +1,6 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)",
-          "start": "2026-12-24",
-          "end": "2026-12-27"
-        }
-      ]
-    },
-    {
       "status": "current",
       "methods": [
         {
@@ -21,6 +9,18 @@
           "name": "Seasonal Revving (Shell and Snow Season - rewards to confirm)",
           "start": "2026-12-10",
           "end": "2027-01-07"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
         }
       ]
     },

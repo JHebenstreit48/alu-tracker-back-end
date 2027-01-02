@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS D (48)
-Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 48 of 48
-NEW FORMAT 31 · PARTIAL 4 · OLD FORMAT 12 · EMPTY [] 1 · NULL 0 · NO FIELD 0
+Generated: 12/30/2026, 9:22:03 PM · Moved to obtainableVia.json: 48 of 48
+NEW FORMAT 32 · PARTIAL 3 · OLD FORMAT 12 · EMPTY [] 1 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Alfa Romeo Giulia GTAm
 [NEW FORMAT]  Aston Martin Vantage V12 2022
@@ -13,7 +13,7 @@ NEW FORMAT 31 · PARTIAL 4 · OLD FORMAT 12 · EMPTY [] 1 · NULL 0 · NO FIELD 
 [PARTIAL]     Chevrolet Corvette C7.R
 [NEW FORMAT]  Dodge Challenger 392 Hemi Scat Pack
 [NEW FORMAT]  DS Automobiles DS E-Tense
-[PARTIAL]     DS Automobiles DS E-Tense Performance
+[NEW FORMAT]  DS Automobiles DS E-Tense Performance
 [NEW FORMAT]  Ford Mustang Mach-E1400
 [OLD FORMAT]  Ford Shelby GT350R
 [NEW FORMAT]  Ginetta G60

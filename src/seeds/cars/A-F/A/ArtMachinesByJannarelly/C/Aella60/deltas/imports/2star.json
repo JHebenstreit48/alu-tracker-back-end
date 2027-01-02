@@ -2,17 +2,17 @@
   {
     "stage": 6,
     "rarity": "uncommon",
-    "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+    "cardsAppliedByStat": {
+      "topSpeed": 9,
+      "acceleration": 10,
+      "handling": 11,
+      "nitro": 9
     },
-    "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+    "statDeltaByStat": {
+      "topSpeed": 0.30,
+      "acceleration": 0.21,
+      "handling": 0.75,
+      "nitro": 0.57
     }
   }
 ]

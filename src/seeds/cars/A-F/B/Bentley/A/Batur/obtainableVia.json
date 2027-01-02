@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "current",
       "methods": [
         {
           "area": "Special Events",
@@ -9,7 +9,12 @@
           "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)",
           "start": "2026-12-10",
           "end": "2027-01-07"
-        },
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
         {
           "area": "Daily Events",
           "section": "TLE",

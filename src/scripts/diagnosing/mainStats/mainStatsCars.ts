@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
+import { NOT_ON_MEI } from '@/references/notOnMei';
 import { checkCarStats, readJson, type CheckResult } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 
 export const CAR_CLASSES = ['D', 'C', 'B', 'A', 'S'] as const;
@@ -37,15 +37,16 @@ function readCar(folder: string, seedsDir: string): MainStatsCar | null {
   if (!car) return null;
   const key = typeof car.normalizedKey === 'string' ? car.normalizedKey : null;
   const stars = typeof car.stars === 'number' ? car.stars : 0;
+  const carClass = typeof car.class === 'string' ? car.class : '?';
   const added = toIsoDate(car.addedDate);
   return {
     key,
     name: [car.brand, car.model].filter(Boolean).join(' ') || 'Unknown car',
-    carClass: typeof car.class === 'string' ? car.class : '?',
+    carClass,
     folder: path.relative(seedsDir, folder),
     isNew: key !== null && NEW_KEYS.has(key),
     isLatestUpdate: added !== null && added >= LATEST_UPDATE_FROM,
-    result: checkCarStats(folder, stars),
+    result: checkCarStats(folder, stars, carClass),
   };
 }
 

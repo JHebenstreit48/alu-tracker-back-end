@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "current",
+      "status": "inactive",
       "methods": [
         {
           "area": "Daily Events",
@@ -17,12 +17,7 @@
           "name": "Tushek Aeon E Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10)",
           "start": "2026-11-26",
           "end": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Seasonal Revving",

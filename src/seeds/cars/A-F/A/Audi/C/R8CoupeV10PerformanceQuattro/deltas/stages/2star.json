@@ -2,46 +2,46 @@
   {
     "stage": 4,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 10,
+      "acceleration": 11,
+      "handling": 12,
+      "nitro": 10
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.40,
+      "acceleration": 0.14,
+      "handling": 0.63,
+      "nitro": 0.90
     }
   },
   {
     "stage": 5,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 17,
+      "acceleration": 18,
+      "handling": 20,
+      "nitro": 16
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.50,
+      "acceleration": 0.24,
+      "handling": 1.05,
+      "nitro": 1.51
     }
   },
   {
     "stage": 6,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 18,
+      "acceleration": 18,
+      "handling": 21,
+      "nitro": 17
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.50,
+      "acceleration": 0.24,
+      "handling": 1.07,
+      "nitro": 1.55
     }
   }
 ]

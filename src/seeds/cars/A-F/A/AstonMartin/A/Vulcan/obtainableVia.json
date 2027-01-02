@@ -32,13 +32,6 @@
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Burst of Speed",
-          "name": "Bugatti Bolide (support car, Ferrari Season)",
-          "start": "2026-11-26",
-          "end": "2026-12-17"
         }
       ]
     },
@@ -46,11 +39,11 @@
       "status": "inactive",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Koenigsegg One:1 (support car, event packs in Shop)",
-          "start": "2025-11-21",
-          "end": "2025-12-11"
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Bugatti Bolide (support car, Ferrari Season)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
         },
         {
           "area": "Special Events",
@@ -58,6 +51,13 @@
           "name": "PAC-MAN (support car)",
           "start": "2026-08-18",
           "end": "2026-09-15"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Koenigsegg One:1 (support car, event packs in Shop)",
+          "start": "2025-11-21",
+          "end": "2025-12-11"
         }
       ]
     },

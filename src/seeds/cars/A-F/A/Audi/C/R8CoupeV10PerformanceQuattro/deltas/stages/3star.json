@@ -2,16 +2,16 @@
   {
     "stage": 7,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 18,
+      "acceleration": 19,
+      "handling": 21,
+      "nitro": 17
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.50,
+      "acceleration": 0.25,
+      "handling": 1.10,
+      "nitro": 1.58
     }
   },
   {

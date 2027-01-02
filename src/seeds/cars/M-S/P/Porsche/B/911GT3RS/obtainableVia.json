@@ -1,5 +1,104 @@
 {
   "obtainableVia": [
-    "Garage Level 30"
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)",
+          "start": "2026-12-23",
+          "end": "2027-01-21",
+          "objective": "Main car: Peugeot Inception. Other cars: Lamborghini Gallardo LP 560-4, Bugatti Chiron and Ferrari 499P Modificata"
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "name": "Porsche 911 GT3 RS Blueprints (VIP Level 5 - 2 blueprints for 200; since the Korean Spring Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Collector Stage I card packs (Garage Level 30; since the Carnival Rush Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "Porsche 911 GT3 RS Blueprints and Epic Import Parts (Collector Stage I, Garage Level 30; since the Carnival Rush Update)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "hololive Last Chance Spotlight (Road to Glory Update - support car)",
+          "start": "2026-04-28",
+          "end": "2026-05-27",
+          "objective": "Stage 4: 40 blueprints. Stage 12: 1 Epic Import Part (6★ required). hololive Pass Tier 4: 5 blueprints (free) and 15 (premium). More in the hololive Market (hololive Tokens). Main car: Ford Mustang RTR Spec 5-FD"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "hololive Spotlight (Phantom Riders Update - support car)",
+          "start": "2025-10-16",
+          "end": "2025-11-13",
+          "objective": "Stage 4: 40 blueprints. Stage 12: 1 Epic Import Part (6★ required). hololive Pass Tier 4: 5 blueprints (free) and 15 (premium). More in the hololive Market (hololive Tokens). Main car: Ford Mustang RTR Spec 5-FD"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Countach LPI 800-4 Linked Special Event (Pinnacle of Speed Update - support car)",
+          "start": "2025-06-19",
+          "end": "2025-06-26",
+          "objective": "16 blueprints: 6 from Stage 1 and 10 at 30 conditions. Stage 1: 1 Epic Import Part (5★ required)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Porsche 911 GT3 RS Linked Special Event (Pinnacle of Speed Update - main car)",
+          "start": "2025-06-12",
+          "end": "2025-06-19",
+          "objective": "74 blueprints: Stage 1: 9, Stage 2: 15, Stage 3: 15, Stage 4: 35. 7 Epic Import Parts: 1 each from Stages 2 and 3, 2 from Stage 4 (6★ required), and 3 at 150 conditions"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Korean Food Festival Special Event - 2025 rerun (Korean Spring Update - main car)",
+          "start": "2025-04-12",
+          "end": "2025-05-01",
+          "objective": "7 blueprints: 3 from Stage 7 and 4 from Stage 14. 3 Epic Import Parts: 2 from Stage 14 and 1 at 230 conditions, plus 1-3 on the Stage 15 leaderboard (top 25%)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Korean Food Festival Special Event (West to East & Eurobloom Update - main car)",
+          "start": "2024-04-17",
+          "end": "2024-05-07",
+          "objective": "7 blueprints: 3 from Stage 7 and 4 from Stage 14. 3 Epic Import Parts: 2 from Stage 14 and 1 at 230 conditions, plus 1-3 on the Stage 15 leaderboard (top 30%)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Bugatti La Voiture Noire Drive Syndicate (Drive Syndicate 3 - support car)",
+          "start": "2020-12-18",
+          "end": "2021-01-13",
+          "objective": "30 blueprints at 450,000 Syndicate Points (end of Twilight Getaway)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Limited-time card packs (Tune It Up Update - dates pending)"
+        }
+      ]
+    }
   ]
 }

@@ -10,10 +10,10 @@
     },
     "6": {
       "uncommon": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 3,
+        "acceleration": 2,
+        "handling": 2,
+        "nitro": 3
       },
       "rare": {
         "topSpeed": 0,
@@ -30,16 +30,16 @@
     },
     "8": {
       "uncommon": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 1,
+        "acceleration": 2,
+        "handling": 2,
+        "nitro": 1
       },
       "rare": {
-        "topSpeed": 0,
+        "topSpeed": 1,
         "acceleration": 0,
         "handling": 0,
-        "nitro": 0
+        "nitro": 1
       },
       "epic": {
         "topSpeed": 0,
@@ -51,15 +51,15 @@
     "10": {
       "uncommon": {
         "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
+        "acceleration": 2,
+        "handling": 2,
         "nitro": 0
       },
       "rare": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 1,
+        "acceleration": 2,
+        "handling": 2,
+        "nitro": 1
       },
       "epic": {
         "topSpeed": 0,
@@ -70,22 +70,22 @@
     },
     "12": {
       "uncommon": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 3,
+        "acceleration": 1,
+        "handling": 1,
+        "nitro": 3
       },
       "rare": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 2,
+        "acceleration": 2,
+        "handling": 2,
+        "nitro": 2
       },
       "epic": {
-        "topSpeed": 0,
-        "acceleration": 0,
-        "handling": 0,
-        "nitro": 0
+        "topSpeed": 2,
+        "acceleration": 2,
+        "handling": 2,
+        "nitro": 2
       }
     }
   }

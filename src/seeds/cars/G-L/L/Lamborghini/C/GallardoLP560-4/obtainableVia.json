@@ -1,56 +1,21 @@
 {
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Season Pass",
-          "name": "Lamborghini Season Free Pass (episode goals - up to 7 blueprints)"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Lamborghini Season (64 blueprints at Tier 50)"
-        },
-        {
-          "area": "Shop",
-          "section": "Limited Time Packs",
-          "name": "Lamborghini Season Update (Tokens with Legend Pass, or in-app purchase)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Full Throttle Season (Legend Pass owners only)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Koenigsegg Gemera (Festive Season Update - 30 blueprints at 100,000 and 5 at 180,000 Syndicate Points, plus Syndicate Store)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Reruns from Speed Parade, Haunted Wheels & Black Friday Update (dates pending)"
-        }
-      ]
-    },
-    {
       "status": "current",
       "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "XMAS Spotlight (Shell and Snow Season - support car, blueprints to confirm)",
+          "start": "2026-12-23",
+          "end": "2027-01-21",
+          "objective": "Main car: Peugeot Inception. Other cars: Porsche 911 GT3 RS, Bugatti Chiron and Ferrari 499P Modificata"
+        },
         {
           "area": "Daily Events",
           "section": "Cups",
           "pack": "C+",
-          "from": [
-            "Class C Cup",
-            "Deluxe Class Cup"
-          ]
+          "from": ["Class C Cup", "Deluxe Class Cup"]
         },
         {
           "area": "Daily Events",
@@ -68,6 +33,48 @@
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 48 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "World League Bronze rewards (Carnival Rush Update - blueprints in Bronze Triumph packs, Epic Import Parts in Epic Import Part card packs)",
+          "start": "2025-02-05",
+          "end": "2025-08-20"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Koenigsegg Gemera Drive Syndicate (Festive Season Update - 30 blueprints at 100,000 and 5 at 180,000 Syndicate Points, plus Syndicate Store; dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt reruns (Speed Parade, Haunted Wheels and Black Friday Updates - dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Full Throttle Season Car Hunt (Legend Pass owners only - dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Lamborghini Season (64 blueprints at Tier 50; free pass episode goals - up to 7 blueprints; dates pending)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Lamborghini Season Update pack (Tokens with Legend Pass, or in-app purchase - dates pending)"
         }
       ]
     }

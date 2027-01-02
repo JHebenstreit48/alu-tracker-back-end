@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "inactive",
       "methods": [
         {
           "area": "Daily Events",
@@ -9,12 +9,7 @@
           "name": "Festive Countdown TLE (Shell & Snow Season)",
           "start": "2026-12-15",
           "end": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Seasonal Revving",

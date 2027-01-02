@@ -1,26 +1,26 @@
 [
   {
     "stage": 1,
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 2181,
+    "topSpeed": 331.30,
+    "acceleration": 72.23,
+    "handling": 43.03,
+    "nitro": 18.19
   },
   {
     "stage": 2,
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 2222,
+    "topSpeed": 331.60,
+    "acceleration": 72.36,
+    "handling": 43.63,
+    "nitro": 19.05
   },
   {
     "stage": 3,
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 2264,
+    "topSpeed": 332.00,
+    "acceleration": 72.50,
+    "handling": 44.24,
+    "nitro": 19.93
   }
 ]

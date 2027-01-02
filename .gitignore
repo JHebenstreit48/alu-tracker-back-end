@@ -82,3 +82,9 @@ out/
 .docusaurus
 .serverless/
 .netlify
+
+# ========================================
+# Main stats input backups
+# ========================================
+input/history/
+input/screenshots/

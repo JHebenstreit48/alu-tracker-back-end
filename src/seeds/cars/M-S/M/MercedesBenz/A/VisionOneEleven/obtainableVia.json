@@ -1,25 +1,13 @@
 {
   "obtainableVia": [
     {
-      "status": "current",
+      "status": "inactive",
       "methods": [
         {
           "area": "Special Events",
           "name": "Bugatti Bolide Burst of Speed",
           "start": "2026-11-26",
           "end": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Limited-time Events",
-          "name": "Nitro Summer Fest Burst of Speed",
-          "start": "2025-07-10",
-          "end": "2025-07-24",
-          "objective": "Blueprints from card packs; key from a 24s race time in Nitro Summer Fest IV"
         },
         {
           "area": "Limited-time Events",
@@ -34,6 +22,13 @@
           "start": "2025-11-28",
           "end": "2025-12-11",
           "objective": "Blueprints from the Spotlight Pass and Black Friday Market; key from its stage at 6 stars"
+        },
+        {
+          "area": "Limited-time Events",
+          "name": "Nitro Summer Fest Burst of Speed",
+          "start": "2025-07-10",
+          "end": "2025-07-24",
+          "objective": "Blueprints from card packs; key from a 24s race time in Nitro Summer Fest IV"
         }
       ]
     },

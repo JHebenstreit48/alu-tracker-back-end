@@ -1,31 +1,27 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "current",
       "methods": [
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "name": "Christmas Spotlight (Shell & Snow Season)",
+          "name": "XMAS Spotlight (Shell and Snow Season - main car, blueprints to confirm)",
           "start": "2026-12-23",
-          "end": "2027-01-21"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+          "end": "2027-01-21",
+          "objective": "Other cars: Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS, Bugatti Chiron and Ferrari 499P Modificata"
+        },
         {
           "area": "Legend Pass",
           "section": "Ultimate Pass",
-          "name": "Shell & Snow Season (Tier 3 - 8 blueprints)",
+          "name": "Shell and Snow Season (Tier 3 - 8 blueprints)",
           "start": "2026-12-10",
           "end": "2027-01-07"
         },
         {
           "area": "Legend Pass",
           "section": "Season Pass",
-          "name": "Shell & Snow Season Free Pass (Tier 3 - 1 blueprint)",
+          "name": "Shell and Snow Season Free Pass (Tier 3 - 1 blueprint)",
           "start": "2026-12-10",
           "end": "2027-01-07"
         }

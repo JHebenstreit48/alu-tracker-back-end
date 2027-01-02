@@ -1,19 +1,60 @@
 {
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "inactive",
       "methods": [
-        "Grand Prix (Festive Fury Update - Dec 12 - 28, 2024)"
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Running Green TLE (Audi Season Update - 18 BPs, 2 EIPs)",
+          "start": "2026-06-05",
+          "end": "2026-06-11",
+          "objective": "4★ needed for EIPs. Key in a final stage relay offer"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Grand Prix rerun (Flames of Fortune Update - 12 BPs, 2 EIPs)",
+          "start": "2026-02-17",
+          "end": "2026-03-05",
+          "objective": "Top 5: Key plus 1-3 EIPs. Car pack: 75 Tokens, 750 for 10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Grand Prix rerun (Heatwave: Afterburn Update - 12 BPs, 2 EIPs)",
+          "start": "2025-08-26",
+          "end": "2025-09-11",
+          "objective": "Top 5: Key plus 1-3 EIPs"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Earth Day TLE (Korean Spring Update - 3 BPs)",
+          "start": "2025-04-22",
+          "end": "2025-04-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Clean Energies Tour TLE (Festive Fury Update - rewards to confirm)",
+          "start": "2025-01-20",
+          "end": "2025-01-28"
+        }
       ]
     },
     {
-      "status": "inactive",
+      "status": "original",
       "methods": [
-        "Clean Energies Tour TLE (Year of the Snake Season - Jan 20 - 28, 2025)",
-        "Earth Day TLE (Apr 22 - 26, 2025)",
-        "Grand Prix Rerun (Heatwave: Afterburn Update - Aug 26 - Sep 11, 2025)",
-        "Grand Prix Rerun (Flames of Fortune Update - Feb 9 - 25, 2026)",
-        "Running Green TLE (Audi Season - Jun 5 - 11, 2026)"
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Grand Prix (Festive Fury Update - 12 BPs, 2 EIPs)",
+          "start": "2024-12-10",
+          "end": "2024-12-28",
+          "debut": true,
+          "objective": "Top 5: Key plus 1-3 EIPs"
+        }
       ]
     }
   ]

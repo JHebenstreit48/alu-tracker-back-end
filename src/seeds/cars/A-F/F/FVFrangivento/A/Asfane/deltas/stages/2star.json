@@ -17,31 +17,31 @@
   {
     "stage": 5,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 13,
+      "acceleration": 11,
+      "handling": 16,
+      "nitro": 11
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.50,
+      "acceleration": 0.28,
+      "handling": 0.88,
+      "nitro": 0.93
     }
   },
   {
     "stage": 6,
     "rankByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 13,
+      "acceleration": 11,
+      "handling": 16,
+      "nitro": 11
     },
     "statByStat": {
-      "topSpeed": 0,
-      "acceleration": 0,
-      "handling": 0,
-      "nitro": 0
+      "topSpeed": 0.50,
+      "acceleration": 0.29,
+      "handling": 0.90,
+      "nitro": 0.96
     }
   }
 ]

@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "current",
+      "status": "inactive",
       "methods": [
         {
           "area": "Daily Events",
@@ -17,12 +17,14 @@
           "name": "Tushek Aeon E pack (Bugatti Bolide Special Event packs - 75 Tokens, 750 for 10)",
           "start": "2026-11-26",
           "end": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Operation Cerberus (Audi Season Update - free-try support car in Velocity State, key at 900,000 Syndicate Points)",
+          "start": "2026-06-02",
+          "end": "2026-07-08"
+        },
         {
           "area": "Special Events",
           "section": "Special Event",
@@ -47,13 +49,6 @@
           "area": "Shop",
           "section": "Legend Store",
           "name": "Legend Store (dates pending)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Drive Syndicate: Operation Cerberus (Audi Season Update - free-try support car in Velocity State, key at 900,000 Syndicate Points)",
-          "start": "2026-06-02",
-          "end": "2026-07-08"
         }
       ]
     },

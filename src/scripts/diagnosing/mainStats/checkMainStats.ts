@@ -1,5 +1,5 @@
 import path from 'path';
-import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
+import { NOT_ON_MEI } from '@/references/notOnMei';
 import { isFormatOnly } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 import { isComplete, readMainStatsCars, type MainStatsCar } from '@/scripts/diagnosing/mainStats/mainStatsCars';
 

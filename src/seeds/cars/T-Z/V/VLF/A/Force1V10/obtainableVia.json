@@ -7,19 +7,19 @@
           "area": "Daily Events",
           "section": "Exclusive",
           "name": "Exclusive: VLF Force 1 V10 (weekly, Tuesday - Wednesday; Cadillac Cien Concept and BMW M4 GT3 bonus cars)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Ferrari Season",
-          "start": "2026-12-04",
-          "end": "2026-12-17"
         }
       ]
     },
     {
       "status": "inactive",
       "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Ferrari Season",
+          "start": "2026-12-04",
+          "end": "2026-12-17"
+        },
         {
           "area": "Daily Events",
           "section": "Car Hunt",

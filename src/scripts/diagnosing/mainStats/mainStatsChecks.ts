@@ -4,6 +4,11 @@ import path from 'path';
 export const STAT_FIELDS = ['rank', 'topSpeed', 'acceleration', 'handling', 'nitro'] as const;
 export const STAR_KEYS = ['oneStar', 'twoStar', 'threeStar', 'fourStar', 'fiveStar', 'sixStar'];
 
+export const hasNoEpicParts = (stars: number, carClass: string): boolean => stars === 3 && carClass === 'D';
+
+export const maxStarKeys = (stars: number, carClass: string): string[] =>
+  STAR_KEYS.slice(0, hasNoEpicParts(stars, carClass) ? 2 : stars);
+
 export type Json = Record<string, unknown>;
 
 export interface CheckResult {
@@ -62,11 +67,11 @@ function checkFile(folder: string, file: string, keys: string[]): CheckResult {
   return { labels, details };
 }
 
-export function checkCarStats(folder: string, stars: number): CheckResult {
+export function checkCarStats(folder: string, stars: number, carClass: string): CheckResult {
   if (!stars) return { labels: ['car.json has no stars'], details: ['car.json: missing or invalid star count'] };
   const results = [
     checkFile(folder, 'stock.json', ['stock']),
-    checkFile(folder, 'maxStar.json', STAR_KEYS.slice(0, stars)),
+    checkFile(folder, 'maxStar.json', maxStarKeys(stars, carClass)),
     checkFile(folder, 'gold.json', ['gold']),
   ];
   return { labels: results.flatMap((r) => r.labels), details: results.flatMap((r) => r.details) };

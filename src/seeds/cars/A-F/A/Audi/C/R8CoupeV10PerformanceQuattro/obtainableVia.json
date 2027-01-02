@@ -1,7 +1,7 @@
 {
   "obtainableVia": [
     {
-      "status": "upcoming",
+      "status": "inactive",
       "methods": [
         {
           "area": "Daily Events",
@@ -10,12 +10,7 @@
           "start": "2026-12-18",
           "end": "2026-12-21",
           "objective": "Remove this entry if the car is drive-only"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Daily Events",
           "section": "Car Hunt",
