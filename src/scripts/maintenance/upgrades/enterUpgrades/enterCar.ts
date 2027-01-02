@@ -1,4 +1,5 @@
 import path from 'path';
+import { findWrongLayout } from '@/scripts/maintenance/upgrades/enterUpgrades/checkLayout';
 import { fillImportDeltas } from '@/scripts/maintenance/upgrades/enterUpgrades/fillImportDeltas';
 import { fillStageDeltas } from '@/scripts/maintenance/upgrades/enterUpgrades/fillStageDeltas';
 import { fillStageStats } from '@/scripts/maintenance/upgrades/enterUpgrades/fillStageStats';
@@ -18,6 +19,13 @@ export function enterCar(result: CarResult, options: EnterOptions): string {
     stageStats.length === 0 && 'stats/stages',
   ].filter(Boolean);
   if (missing.length) return [`❌ ${name} [${key}]`, `   This car has no files yet in: ${missing.join(', ')}`, ''].join('\n');
+
+  const wrong = [
+    ...findWrongLayout(folder, stageDeltas, ['stage', 'rankByStat', 'statByStat']),
+    ...findWrongLayout(folder, importDeltas, ['stage', 'rarity', 'cardsAppliedByStat', 'statDeltaByStat']),
+    ...findWrongLayout(folder, stageStats, ['stage', 'rank']),
+  ];
+  if (wrong.length) return [`❌ ${name} [${key}] · different file layout, nothing saved`, ...wrong.map((line) => `   ${line}`), ''].join('\n');
 
   fillStageDeltas(result, stageDeltas, options, report);
   fillImportDeltas(result, importDeltas, options, report);

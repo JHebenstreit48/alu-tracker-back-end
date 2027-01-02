@@ -1,3 +1,4 @@
+import { listPictures } from '@/scripts/maintenance/upgrades/enterUpgrades/fillGains';
 import { STATS } from '@/scripts/maintenance/upgrades/readUpgrades/pictures/findMarkers';
 import type { CarResult, EnterReport, Gain, GainsByStat, StatName } from '@/types/scripts/maintenance/upgrades';
 
@@ -23,12 +24,12 @@ function fitsOtherGains(result: CarResult, stat: StatName, gain: Gain): boolean 
 }
 
 export function pickGains(result: CarResult, level: string | number, gains: GainsByStat, report: EnterReport): GainsByStat {
-  const label = typeof level === 'number' ? `stage ${level}` : level;
+  const label = typeof level === 'number' ? `stage ${level - 1} to ${level}` : level;
   const picked: GainsByStat = {};
   for (const stat of STATS) {
     const gain = gains[stat];
     if (!gain) continue;
-    const text = `${label} ${stat} ${gain.statGain.toFixed(2)} / ${gain.rankGain}`;
+    const text = `${label} ${stat} ${gain.statGain.toFixed(2)} / ${gain.rankGain} (${listPictures(gain)})`;
     const hasConflict = result.problems.some((problem) => problem.includes(`: ${level} ${stat} is `));
     const isProven = gain.rankChecked && gain.statChecked;
     if (hasConflict) report.notSaved.push(`${text}: two pictures disagree`);

@@ -16,6 +16,7 @@ export function fillStageDeltas(
       continue;
     }
     const picked = pickGains(result, stage, gains, report);
-    if (fillGains(`stage ${stage}`, picked, entry.rankByStat, entry.statByStat, options, report)) starFile.isChanged = true;
+    const label = `stage ${stage - 1} to ${stage} → deltas/stages/${starFile.star}star.json`;
+    if (fillGains(label, picked, entry.rankByStat, entry.statByStat, options, report)) starFile.isChanged = true;
   }
 }

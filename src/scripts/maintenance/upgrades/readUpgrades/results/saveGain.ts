@@ -17,6 +17,7 @@ export function saveGain<Level extends string | number>(
   reading: GainReading,
   file: string,
   isChecked: boolean,
+  importStage: number | null = null,
 ): void {
   const { stat, statGain, rankGain } = reading;
   if (level === null || statGain === null || rankGain === null) {
@@ -25,16 +26,19 @@ export function saveGain<Level extends string | number>(
     return;
   }
 
+  const stages = importStage === null ? [] : [importStage];
   const gains = levels.get(level) ?? {};
   levels.set(level, gains);
   const saved = gains[stat];
   if (!saved) {
-    gains[stat] = { statGain, rankGain, statChecked: isChecked, rankChecked: isChecked };
+    gains[stat] = { statGain, rankGain, statChecked: isChecked, rankChecked: isChecked, files: [file], stages };
     return;
   }
   if (saved.statGain === statGain && saved.rankGain === rankGain) {
     saved.statChecked ||= isChecked;
     saved.rankChecked ||= isChecked;
+    saved.files.push(file);
+    saved.stages.push(...stages);
     return;
   }
   result.problems.push(

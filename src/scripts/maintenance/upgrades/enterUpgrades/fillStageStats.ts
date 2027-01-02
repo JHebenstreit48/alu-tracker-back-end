@@ -26,7 +26,10 @@ export function fillStageStats(
     const start = starFile.star === 1 ? stock : maxStar?.[STAR_NAMES[starFile.star - 2]];
     const highest = maxStar?.[STAR_NAMES[starFile.star - 1]];
     const starDeltas = deltas.find((item) => item.star === starFile.star)?.entries ?? [];
-    if (!start?.rank) continue;
+    if (!start?.rank) {
+      report.notSaved.push(`stats of ${starFile.star}★ stages: ${starFile.star === 1 ? 'stock.json' : `maxStar.json ${starFile.star - 1}★`} is empty`);
+      continue;
+    }
 
     let current: MainStats = start;
     for (const delta of [...starDeltas].sort((a, b) => a.stage - b.stage)) {
@@ -42,7 +45,7 @@ export function fillStageStats(
       if (entry.rank && !options.replace) continue;
       if (entry.rank === current.rank && STATS.every((stat) => entry[stat] === current[stat])) continue;
       Object.assign(entry, { rank: current.rank }, Object.fromEntries(STATS.map((stat) => [stat, current[stat]])));
-      report.filled.push(`stats of stage ${delta.stage}: ${text}`);
+      report.filled.push(`stats of stage ${delta.stage} → stats/stages/${starFile.star}star.json`, `      ${text}`);
       starFile.isChanged = true;
     }
   }

@@ -1,13 +1,9 @@
 import { pictureNumber } from '@/scripts/maintenance/upgrades/readUpgrades/pictures/findPictures';
 import { checkUpgrade, findRank, type LastScreen } from '@/scripts/maintenance/upgrades/readUpgrades/results/checkUpgrade';
+import { findImportCar, type WaitingImport } from '@/scripts/maintenance/upgrades/readUpgrades/results/findImportCar';
 import { findKnownGains, matchImports } from '@/scripts/maintenance/upgrades/readUpgrades/results/matchImports';
 import { createCarResult, saveGain } from '@/scripts/maintenance/upgrades/readUpgrades/results/saveGain';
-import type { CarResult, ImportReading, PictureReading, UpgradeCar, UpgradeResults } from '@/types/scripts/maintenance/upgrades';
-
-interface WaitingImport {
-  file: string;
-  reading: ImportReading;
-}
+import type { CarResult, PictureReading, UpgradeCar, UpgradeResults } from '@/types/scripts/maintenance/upgrades';
 
 function findCarResult(results: UpgradeResults, car: UpgradeCar, file: string): CarResult {
   const result = results.cars.get(car.key) ?? createCarResult(car);
@@ -25,7 +21,19 @@ export function buildResults(
   const results: UpgradeResults = { cars: new Map(), unmatchedImports: [], skipped: [] };
   let last = null as LastScreen | null;
   let waiting: WaitingImport[] = [];
-  const dropWaiting = (): void => {
+  let lastFile = '';
+  const placeWaiting = (result: CarResult, checked: boolean[], stage: number | null): void => {
+    waiting.forEach((item, index) => {
+      result.files.push(item.file);
+      saveGain(result, result.imports, item.reading.rarity, item.reading, item.file, checked[index] ?? false, stage);
+    });
+    waiting = [];
+  };
+  const placeByNeighbors = (next: CarResult | null, nextFile: string, nextStage: number | null): void => {
+    if (waiting.length === 0) return;
+    const previous = last && { result: last.result, file: lastFile };
+    const result = findImportCar(waiting, previous, next && { result: next, file: nextFile }, known);
+    if (result) return placeWaiting(result, [], result === next ? nextStage : (last?.stage ?? null));
     results.unmatchedImports.push(...waiting.map(({ file, reading }) => `${file}: ${reading.rarity} ${reading.stat}`));
     waiting = [];
   };
@@ -34,7 +42,7 @@ export function buildResults(
     const namedCar = pictureCars.get(pictureNumber(file));
     if (reading.kind === 'import' && namedCar) {
       const result = findCarResult(results, namedCar, file);
-      saveGain(result, result.imports, reading.rarity, reading, file, false);
+      saveGain(result, result.imports, reading.rarity, reading, file, false, last?.result === result ? last.stage : null);
       continue;
     }
     if (reading.kind === 'import') {
@@ -49,7 +57,7 @@ export function buildResults(
 
     const result = findCarResult(results, car, file);
     if (last?.result !== result) {
-      dropWaiting();
+      placeByNeighbors(result, file, reading.stage);
       last = null;
     }
 
@@ -63,20 +71,17 @@ export function buildResults(
     const matched = last && imports.length ? matchImports(imports, car.key, known, rankChange, change) : null;
 
     if (matched) {
-      waiting.forEach((item, index) => {
-        result.files.push(item.file);
-        saveGain(result, result.imports, item.reading.rarity, item.reading, item.file, matched[index]);
-      });
-      waiting = [];
+      placeWaiting(result, matched, reading.stage);
     } else {
-      dropWaiting();
+      placeByNeighbors(result, file, reading.stage);
       checkUpgrade(result, reading, rankChange, valueChange);
     }
 
     if (reading.hasGain) saveGain(result, result.stages, reading.stage === null ? null : reading.stage + 1, reading, file, false);
     const values: LastScreen['values'] = { ...last?.values, ...(reading.value === null ? {} : { [reading.stat]: reading.value }) };
-    last = { result, rank, values };
+    last = { result, rank, stage: reading.stage, values };
+    lastFile = file;
   }
-  dropWaiting();
+  placeByNeighbors(null, '', null);
   return results;
 }

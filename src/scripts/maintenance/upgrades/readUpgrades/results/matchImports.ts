@@ -33,6 +33,10 @@ function belongsToCar(item: ImportReading, carKey: string, known: KnownGains): b
   return low <= highest && high >= lowest;
 }
 
+export function fitsCar(imports: ImportReading[], carKey: string, known: KnownGains): boolean {
+  return imports.every((item) => belongsToCar(item, carKey, known) === true);
+}
+
 function findCounts(gains: number[], rankChange: number): number[][] {
   if (gains.length === 0) return rankChange === 0 ? [[]] : [];
   const [gain, ...rest] = gains;

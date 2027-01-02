@@ -3,6 +3,7 @@ import type { CarResult, StageReading, StatName } from '@/types/scripts/maintena
 export interface LastScreen {
   result: CarResult;
   rank: number | null;
+  stage: number | null;
   values: Partial<Record<StatName, number>>;
 }
 

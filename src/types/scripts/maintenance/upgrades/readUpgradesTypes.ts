@@ -54,6 +54,8 @@ export interface Gain {
   rankGain: number;
   statChecked: boolean;
   rankChecked: boolean;
+  files: string[];
+  stages: number[];
 }
 
 export type GainsByStat = Partial<Record<StatName, Gain>>;
