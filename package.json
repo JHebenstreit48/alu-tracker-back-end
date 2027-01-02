@@ -59,13 +59,6 @@
     "scaffold:car:fix": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix",
     "scaffold:car:fix:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix --dry",
 
-    "repair:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts",
-    "repair:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --dry",
-    "repair:car:report": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --report",
-    "repair:car:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all",
-    "repair:car:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --dry",
-    "repair:car:all:report": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --report",
-
     "fix:obtainable-status": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/fixObtainableDates.ts",
     "fix:obtainable-status:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/fixObtainableDates.ts --dry",
     "fix:main-stats": "ts-node -r tsconfig-paths/register src/scripts/maintenance/mainStats/fixMainStats.ts",
