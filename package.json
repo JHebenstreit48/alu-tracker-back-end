@@ -30,17 +30,12 @@
     "seed:shops": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importShops/importShops.ts",
     "seed:shops:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importShops/importShops.ts --dry",
 
-    "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts",
-    "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts --apply",
-
     "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/mainStats/checkMainStats.ts",
     "check:obtainable": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/obtainableVia/checkObtainableVia.ts",
     "check:sources": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/checkSources.ts",
     "check:blueprints": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/checkBlueprints.ts",
     "check:added-date": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/checkAddedDate.ts",
     "check:normalized-keys": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/checkNormalizedKeys.ts",
-
-    "seed:diagnose": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/diagnoseCarSet.ts",
 
     "list:carNames": "ts-node -r tsconfig-paths/register src/scripts/listCarNames.ts",
     "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/garageOrder/listGarageOrder.ts",
