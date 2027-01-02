@@ -1,7 +1,8 @@
 import { pictureNumber } from '@/scripts/maintenance/upgrades/readUpgrades/pictures/findPictures';
 import { checkUpgrade, findRank, type LastScreen } from '@/scripts/maintenance/upgrades/readUpgrades/results/checkUpgrade';
-import { findImportCar, type WaitingImport } from '@/scripts/maintenance/upgrades/readUpgrades/results/findImportCar';
+import { CLOSE_PICTURES, findImportCar, type WaitingImport } from '@/scripts/maintenance/upgrades/readUpgrades/results/findImportCar';
 import { findKnownGains, matchImports } from '@/scripts/maintenance/upgrades/readUpgrades/results/matchImports';
+import { saveImportFacts, saveStageFacts } from '@/scripts/maintenance/upgrades/readUpgrades/results/saveFacts';
 import { createCarResult, saveGain } from '@/scripts/maintenance/upgrades/readUpgrades/results/saveGain';
 import type { CarResult, PictureReading, UpgradeCar, UpgradeResults } from '@/types/scripts/maintenance/upgrades';
 
@@ -26,6 +27,7 @@ export function buildResults(
     waiting.forEach((item, index) => {
       result.files.push(item.file);
       saveGain(result, result.imports, item.reading.rarity, item.reading, item.file, checked[index] ?? false, stage);
+      saveImportFacts(result, item.reading, item.file);
     });
     waiting = [];
   };
@@ -33,7 +35,7 @@ export function buildResults(
     if (waiting.length === 0) return;
     const previous = last && { result: last.result, file: lastFile };
     const result = findImportCar(waiting, previous, next && { result: next, file: nextFile }, known);
-    if (result) return placeWaiting(result, [], result === next ? nextStage : (last?.stage ?? null));
+    if (result) return placeWaiting(result, [], result === last?.result ? last.stage : nextStage);
     results.unmatchedImports.push(...waiting.map(({ file, reading }) => `${file}: ${reading.rarity} ${reading.stat}`));
     waiting = [];
   };
@@ -43,9 +45,12 @@ export function buildResults(
     if (reading.kind === 'import' && namedCar) {
       const result = findCarResult(results, namedCar, file);
       saveGain(result, result.imports, reading.rarity, reading, file, false, last?.result === result ? last.stage : null);
+      saveImportFacts(result, reading, file);
       continue;
     }
     if (reading.kind === 'import') {
+      const lastImport = waiting[waiting.length - 1];
+      if (lastImport && pictureNumber(file) - pictureNumber(lastImport.file) > CLOSE_PICTURES) placeByNeighbors(null, '', null);
       waiting.push({ file, reading });
       continue;
     }
@@ -56,6 +61,7 @@ export function buildResults(
     }
 
     const result = findCarResult(results, car, file);
+    saveStageFacts(result, reading, file);
     if (last?.result !== result) {
       placeByNeighbors(result, file, reading.stage);
       last = null;
@@ -71,7 +77,7 @@ export function buildResults(
     const matched = last && imports.length ? matchImports(imports, car.key, known, rankChange, change) : null;
 
     if (matched) {
-      placeWaiting(result, matched, reading.stage);
+      placeWaiting(result, matched, last?.stage ?? reading.stage);
     } else {
       placeByNeighbors(result, file, reading.stage);
       checkUpgrade(result, reading, rankChange, valueChange);

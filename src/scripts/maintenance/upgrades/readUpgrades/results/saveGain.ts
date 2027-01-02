@@ -7,7 +7,7 @@ export interface GainReading {
 }
 
 export function createCarResult(car: UpgradeCar): CarResult {
-  return { car, files: [], stages: new Map(), imports: new Map(), problems: [] };
+  return { car, files: [], stages: new Map(), imports: new Map(), facts: new Map(), problems: [] };
 }
 
 export function saveGain<Level extends string | number>(

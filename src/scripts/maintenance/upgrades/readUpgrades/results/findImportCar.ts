@@ -2,7 +2,7 @@ import { pictureNumber } from '@/scripts/maintenance/upgrades/readUpgrades/pictu
 import { fitsCar, type KnownGains } from '@/scripts/maintenance/upgrades/readUpgrades/results/matchImports';
 import type { CarResult, ImportReading } from '@/types/scripts/maintenance/upgrades';
 
-const CLOSE_PICTURES = 2;
+export const CLOSE_PICTURES = 2;
 
 export interface WaitingImport {
   file: string;

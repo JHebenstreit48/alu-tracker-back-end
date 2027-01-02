@@ -27,6 +27,20 @@ export interface StarFile<Entry> {
   isChanged: boolean;
 }
 
+export type RarityNumbers = Partial<Record<Rarity, number>>;
+
+export interface ImportPrices {
+  perCardByStage: Record<string, RarityNumbers>;
+}
+
+export interface UpgradePrices {
+  perUpgradeByStage: Record<string, number>;
+}
+
+export interface ImportCounts {
+  incrementalByStage: Record<string, Partial<Record<Rarity, NumbersByStat>>>;
+}
+
 export interface EnterOptions {
   isDryRun: boolean;
   replace: boolean;
@@ -36,4 +50,11 @@ export interface EnterReport {
   filled: string[];
   kept: string[];
   notSaved: string[];
+}
+
+export interface UpgradeFile {
+  name: string;
+  file: string;
+  data: unknown;
+  isChanged: boolean;
 }

@@ -11,6 +11,8 @@ export interface Picture {
   scale: number;
 }
 
+export type ImportSlots = Partial<Record<Rarity, number>>;
+
 export interface StageReading {
   kind: 'stage';
   nameText: string;
@@ -21,6 +23,9 @@ export interface StageReading {
   rankGain: number | null;
   statGain: number | null;
   value: number | null;
+  price: number | null;
+  xp: number | null;
+  slots: ImportSlots;
 }
 
 export interface ImportReading {
@@ -29,6 +34,8 @@ export interface ImportReading {
   stat: StatName;
   rankGain: number;
   statGain: number;
+  price: number | null;
+  xp: number | null;
 }
 
 export interface OtherReading {
@@ -65,6 +72,7 @@ export interface CarResult {
   files: string[];
   stages: Map<number, GainsByStat>;
   imports: Map<Rarity, GainsByStat>;
+  facts: Map<string, Map<number, string[]>>;
   problems: string[];
 }
 

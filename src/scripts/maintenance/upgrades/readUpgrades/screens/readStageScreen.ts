@@ -6,6 +6,7 @@ import {
   GAIN_LETTERS, parseRank, parseRankGain, parseStage, parseStatGain, parseValue,
   RANK_LETTERS, STAGE_LETTERS, VALUE_LETTERS,
 } from '@/scripts/maintenance/upgrades/readUpgrades/screens/parseNumbers';
+import { readSlots, readUpgradePrice } from '@/scripts/maintenance/upgrades/readUpgrades/screens/readPrices';
 import type { Box, Picture, StageReading } from '@/types/scripts/maintenance/upgrades';
 
 const NAME_BOXES: Box[] = [[455, 138, 1650, 186], [455, 186, 1650, 236]];
@@ -55,5 +56,7 @@ export async function readStageScreen(
     rankGain: green && parseRankGain(await readBox([green.left + 14, 185, green.right - 10, 255], GAIN_LETTERS)),
     statGain: green && (await readStatGain(picture, reader, top)),
     value: parseValue(await readBox([691, top + 30, 808, top + 92], VALUE_LETTERS)),
+    ...(await readUpgradePrice(picture, reader)),
+    slots: await readSlots(picture, reader),
   };
 }

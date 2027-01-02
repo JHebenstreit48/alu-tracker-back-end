@@ -2,8 +2,11 @@ import path from 'path';
 import { findWrongLayout } from '@/scripts/maintenance/upgrades/enterUpgrades/checkLayout';
 import { fillImportDeltas } from '@/scripts/maintenance/upgrades/enterUpgrades/fillImportDeltas';
 import { fillStageDeltas } from '@/scripts/maintenance/upgrades/enterUpgrades/fillStageDeltas';
+import { checkMaxStar } from '@/scripts/maintenance/upgrades/enterUpgrades/checkMaxStar';
 import { fillStageStats } from '@/scripts/maintenance/upgrades/enterUpgrades/fillStageStats';
-import { readStarFiles, writeStarFile } from '@/scripts/maintenance/upgrades/enterUpgrades/starFiles';
+import { fillUpgradeFiles } from '@/scripts/maintenance/upgrades/enterUpgrades/fillUpgradeFiles';
+import { renameImportKeys } from '@/scripts/maintenance/upgrades/enterUpgrades/renameImportKeys';
+import { readStarFiles, writeJson, writeStarFile } from '@/scripts/maintenance/upgrades/enterUpgrades/starFiles';
 import type { CarResult, EnterOptions, EnterReport, ImportDelta, StageDelta, StageStats } from '@/types/scripts/maintenance/upgrades';
 
 export function enterCar(result: CarResult, options: EnterOptions): string {
@@ -20,6 +23,7 @@ export function enterCar(result: CarResult, options: EnterOptions): string {
   ].filter(Boolean);
   if (missing.length) return [`❌ ${name} [${key}]`, `   This car has no files yet in: ${missing.join(', ')}`, ''].join('\n');
 
+  renameImportKeys(importDeltas, report);
   const wrong = [
     ...findWrongLayout(folder, stageDeltas, ['stage', 'rankByStat', 'statByStat']),
     ...findWrongLayout(folder, importDeltas, ['stage', 'rarity', 'cardsAppliedByStat', 'statDeltaByStat']),
@@ -28,14 +32,17 @@ export function enterCar(result: CarResult, options: EnterOptions): string {
   if (wrong.length) return [`❌ ${name} [${key}] · different file layout, nothing saved`, ...wrong.map((line) => `   ${line}`), ''].join('\n');
 
   fillStageDeltas(result, stageDeltas, options, report);
-  fillImportDeltas(result, importDeltas, options, report);
+  fillImportDeltas(result, importDeltas, stageDeltas, options, report);
   fillStageStats(folder, stageDeltas, stageStats, options, report);
+  const upgrades = fillUpgradeFiles(result, stageDeltas, options, report);
+  const totals = checkMaxStar(folder, stageDeltas, importDeltas, upgrades);
 
-  const changed = [...stageDeltas, ...importDeltas, ...stageStats].filter((item) => item.isChanged);
+  const changed = [...stageDeltas, ...importDeltas, ...stageStats, ...upgrades].filter((item) => item.isChanged);
   if (!options.isDryRun) {
     stageDeltas.filter((item) => item.isChanged).forEach(writeStarFile);
     importDeltas.filter((item) => item.isChanged).forEach(writeStarFile);
     stageStats.filter((item) => item.isChanged).forEach(writeStarFile);
+    upgrades.filter((item) => item.isChanged).forEach(({ file, data }) => writeJson(file, data));
   }
 
   return [
@@ -43,6 +50,7 @@ export function enterCar(result: CarResult, options: EnterOptions): string {
     ...report.filled.map((line) => `   ${line}`),
     ...report.kept.map((line) => `   KEPT YOUR NUMBER ${line}`),
     ...report.notSaved.map((line) => `   NOT SAVED ${line}`),
+    ...totals.map((line) => `   ${line}`),
     '',
   ].join('\n');
 }

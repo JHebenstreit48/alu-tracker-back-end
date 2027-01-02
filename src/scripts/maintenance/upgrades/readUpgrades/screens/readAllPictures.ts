@@ -7,7 +7,7 @@ import { readPicture } from '@/scripts/maintenance/upgrades/readUpgrades/screens
 import type { PictureReading, Reading } from '@/types/scripts/maintenance/upgrades';
 
 const SAVED_FILE = path.join(PICTURES_DIR, 'readings.json');
-const SAVED_VERSION = 2;
+const SAVED_VERSION = 3;
 const SAVE_EVERY = 25;
 const RETRY = process.argv.includes('--retry');
 

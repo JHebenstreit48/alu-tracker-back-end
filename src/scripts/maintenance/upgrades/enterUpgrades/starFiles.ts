@@ -3,7 +3,7 @@ import path from 'path';
 import type { StarFile } from '@/types/scripts/maintenance/upgrades';
 
 const DECIMAL_KEYS = ['topSpeed', 'acceleration', 'handling', 'nitro'];
-const WHOLE_PARENTS = ['rankByStat', 'cardsAppliedByStat'];
+const WHOLE_PARENTS = ['rankByStat', 'cardsAppliedByStat', 'uncommon', 'rare', 'epic'];
 
 export function readJson<Data>(file: string): Data | null {
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, 'utf8')) as Data) : null;
@@ -32,8 +32,12 @@ function markDecimals(value: unknown, parent = ''): unknown {
   );
 }
 
-export function writeStarFile<Entry>({ file, entries }: StarFile<Entry>): void {
-  const text = JSON.stringify(markDecimals(entries), null, 2).replace(/"#([\d.]+)"/g, '$1');
+export function writeJson(file: string, data: unknown): void {
+  const text = JSON.stringify(markDecimals(data), null, 2).replace(/"#([\d.]+)"/g, '$1');
   const usesWindowsLines = fs.readFileSync(file, 'utf8').includes('\r\n');
   fs.writeFileSync(file, usesWindowsLines ? text.replace(/\n/g, '\r\n') : text);
+}
+
+export function writeStarFile<Entry>({ file, entries }: StarFile<Entry>): void {
+  writeJson(file, entries);
 }

@@ -16,6 +16,7 @@ export function fillGains(
   stats: NumbersByStat,
   options: EnterOptions,
   report: EnterReport,
+  note: (gain: Gain) => string = () => '',
 ): boolean {
   const filled: string[] = [];
   for (const stat of STATS) {
@@ -27,7 +28,7 @@ export function fillGains(
     }
     ranks[stat] = gain.rankGain;
     stats[stat] = gain.statGain;
-    filled.push(`      ${stat} ${gain.statGain.toFixed(2)} / ${gain.rankGain} (${listPictures(gain)})`);
+    filled.push(`      ${stat} ${gain.statGain.toFixed(2)} / ${gain.rankGain} (${listPictures(gain)}${note(gain)})`);
   }
   if (filled.length) report.filled.push(label, ...filled);
   return filled.length > 0;
